@@ -88,8 +88,8 @@
     },
     "index.html": {
       "english": "en/index.html",
-      "source_sha256": "1e18c9c0248f3fc9fb0100c265c9585e28676791c3017441292e2294832d942e",
-      "english_sha256": "26090e641e4a681fe079d2ce888a54519063772749d07de898b7ea76658fe556"
+      "source_sha256": "5c08b686bca4e092585d1708177a18249d11b6fc81097aae9363af60442aa414",
+      "english_sha256": "7efcf25075040d8c9fd01c8057dd22b2d35871537f678f7d4ee981c2ae5911cb"
     },
     "insan-ozgurluk-sorumluluk.html": {
       "english": "en/insan-ozgurluk-sorumluluk.html",
@@ -258,8 +258,8 @@
     },
     "yazilar.html": {
       "english": "en/yazilar.html",
-      "source_sha256": "ba7de8f08a173472c57f3f9c5d9dd40228116bb1838babfc2f111e16e5d4dbe5",
-      "english_sha256": "c3b2997c2059e2ef4b0b5ba998a4227945da5932b8db3a4dd4f0e73e594a3b90"
+      "source_sha256": "370cef671f6f158985eb0ef94111030419de0bb0fa8de2421a0e2fa524294ccb",
+      "english_sha256": "61d8897b528a8d85453e9fb2824359b680a4758e778912f92faa310e3c458ae0"
     },
     "yonetici-degisikligi-kamu-hizmetini-nasil-tazeler.html": {
       "english": "en/yonetici-degisikligi-kamu-hizmetini-nasil-tazeler.html",
@@ -280,6 +280,11 @@
       "english": "en/petrol-excise-and-social-policy.html",
       "source_sha256": "9d4273c5e34ad510d4840fb1fef756d5a1af0760ea635b68251ee463e6b83b9b",
       "english_sha256": "4ede32f735f9aa40b9e22fac30a6531f3b76e9b4111f6d736363701a945330d5"
+    },
+    "sinav-hazirliginin-sosyolojisi.html": {
+      "english": "en/sociology-of-exam-preparation.html",
+      "source_sha256": "ac24032aa481a1c747d8db4e947c9b96cd2816b37957a051ea58415e6df36638",
+      "english_sha256": "4a67fc922e2456e74f0e9a81d2f503852f25ea17936a7aaf65c8ccf5249644e2"
     }
   }
 }
