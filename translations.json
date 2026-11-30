@@ -88,8 +88,8 @@
     },
     "index.html": {
       "english": "en/index.html",
-      "source_sha256": "5c08b686bca4e092585d1708177a18249d11b6fc81097aae9363af60442aa414",
-      "english_sha256": "7efcf25075040d8c9fd01c8057dd22b2d35871537f678f7d4ee981c2ae5911cb"
+      "source_sha256": "ae14a7db53d76a7f9828bd142902adbabe955528e014262039a92319e6cc2d78",
+      "english_sha256": "b8c27345c140f2c59dc39314d0f0b362b305428b713bc5010e2ab7ffffdab297"
     },
     "insan-ozgurluk-sorumluluk.html": {
       "english": "en/insan-ozgurluk-sorumluluk.html",
@@ -258,8 +258,8 @@
     },
     "yazilar.html": {
       "english": "en/yazilar.html",
-      "source_sha256": "370cef671f6f158985eb0ef94111030419de0bb0fa8de2421a0e2fa524294ccb",
-      "english_sha256": "61d8897b528a8d85453e9fb2824359b680a4758e778912f92faa310e3c458ae0"
+      "source_sha256": "13f63754fc32a1d086df6b1b705d9db59998ac1f26349cd290a0544ec0a95b9e",
+      "english_sha256": "1bf4e1e011fd4fb8a347e90ef9219a0702407f86d4d0827944d7570f950fbdc2"
     },
     "yonetici-degisikligi-kamu-hizmetini-nasil-tazeler.html": {
       "english": "en/yonetici-degisikligi-kamu-hizmetini-nasil-tazeler.html",
@@ -285,6 +285,11 @@
       "english": "en/sociology-of-exam-preparation.html",
       "source_sha256": "ac24032aa481a1c747d8db4e947c9b96cd2816b37957a051ea58415e6df36638",
       "english_sha256": "4a67fc922e2456e74f0e9a81d2f503852f25ea17936a7aaf65c8ccf5249644e2"
+    },
+    "maci-kim-izleyebilecek.html": {
+      "english": "en/who-can-watch-the-match.html",
+      "source_sha256": "cafe5ebc71f482447864b3ac9f85972e9b355f083793d189f95a5f96cf982234",
+      "english_sha256": "b6bce6bcda45b612224d86a92ff10e73b4cb4f93fb1de5ab84ae9303ac2d6c11"
     }
   }
 }
