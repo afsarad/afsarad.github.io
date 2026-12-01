@@ -88,8 +88,8 @@
     },
     "index.html": {
       "english": "en/index.html",
-      "source_sha256": "ae14a7db53d76a7f9828bd142902adbabe955528e014262039a92319e6cc2d78",
-      "english_sha256": "b8c27345c140f2c59dc39314d0f0b362b305428b713bc5010e2ab7ffffdab297"
+      "source_sha256": "e2a5bf4e5e8498de22e2e46b3c6670349d7ddd0b9c7b94c92176d549912b85c8",
+      "english_sha256": "ea5108c5d5b13044ad6df5089e3b8fb37625b31937799fa85ab381c684f12e91"
     },
     "insan-ozgurluk-sorumluluk.html": {
       "english": "en/insan-ozgurluk-sorumluluk.html",
@@ -258,8 +258,8 @@
     },
     "yazilar.html": {
       "english": "en/yazilar.html",
-      "source_sha256": "13f63754fc32a1d086df6b1b705d9db59998ac1f26349cd290a0544ec0a95b9e",
-      "english_sha256": "1bf4e1e011fd4fb8a347e90ef9219a0702407f86d4d0827944d7570f950fbdc2"
+      "source_sha256": "e361fe9c16bca517a5c920adcd69a3b504d21cc824e633aef522a7f30a29dfa8",
+      "english_sha256": "c2b983050d73c70bc621f4a190c5b3a51c22ddbe412681a7e97f163db750d995"
     },
     "yonetici-degisikligi-kamu-hizmetini-nasil-tazeler.html": {
       "english": "en/yonetici-degisikligi-kamu-hizmetini-nasil-tazeler.html",
@@ -290,6 +290,11 @@
       "english": "en/who-can-watch-the-match.html",
       "source_sha256": "cafe5ebc71f482447864b3ac9f85972e9b355f083793d189f95a5f96cf982234",
       "english_sha256": "b6bce6bcda45b612224d86a92ff10e73b4cb4f93fb1de5ab84ae9303ac2d6c11"
+    },
+    "hiv-hizmetlerine-kim-ulasabiliyor.html": {
+      "english": "en/who-can-access-hiv-services.html",
+      "source_sha256": "621565ece2b21f8fc051ddda66773f668cce9d55c246ccd1373485cf913e1872",
+      "english_sha256": "09e2fe66878f1dd99c9756ca7fe4278d3b4b89d03df864b6efb90a9c60541e46"
     }
   }
 }
