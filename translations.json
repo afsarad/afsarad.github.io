@@ -88,8 +88,8 @@
     },
     "index.html": {
       "english": "en/index.html",
-      "source_sha256": "e2a5bf4e5e8498de22e2e46b3c6670349d7ddd0b9c7b94c92176d549912b85c8",
-      "english_sha256": "ea5108c5d5b13044ad6df5089e3b8fb37625b31937799fa85ab381c684f12e91"
+      "source_sha256": "3256804df924dad0d98146daf39b5aceaa388b53d5c70ac4eddabd9b3734f298",
+      "english_sha256": "178f43c7496b186487ed8d1cafb2016e65fdf39de8481c0d2b0e368bcb441c65"
     },
     "insan-ozgurluk-sorumluluk.html": {
       "english": "en/insan-ozgurluk-sorumluluk.html",
@@ -258,8 +258,8 @@
     },
     "yazilar.html": {
       "english": "en/yazilar.html",
-      "source_sha256": "e361fe9c16bca517a5c920adcd69a3b504d21cc824e633aef522a7f30a29dfa8",
-      "english_sha256": "c2b983050d73c70bc621f4a190c5b3a51c22ddbe412681a7e97f163db750d995"
+      "source_sha256": "14c6625330e0819aa480b47a631b11d7bdd195d80557610703a541027339d97e",
+      "english_sha256": "dbcdfdf78bec1590e2c398cc4966f33bcf4f3d6c93996630e1adb227b66f5825"
     },
     "yonetici-degisikligi-kamu-hizmetini-nasil-tazeler.html": {
       "english": "en/yonetici-degisikligi-kamu-hizmetini-nasil-tazeler.html",
@@ -295,6 +295,11 @@
       "english": "en/who-can-access-hiv-services.html",
       "source_sha256": "621565ece2b21f8fc051ddda66773f668cce9d55c246ccd1373485cf913e1872",
       "english_sha256": "09e2fe66878f1dd99c9756ca7fe4278d3b4b89d03df864b6efb90a9c60541e46"
+    },
+    "bir-isten-ayrilmak-kimin-elinde.html": {
+      "english": "en/who-is-free-to-leave-their-job.html",
+      "source_sha256": "19ce9b75c5a9e74e24f2390c28b0ad2841931887ef5c14b83229ff62ec08131b",
+      "english_sha256": "552303c6c21da20e405121fb8e7956ad4874d107eaf9fa5b111cb026a7b4dfef"
     }
   }
 }
