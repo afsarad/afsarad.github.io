@@ -93,8 +93,8 @@
     },
     "index.html": {
       "english": "en/index.html",
-      "source_sha256": "f0e7a5b0e53e17ea327745f9b19b80e01447ef58af14d20d1e3cf40fd45a2d00",
-      "english_sha256": "568789ed95b6fe9f968919fa805c79a989c44f0e1ecfc10477591df8462b15f1"
+      "source_sha256": "61f8e8312bcecf4930136352364040b81924b7e8298cc43c2e5ebecf7f68989e",
+      "english_sha256": "d2420e5056f880fd6f4354eb85361ee12790754019c32d5f084d8049d84cf1a5"
     },
     "insan-ozgurluk-sorumluluk.html": {
       "english": "en/insan-ozgurluk-sorumluluk.html",
@@ -263,8 +263,8 @@
     },
     "yazilar.html": {
       "english": "en/yazilar.html",
-      "source_sha256": "e9557d48b00237580efd49bf35a6dd08a392fead5ab74193007338ac5cd624a2",
-      "english_sha256": "6a94583c65273b39f3f444888904453f5a03c5a99486126382b22cefa9a12350"
+      "source_sha256": "48ac5e28ba66de1d4cd0ba59fc1fdcf73b50e9d26607afadff81af970574d195",
+      "english_sha256": "295fd2c71111aa95ceaa14ccc6bf67d15d679ea034247d9c8c5716c86952e838"
     },
     "yonetici-degisikligi-kamu-hizmetini-nasil-tazeler.html": {
       "english": "en/yonetici-degisikligi-kamu-hizmetini-nasil-tazeler.html",
@@ -315,6 +315,16 @@
       "english": "en/same-inflation-different-grocery-budgets.html",
       "source_sha256": "2fdf5299abf0040f23090db70e81aff553be9dcd41d6fa98c15927f91b96bc46",
       "english_sha256": "9427ec448a5ac431f9f9fe82168e180e0c025401ed9a4ea48df2a2c42b76a41a"
+    },
+    "gundemin-sosyolojisi.html": {
+      "english": "en/sociology-of-current-affairs.html",
+      "source_sha256": "10a37d11662426c1043161ea4994518590b9d5c8365a3c97956ef8c44ea4ea53",
+      "english_sha256": "ca427c4c5012a05ccff015060a6ccb38bb03f1a99f616a5d4a3197dd90ae42a2"
+    },
+    "arda-guler-sosyolojisi.html": {
+      "english": "en/the-sociology-of-arda-guler.html",
+      "source_sha256": "415b1b4d24ace001c22e0e8111d085b5296833976a3a98a6bd52011f98e407b5",
+      "english_sha256": "406141c88dfb14ecc0a589070437af0984582c7357b6d3250a10991835e094c2"
     }
   }
 }
