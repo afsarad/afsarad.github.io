@@ -1,6 +1,11 @@
 {
   "policy": "Full Turkish and English editions must be reviewed and published together.",
   "pages": {
+    "pidex-gizlilik.html": {
+      "english": "en/pidex-privacy.html",
+      "source_sha256": "3e2295790f95e79417fc7d6e566b1c12a7b9c6d7cb5c149cc3fb2ddf8e0d13d8",
+      "english_sha256": "1279a2df3b5c1f747a33e48a7ef89967498b9ae241b682c347af44c0f698db47"
+    },
     "2026-kpss-ortaogretim-sonuclari.html": {
       "english": "en/2026-kpss-ortaogretim-sonuclari.html",
       "source_sha256": "f7f8372bd928910a8a666a7ccbbd83b80efb499e68f396df42275b87c81a93d6",
