@@ -88,8 +88,8 @@
     },
     "index.html": {
       "english": "en/index.html",
-      "source_sha256": "4c9019d72f4d247aabbb083e2c12fdc3fb2d6c2c8cbcf7a4a580c598fec5b4fb",
-      "english_sha256": "bc21b2ec0c2465d41783e77bb25bb40971b8e75b3addc77da1a6506b8efb0561"
+      "source_sha256": "f0e7a5b0e53e17ea327745f9b19b80e01447ef58af14d20d1e3cf40fd45a2d00",
+      "english_sha256": "568789ed95b6fe9f968919fa805c79a989c44f0e1ecfc10477591df8462b15f1"
     },
     "insan-ozgurluk-sorumluluk.html": {
       "english": "en/insan-ozgurluk-sorumluluk.html",
@@ -258,8 +258,8 @@
     },
     "yazilar.html": {
       "english": "en/yazilar.html",
-      "source_sha256": "6ca1897a80fd95ce01698fe7e745d3f9ec943884c6a0d989049bcffce3476918",
-      "english_sha256": "1c111fae4018227872d40013224e3d4f79c42acbee9def04bc8e0ae053251ef5"
+      "source_sha256": "e9557d48b00237580efd49bf35a6dd08a392fead5ab74193007338ac5cd624a2",
+      "english_sha256": "6a94583c65273b39f3f444888904453f5a03c5a99486126382b22cefa9a12350"
     },
     "yonetici-degisikligi-kamu-hizmetini-nasil-tazeler.html": {
       "english": "en/yonetici-degisikligi-kamu-hizmetini-nasil-tazeler.html",
@@ -305,6 +305,11 @@
       "english": "en/cop31-antalya-just-transition.html",
       "source_sha256": "882c463cd7c43c3cdacb6d40ad92d76a0cda8cac73901b24f17c4a290c1431b5",
       "english_sha256": "02d7ab67e9b8cf6ca4f6227d4d0abdacdef641a525f920dce182e587281c816f"
+    },
+    "ayni-enflasyon-farkli-mutfak-hesaplari.html": {
+      "english": "en/same-inflation-different-grocery-budgets.html",
+      "source_sha256": "2fdf5299abf0040f23090db70e81aff553be9dcd41d6fa98c15927f91b96bc46",
+      "english_sha256": "9427ec448a5ac431f9f9fe82168e180e0c025401ed9a4ea48df2a2c42b76a41a"
     }
   }
 }
