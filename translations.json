@@ -133,8 +133,8 @@
     },
     "kitaplar.html": {
       "english": "en/kitaplar.html",
-      "source_sha256": "1399daaa331076786a152c1c8039caec2276c9bc277abeffd55d7440bee78ce4",
-      "english_sha256": "0bfa80984ff066baf7cf5dd662d4152b0a28f202a915425be0fd15e6bc4debef"
+      "source_sha256": "1e171d1c00951fc794d966862a97e2d7abb00bb8715875a87b24c10a39606cc0",
+      "english_sha256": "4368a66e339b5b820599c016a276f880586990bf18ed823570a55f6f87470bda"
     },
     "kitaplar/ibn-haldunla-devlet-refah-ve-cozulme.html": {
       "english": "en/kitaplar/ibn-haldunla-devlet-refah-ve-cozulme.html",
@@ -338,8 +338,8 @@
     },
     "dusuncenin-ruhu.html": {
       "english": "en/dusuncenin-ruhu.html",
-      "source_sha256": "29212ee857e9e2090a7934c7566cd8a15998e65e90994a3df6e6545d8d8cdad2",
-      "english_sha256": "6430409d1b65a6662c5271bf0bf10527c9759c3ee41b80905d0fdaece4d76933"
+      "source_sha256": "fec9d55f36d0f463c4bf6256290773c274cec47ec9fb11fbbc3124b0ff5264d6",
+      "english_sha256": "f74db302d8ac67da00544b0cc20b894a56386b025a2a21fc95e1eb4753b4604d"
     }
   }
 }
