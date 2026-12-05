@@ -263,8 +263,8 @@
     },
     "yazilar.html": {
       "english": "en/yazilar.html",
-      "source_sha256": "cb1384684eaeb61d9efe101fbdba2d4b0a897176a3a72264d7ff911c057d4031",
-      "english_sha256": "534a759b029a23987fb216fde9eb1eeca68bde7071ece7a859f04b8a1dc2fec7"
+      "source_sha256": "a82cd7ddfec1e0f004e741a3c467716b8901c32ffff84116891f3eeb6b609669",
+      "english_sha256": "ba78bb97a122317e9bca9cbca6400112e29fa95c378e5831f5855901fee1cd0f"
     },
     "yonetici-degisikligi-kamu-hizmetini-nasil-tazeler.html": {
       "english": "en/yonetici-degisikligi-kamu-hizmetini-nasil-tazeler.html",
@@ -330,6 +330,11 @@
       "english": "en/from-the-ballot-box-to-the-candidate-list.html",
       "source_sha256": "63fc3913dcf58fdc55142b32cc524d60211ba6c22cb24291a7300e224142baaf",
       "english_sha256": "d601acf8d26c01bef251a079dbde5a16def69cc53f491fad0675eb828f4eba97"
+    },
+    "mahcubiyetin-yonunu-degistiren-saka.html": {
+      "english": "en/a-joke-that-reframed-embarrassment.html",
+      "source_sha256": "56af0f7b480d555ad7929dd00aa22b2a7954d1fa44986cf043ca84cab96e12ca",
+      "english_sha256": "96db05ef48a3f5725633a4c2152d48b8ef88b7d1f330ce0cc56f496b8027c3ad"
     }
   }
 }
