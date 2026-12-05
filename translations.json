@@ -133,8 +133,8 @@
     },
     "kitaplar.html": {
       "english": "en/kitaplar.html",
-      "source_sha256": "ec850ee85943319b4fca19441cdd8c17ef62ff3bb9610e92e0ac222b89ce9066",
-      "english_sha256": "1515c67079fb6cd3c461441da4195af99a2dcbebc8f1d9cf5d3ed7bb3b238e30"
+      "source_sha256": "1399daaa331076786a152c1c8039caec2276c9bc277abeffd55d7440bee78ce4",
+      "english_sha256": "0bfa80984ff066baf7cf5dd662d4152b0a28f202a915425be0fd15e6bc4debef"
     },
     "kitaplar/ibn-haldunla-devlet-refah-ve-cozulme.html": {
       "english": "en/kitaplar/ibn-haldunla-devlet-refah-ve-cozulme.html",
@@ -335,6 +335,11 @@
       "english": "en/a-joke-that-reframed-embarrassment.html",
       "source_sha256": "0351435cb2a9d21d3359b48bead892680bcbd51814a5cae97a26db314e04d512",
       "english_sha256": "35a59024de06e10dfd6677480f659bf3b60564ec388d66174cad7fb7855f76f1"
+    },
+    "dusuncenin-ruhu.html": {
+      "english": "en/dusuncenin-ruhu.html",
+      "source_sha256": "29212ee857e9e2090a7934c7566cd8a15998e65e90994a3df6e6545d8d8cdad2",
+      "english_sha256": "6430409d1b65a6662c5271bf0bf10527c9759c3ee41b80905d0fdaece4d76933"
     }
   }
 }
