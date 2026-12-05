@@ -93,8 +93,8 @@
     },
     "index.html": {
       "english": "en/index.html",
-      "source_sha256": "61f8e8312bcecf4930136352364040b81924b7e8298cc43c2e5ebecf7f68989e",
-      "english_sha256": "d2420e5056f880fd6f4354eb85361ee12790754019c32d5f084d8049d84cf1a5"
+      "source_sha256": "51fb96d6f53d99cadcc944ad22bd03230834dcbb8f989fa64b5e5b7340c72c24",
+      "english_sha256": "742d0c02c5d203a2aac177259330aad4e7fb97ac27d687ef98cd80e9838b6e02"
     },
     "insan-ozgurluk-sorumluluk.html": {
       "english": "en/insan-ozgurluk-sorumluluk.html",
@@ -263,8 +263,8 @@
     },
     "yazilar.html": {
       "english": "en/yazilar.html",
-      "source_sha256": "48ac5e28ba66de1d4cd0ba59fc1fdcf73b50e9d26607afadff81af970574d195",
-      "english_sha256": "295fd2c71111aa95ceaa14ccc6bf67d15d679ea034247d9c8c5716c86952e838"
+      "source_sha256": "cb1384684eaeb61d9efe101fbdba2d4b0a897176a3a72264d7ff911c057d4031",
+      "english_sha256": "534a759b029a23987fb216fde9eb1eeca68bde7071ece7a859f04b8a1dc2fec7"
     },
     "yonetici-degisikligi-kamu-hizmetini-nasil-tazeler.html": {
       "english": "en/yonetici-degisikligi-kamu-hizmetini-nasil-tazeler.html",
@@ -325,6 +325,11 @@
       "english": "en/the-sociology-of-arda-guler.html",
       "source_sha256": "415b1b4d24ace001c22e0e8111d085b5296833976a3a98a6bd52011f98e407b5",
       "english_sha256": "406141c88dfb14ecc0a589070437af0984582c7357b6d3250a10991835e094c2"
+    },
+    "sandiktan-aday-listesine.html": {
+      "english": "en/from-the-ballot-box-to-the-candidate-list.html",
+      "source_sha256": "63fc3913dcf58fdc55142b32cc524d60211ba6c22cb24291a7300e224142baaf",
+      "english_sha256": "d601acf8d26c01bef251a079dbde5a16def69cc53f491fad0675eb828f4eba97"
     }
   }
 }
