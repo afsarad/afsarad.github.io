@@ -93,8 +93,8 @@
     },
     "index.html": {
       "english": "en/index.html",
-      "source_sha256": "51fb96d6f53d99cadcc944ad22bd03230834dcbb8f989fa64b5e5b7340c72c24",
-      "english_sha256": "742d0c02c5d203a2aac177259330aad4e7fb97ac27d687ef98cd80e9838b6e02"
+      "source_sha256": "18909afc0b632c3a17bcf304b19f10cee9835a2ba80d6107018054b431d421ae",
+      "english_sha256": "f507e5c2e0de044a54b749612c11a0d1bee1245020910333082826a4487575fb"
     },
     "insan-ozgurluk-sorumluluk.html": {
       "english": "en/insan-ozgurluk-sorumluluk.html",
@@ -318,8 +318,8 @@
     },
     "gundemin-sosyolojisi.html": {
       "english": "en/sociology-of-current-affairs.html",
-      "source_sha256": "923d9c6d60925ad65e40cb0d9e1e24c8b44eeb8a53f98690765592639a52d294",
-      "english_sha256": "4d08981f1c5bc14ed787e19e0b6865d7703d10ad02dc31f338116337ba87440e"
+      "source_sha256": "cda7686cee4bf7356c48638b63fd4ae7eb76f055c5135ed1d4ec0cac22fbc43d",
+      "english_sha256": "08167ea949416f500c6ce82ed371a9f44a87241c114210a646ae47e24005f80c"
     },
     "arda-guler-sosyolojisi.html": {
       "english": "en/the-sociology-of-arda-guler.html",
@@ -340,6 +340,11 @@
       "english": "en/dusuncenin-ruhu.html",
       "source_sha256": "fec9d55f36d0f463c4bf6256290773c274cec47ec9fb11fbbc3124b0ff5264d6",
       "english_sha256": "f74db302d8ac67da00544b0cc20b894a56386b025a2a21fc95e1eb4753b4604d"
+    },
+    "bir-tepsi-baklava-ortak-miras.html": {
+      "english": "en/a-tray-of-baklava-shared-heritage.html",
+      "source_sha256": "fd0c0210ad1253a950887eea66dde0213211b399c9d2a7a8abb7fcfdc862455e",
+      "english_sha256": "c0c78857171d58b1caea42228e91b52b7769bbcd6605975ecc6034085b4ad959"
     }
   }
 }
