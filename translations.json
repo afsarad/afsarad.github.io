@@ -348,8 +348,13 @@
     },
     "irrara.html": {
       "english": "en/irrara.html",
-      "source_sha256": "6a97146d5658e585ee51b7b44a4b7f0e798d8df3e7542c28e7d671d0b62139d2",
-      "english_sha256": "ba0e3c0b9e35672444e9c963b3a3d98d84b03249d130014d0157a3eda423e024"
+      "source_sha256": "2bf4e9127213b29926ba665d0f9ec0a8722c6a327b4832b6fc25195bbf599f28",
+      "english_sha256": "128eb72ffa6c7d77152a79a701639746722238ebc6ba66738027adf1f9659aab"
+    },
+    "irrara-acilan-ve-kapanan-yollar.html": {
+      "english": "en/irrara-acilan-ve-kapanan-yollar.html",
+      "source_sha256": "f37ddda683da2d6b3ae066a845d89af939ca26d3d1ce334a04459821a74c0f7d",
+      "english_sha256": "507cbd9881ce5bb94bed6838c03c0c76bc2ffadfc6675aeb89701cc88e53d94a"
     }
   }
 }
