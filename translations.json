@@ -93,8 +93,8 @@
     },
     "index.html": {
       "english": "en/index.html",
-      "source_sha256": "f031f501c99a31ab504d9f34333af7ef94cc9bbe05636eaee65d344fbe2869f8",
-      "english_sha256": "d79e4d819a33afdf46b5e27dd79445bcefb730aaf4e5ee0d3919e1ec1f724843"
+      "source_sha256": "ab9d352cf51a8d7e45df6c690b83602edc1dfb5aba452dd303f5b73f1bbeeee6",
+      "english_sha256": "7206b4fe8c208a449740194efb4a42f3067984949b9c7716521ad6f132f4aadc"
     },
     "insan-ozgurluk-sorumluluk.html": {
       "english": "en/insan-ozgurluk-sorumluluk.html",
@@ -318,8 +318,8 @@
     },
     "gundemin-sosyolojisi.html": {
       "english": "en/sociology-of-current-affairs.html",
-      "source_sha256": "cda7686cee4bf7356c48638b63fd4ae7eb76f055c5135ed1d4ec0cac22fbc43d",
-      "english_sha256": "08167ea949416f500c6ce82ed371a9f44a87241c114210a646ae47e24005f80c"
+      "source_sha256": "6f0ce062eefaa3ec494276390a9039437f347a5511f26955d0307328ab972e31",
+      "english_sha256": "0b348a5f3060151f3495e58cdf0a1688766c8d74e0e7f8844871dc52d075e400"
     },
     "arda-guler-sosyolojisi.html": {
       "english": "en/the-sociology-of-arda-guler.html",
@@ -355,6 +355,11 @@
       "english": "en/irrara-acilan-ve-kapanan-yollar.html",
       "source_sha256": "f37ddda683da2d6b3ae066a845d89af939ca26d3d1ce334a04459821a74c0f7d",
       "english_sha256": "507cbd9881ce5bb94bed6838c03c0c76bc2ffadfc6675aeb89701cc88e53d94a"
+    },
+    "butce-mecliste-gorusulurken-halk-nerede.html": {
+      "english": "en/where-are-the-people-in-the-budget-debate.html",
+      "source_sha256": "436f12c0c3daee0d366a2f500b5e1d20f225bd97b4019ff7f683df12fe3e71bd",
+      "english_sha256": "02b1f9bc33e0587ec83c650a8a1a1c65c18b809ba79314289b1f58ea79b531c5"
     }
   }
 }
