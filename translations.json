@@ -93,8 +93,8 @@
     },
     "index.html": {
       "english": "en/index.html",
-      "source_sha256": "ab9d352cf51a8d7e45df6c690b83602edc1dfb5aba452dd303f5b73f1bbeeee6",
-      "english_sha256": "7206b4fe8c208a449740194efb4a42f3067984949b9c7716521ad6f132f4aadc"
+      "source_sha256": "3d395d0dba7dcfb2683736c653823fe34d94b256e4be7baf56625000e8ae2eeb",
+      "english_sha256": "ab97115707aa35a8120c34a8903880a07ba68c7b9d9ace5a07007f420bdac9f1"
     },
     "insan-ozgurluk-sorumluluk.html": {
       "english": "en/insan-ozgurluk-sorumluluk.html",
@@ -318,8 +318,8 @@
     },
     "gundemin-sosyolojisi.html": {
       "english": "en/sociology-of-current-affairs.html",
-      "source_sha256": "6f0ce062eefaa3ec494276390a9039437f347a5511f26955d0307328ab972e31",
-      "english_sha256": "0b348a5f3060151f3495e58cdf0a1688766c8d74e0e7f8844871dc52d075e400"
+      "source_sha256": "74463c85c7c63bd5d20dc92017791f60837500f399b838fe81ae5b47df3ece0d",
+      "english_sha256": "31bb2c118eddca0f6ba7b30f029a7eb8ccd15ef35b863d5de2258cb7e501897f"
     },
     "arda-guler-sosyolojisi.html": {
       "english": "en/the-sociology-of-arda-guler.html",
@@ -360,6 +360,11 @@
       "english": "en/where-are-the-people-in-the-budget-debate.html",
       "source_sha256": "436f12c0c3daee0d366a2f500b5e1d20f225bd97b4019ff7f683df12fe3e71bd",
       "english_sha256": "02b1f9bc33e0587ec83c650a8a1a1c65c18b809ba79314289b1f58ea79b531c5"
+    },
+    "bir-omur-bir-evren.html": {
+      "english": "en/one-lifetime-one-universe.html",
+      "source_sha256": "5c821d8e63cc9068b438f6c26ac347ca396744436c97b02245abbbf79650e59e",
+      "english_sha256": "097e82e238b95ef575bdac6ba9eb83027f182e84629d021b228df75a4a2279e7"
     }
   }
 }
