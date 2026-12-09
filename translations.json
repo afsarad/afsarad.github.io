@@ -93,8 +93,8 @@
     },
     "index.html": {
       "english": "en/index.html",
-      "source_sha256": "3d395d0dba7dcfb2683736c653823fe34d94b256e4be7baf56625000e8ae2eeb",
-      "english_sha256": "ab97115707aa35a8120c34a8903880a07ba68c7b9d9ace5a07007f420bdac9f1"
+      "source_sha256": "e6153fe897e7ecdfbe14676d78f0611253851655ced5ea35cdfb23f164a194bd",
+      "english_sha256": "53c72705ac49773883b2e406f884be774542fd52934465a7515da7c10929a97c"
     },
     "insan-ozgurluk-sorumluluk.html": {
       "english": "en/insan-ozgurluk-sorumluluk.html",
@@ -318,8 +318,8 @@
     },
     "gundemin-sosyolojisi.html": {
       "english": "en/sociology-of-current-affairs.html",
-      "source_sha256": "74463c85c7c63bd5d20dc92017791f60837500f399b838fe81ae5b47df3ece0d",
-      "english_sha256": "31bb2c118eddca0f6ba7b30f029a7eb8ccd15ef35b863d5de2258cb7e501897f"
+      "source_sha256": "a21c7c06e2d13ac6af2dcee991b49c1ddffceef13b8419a9fc817f82bae5dd76",
+      "english_sha256": "d19591b41b6692f5489f9c53d34a2e3e56ecccaf252b6e42fb428d2980c03799"
     },
     "arda-guler-sosyolojisi.html": {
       "english": "en/the-sociology-of-arda-guler.html",
@@ -365,6 +365,11 @@
       "english": "en/one-lifetime-one-universe.html",
       "source_sha256": "5c821d8e63cc9068b438f6c26ac347ca396744436c97b02245abbbf79650e59e",
       "english_sha256": "097e82e238b95ef575bdac6ba9eb83027f182e84629d021b228df75a4a2279e7"
+    },
+    "bir-test-hastaya-nasil-ulasir.html": {
+      "english": "en/how-does-a-test-reach-a-patient.html",
+      "source_sha256": "f0d81cf465df75af13df95c051046ac63e92cd28d865f056eadae47699e3f977",
+      "english_sha256": "d392669cbdf2ea29a2a3822fef502237ac0e39e6d852b5841e1504842d13e0a2"
     }
   }
 }
