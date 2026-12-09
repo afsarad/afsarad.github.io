@@ -183,8 +183,8 @@
     },
     "risale-i-nur-kulliyati-sosyolojisi.html": {
       "english": "en/risale-i-nur-kulliyati-sosyolojisi.html",
-      "source_sha256": "30fa8f3fbe9f5c77f7bba5125d9f98846e395273621b6a6c2ac18a27efdc1fc5",
-      "english_sha256": "8d8f602ec839526e390733856cae5ce41977ddf02eede3bc904e449c1061339f"
+      "source_sha256": "01cef11ed31b65577097f86f24c99e6a8d95c48a1396cf7db12037ef069402e3",
+      "english_sha256": "4859b3e816f1b1e2b388eff89612a847941221a3e27840984cdff94ad4a61724"
     },
     "risale-i-nur-modern-insan-ihtiyac-arzu-anlam.html": {
       "english": "en/risale-i-nur-modern-insan-ihtiyac-arzu-anlam.html",
@@ -370,6 +370,11 @@
       "english": "en/how-does-a-test-reach-a-patient.html",
       "source_sha256": "5defbd73f64dc66d91580233037fa4b6cb3f0d09cbf64fcb8f8176097bf1b0c3",
       "english_sha256": "c05f90ea175e742dc145d75df3b6cccd7385a6e12ba2e39df05a2cf0e6e339d3"
+    },
+    "risale-i-nur-regaib-dua-kardeslik.html": {
+      "english": "en/risale-i-nur-regaib-dua-kardeslik.html",
+      "source_sha256": "699251450b563f2a5c7088e6b617a35b387b836aa2dcbf78327e594581dc93d9",
+      "english_sha256": "31ba2ba1479d70cd80f5f0e2834c7efdcc7f9234f256c7149a00d58b4326990e"
     }
   }
 }
