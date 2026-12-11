@@ -93,8 +93,8 @@
     },
     "index.html": {
       "english": "en/index.html",
-      "source_sha256": "e6153fe897e7ecdfbe14676d78f0611253851655ced5ea35cdfb23f164a194bd",
-      "english_sha256": "53c72705ac49773883b2e406f884be774542fd52934465a7515da7c10929a97c"
+      "source_sha256": "c59091349dd699633a4c77d273ff15cfb8cc18726abf5b27478ac083efbd2558",
+      "english_sha256": "c4637a82dba43fd16b8868950049752489d1cc5412de48886aef7ede0d8f87d3"
     },
     "insan-ozgurluk-sorumluluk.html": {
       "english": "en/insan-ozgurluk-sorumluluk.html",
@@ -318,8 +318,8 @@
     },
     "gundemin-sosyolojisi.html": {
       "english": "en/sociology-of-current-affairs.html",
-      "source_sha256": "a21c7c06e2d13ac6af2dcee991b49c1ddffceef13b8419a9fc817f82bae5dd76",
-      "english_sha256": "d19591b41b6692f5489f9c53d34a2e3e56ecccaf252b6e42fb428d2980c03799"
+      "source_sha256": "cff43a4fcb0017f978b2be843bcc25caada12ca36321bd36f033de3068e23563",
+      "english_sha256": "c6e4727f0054f73b04222e4ee48b785d1001de758f8a83514818b2561871508e"
     },
     "arda-guler-sosyolojisi.html": {
       "english": "en/the-sociology-of-arda-guler.html",
@@ -375,6 +375,11 @@
       "english": "en/risale-i-nur-regaib-dua-kardeslik.html",
       "source_sha256": "699251450b563f2a5c7088e6b617a35b387b836aa2dcbf78327e594581dc93d9",
       "english_sha256": "31ba2ba1479d70cd80f5f0e2834c7efdcc7f9234f256c7149a00d58b4326990e"
+    },
+    "antalyadan-fabrikaya-karbonun-bedeli.html": {
+      "english": "en/from-antalya-to-the-factory-floor.html",
+      "source_sha256": "21f6f00651b17eae0744df0da0d1c61e9a39a64d82d398e668ea43ca0bd1fc86",
+      "english_sha256": "07fac4d6a8af3b54a4c7cc975594d3925699f44262ee66dcbaa5e74653510f4c"
     }
   }
 }
