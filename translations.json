@@ -318,8 +318,8 @@
     },
     "gundemin-sosyolojisi.html": {
       "english": "en/sociology-of-current-affairs.html",
-      "source_sha256": "cff43a4fcb0017f978b2be843bcc25caada12ca36321bd36f033de3068e23563",
-      "english_sha256": "c6e4727f0054f73b04222e4ee48b785d1001de758f8a83514818b2561871508e"
+      "source_sha256": "5bd8c2d2513dab93a2e32a7aba7f7d54e44ed9e1fe05de3fc0e55fcb1d13a831",
+      "english_sha256": "b9c9270cc7494c6006d7429bf58d315a1a230a6822eed1137b42471e2dfea438"
     },
     "arda-guler-sosyolojisi.html": {
       "english": "en/the-sociology-of-arda-guler.html",
@@ -380,6 +380,11 @@
       "english": "en/from-antalya-to-the-factory-floor.html",
       "source_sha256": "21f6f00651b17eae0744df0da0d1c61e9a39a64d82d398e668ea43ca0bd1fc86",
       "english_sha256": "07fac4d6a8af3b54a4c7cc975594d3925699f44262ee66dcbaa5e74653510f4c"
+    },
+    "tandoganda-kimin-talebi-kimin-destegi.html": {
+      "english": "en/whose-demand-whose-support-at-tandogan.html",
+      "source_sha256": "3cf0545a66dd0aa11cfa8e0c45a25047d8c72c7d316eaaa16d107ebbac9d618c",
+      "english_sha256": "a1e9328c38e604c8916e688f4ebcd8acd136c10532301cd7afb2f13c0cd3c0fb"
     }
   }
 }
