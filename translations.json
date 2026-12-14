@@ -93,8 +93,8 @@
     },
     "index.html": {
       "english": "en/index.html",
-      "source_sha256": "c59091349dd699633a4c77d273ff15cfb8cc18726abf5b27478ac083efbd2558",
-      "english_sha256": "c4637a82dba43fd16b8868950049752489d1cc5412de48886aef7ede0d8f87d3"
+      "source_sha256": "bbc876d84e0cb3960606b624822469159ca63c4b5771ebbf60cfe617687a3e82",
+      "english_sha256": "4b8868d54f0fe769c16ca6c125dcc7f0cfd77a826777986a93867c687bca1401"
     },
     "insan-ozgurluk-sorumluluk.html": {
       "english": "en/insan-ozgurluk-sorumluluk.html",
@@ -263,8 +263,8 @@
     },
     "yazilar.html": {
       "english": "en/yazilar.html",
-      "source_sha256": "a82cd7ddfec1e0f004e741a3c467716b8901c32ffff84116891f3eeb6b609669",
-      "english_sha256": "ba78bb97a122317e9bca9cbca6400112e29fa95c378e5831f5855901fee1cd0f"
+      "source_sha256": "e2aa5129c3e12509ee02697d921cbd66708a77454cbfee8d78c2252a5f60ba07",
+      "english_sha256": "70db39c222167ae1d27501c211fbfbf69ed3a2fbfb31d859744108eaf9c78f82"
     },
     "yonetici-degisikligi-kamu-hizmetini-nasil-tazeler.html": {
       "english": "en/yonetici-degisikligi-kamu-hizmetini-nasil-tazeler.html",
@@ -318,8 +318,8 @@
     },
     "gundemin-sosyolojisi.html": {
       "english": "en/sociology-of-current-affairs.html",
-      "source_sha256": "de228f4736102f3cf60e02ae22cf0237b736f79afe7138341ebcd240f211b936",
-      "english_sha256": "29ffdb51388520de247f745f6825946433b2002e7b51c9a73486c24631b4ca7d"
+      "source_sha256": "ce7ad2f942492de2b0fa36c80a4e1d58411478962426a7549a0a096172e7bcdf",
+      "english_sha256": "4681e30922f4cab86823a1233dc028c0985cfb39e2a8f1659534193dac1a4863"
     },
     "arda-guler-sosyolojisi.html": {
       "english": "en/the-sociology-of-arda-guler.html",
@@ -390,6 +390,16 @@
       "english": "en/a-childs-access-to-treatment.html",
       "source_sha256": "0aaf038955b5a079756cc3feeb31e7a928878fe980f5b21b6446bfe135b4652c",
       "english_sha256": "5e1444a7249231f2c148126fdb7941c9a9fd0fe1b54afb22196751930578f1f4"
+    },
+    "refah-ve-asgari-ucret.html": {
+      "english": "en/prosperity-and-minimum-wages.html",
+      "source_sha256": "ab10dcf68e7416f17984885780338da896f60b23daafd9aa5c48756cad83fa3d",
+      "english_sha256": "2fc7245a85584b7cc050135dcce8f34b13b76949c0cafe3c19c7cffca351c661"
+    },
+    "uluslararasi-ticaret-ve-ekonomi-sosyolojisi.html": {
+      "english": "en/sociology-of-international-trade-and-the-economy.html",
+      "source_sha256": "6354d56779fb050a4c2d71da58a19480aaa90fe1a9600b85d83deaa50a6ea0c4",
+      "english_sha256": "f1a0399eb4bf1f8e52c0973751205c68052184a03c0c8cc8a011d4aa764211c2"
     }
   }
 }
