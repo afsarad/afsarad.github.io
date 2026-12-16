@@ -28,7 +28,9 @@ def check():
   if not (ROOT/source).exists() or not (ROOT/target).exists():continue
   tr=Page((ROOT/source).read_text());en=Page((ROOT/target).read_text());url='https://afsarad.github.io/'
   if en.language!='en':errors.append('Wrong language: '+target)
-  if tr.alternates.get('en')!=url+target or en.alternates.get('tr')!=url+source:errors.append('Missing reciprocal language links: '+source)
+  # The Turkish home page has a root canonical; other pages keep their explicit paths.
+  tr_url=url if source=='index.html' and tr.canonical==url else url+source
+  if tr.alternates.get('en')!=url+target or en.alternates.get('tr')!=tr_url:errors.append('Missing reciprocal language links: '+source)
   if en.canonical!=url+target:errors.append('Wrong canonical: '+target)
  if errors:
   print('\n'.join(errors));return 1

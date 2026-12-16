@@ -64,7 +64,7 @@
     "goc-politikalari-ve-toplumsal-guvenlik.html": {
       "english": "en/goc-politikalari-ve-toplumsal-guvenlik.html",
       "source_sha256": "10dcdd1632e1c88f712465ad44df5c7b3cac66ff0cd95671a2dcf37983f30285",
-      "english_sha256": "cec9724da7a135ea6a0da282c6a0608c018fb77ad6485e595525c91befeb609c"
+      "english_sha256": "7b3ad00aec693de71fc7e5f2ce628a1f2028b8c4cba65975fa00d7a795f2e1a2"
     },
     "hangi-sonuc-bizi-ikna-eder.html": {
       "english": "en/hangi-sonuc-bizi-ikna-eder.html",
@@ -73,13 +73,13 @@
     },
     "ibni-haldun-ve-machiavelli.html": {
       "english": "en/ibni-haldun-ve-machiavelli.html",
-      "source_sha256": "b018533c1200459eb58a10507d927cd0ab793a9ad560a654ca9e908c57f0537b",
-      "english_sha256": "cb48303f0ac93008e6a5201a02794aad95f82f9f8ec109a1db1036d83ef6ae2e"
+      "source_sha256": "f6551f5e69e60f55bb2bc173c9c60b549574a8eebe0e550d0a13db5c02f636c8",
+      "english_sha256": "31d50ffab906f525f2630cb3130235fa3c62744bf369e729becd5d903532682c"
     },
     "ibni-haldunu-anlamak.html": {
       "english": "en/ibni-haldunu-anlamak.html",
-      "source_sha256": "24adf6f0258b678ed745a0102cf78893366686c83ff0919bca1cd1898e645ace",
-      "english_sha256": "d374ef4eaa0e34768b5ec16d4d63a1871fa2bea98c2b8213b7c410a5cd4d673c"
+      "source_sha256": "52f47b001a9d984590ebc2b55ccd245bd0c7f3d098d0747cfc0e4248ecbfe111",
+      "english_sha256": "49941a9003944cf3fd130d94a85b9dd78a881b10f5acc347c783d7eba5eddda3"
     },
     "iktidar-siyasal-gercekcilik.html": {
       "english": "en/iktidar-siyasal-gercekcilik.html",
@@ -93,8 +93,8 @@
     },
     "index.html": {
       "english": "en/index.html",
-      "source_sha256": "bbc876d84e0cb3960606b624822469159ca63c4b5771ebbf60cfe617687a3e82",
-      "english_sha256": "4b8868d54f0fe769c16ca6c125dcc7f0cfd77a826777986a93867c687bca1401"
+      "source_sha256": "b1716ff2095f3bef36d136848afe5da70f2d9ed7ef27d2330e84e7cbb5206667",
+      "english_sha256": "60cc2d0cd6c9957fb341cde04dcc9ca2784dcb9b6440902517aec18efe2b7048"
     },
     "insan-ozgurluk-sorumluluk.html": {
       "english": "en/insan-ozgurluk-sorumluluk.html",
@@ -113,8 +113,8 @@
     },
     "istikrar-egitim-erdem-ekonomik-duzen.html": {
       "english": "en/istikrar-egitim-erdem-ekonomik-duzen.html",
-      "source_sha256": "b9cc2f1241de50967dd0c3b3f73c8867c916c0a6b10f2b6bfc978ee2d3802e3a",
-      "english_sha256": "b336bf874d8cddc90ad2cb7498d66044d659be61d8f52d2bc831fa0ef93fd753"
+      "source_sha256": "79205426c0137b643c1cb903870470af5017f9dff873e31be62749350edd8fba",
+      "english_sha256": "75310d4e02e4b1e072b06ec1c76d0d72366399a2aa55c3d5b1daeddb4cbe1039"
     },
     "istikrardan-insan-bikar-mi.html": {
       "english": "en/istikrardan-insan-bikar-mi.html",
@@ -158,8 +158,8 @@
     },
     "mekanda-kalan-insan-izi.html": {
       "english": "en/mekanda-kalan-insan-izi.html",
-      "source_sha256": "2a96d7be3bafa573314337f11c1c118f96b9803a4fa5bc96e15b1d3b00a3b0d0",
-      "english_sha256": "f7c0cbf8ef6da1eba0cc4e31a049c8b85bb0c2fdcdca99b7f6e82d480280463d"
+      "source_sha256": "08cda80e13d7dfa47b597cba2a0299bcb7a2207a932f28096f9a750a940c36b3",
+      "english_sha256": "77514187cf76511f88df891e95a0d3664b8de9cc3dcb58c39dd40c61e43f211f"
     },
     "risale-i-nur-birlikte-olmak.html": {
       "english": "en/risale-i-nur-birlikte-olmak.html",
@@ -229,7 +229,7 @@
     "toplumsal-hayatin-sonbahari.html": {
       "english": "en/toplumsal-hayatin-sonbahari.html",
       "source_sha256": "8b2bccad8228d952830fce1b0a67cba3d819394fc5fb1aa08c43a301332d90b5",
-      "english_sha256": "fbcdf2ae1d51f6214eee46383a1ec98225c501d7abb718ca0f2fa71bfa57cab8"
+      "english_sha256": "c99b88f784b81db6d353e7e0d56fd5a938ce878d7b60c2be92bb0f81b077d0ee"
     },
     "toplumsal-iliskiler-ve-gorunmeyen-suistimaller.html": {
       "english": "en/toplumsal-iliskiler-ve-gorunmeyen-suistimaller.html",
@@ -244,7 +244,7 @@
     "yapay-zeka-dusunsel-sinerji.html": {
       "english": "en/yapay-zeka-dusunsel-sinerji.html",
       "source_sha256": "914ff880908b49c194bfda78e8abf0688b75b982961422481cdbd68d6364b6a3",
-      "english_sha256": "9e34b00a170f951ad8eedc5ab1fc79e87646023f47fe487e1e56120f7a4f3e1d"
+      "english_sha256": "228c3922b9dbda93aecca74906e615245dc781f59c977c5d7159b6e18a1d4d6d"
     },
     "yapay-zeka-nedir-nasil-kullanilir.html": {
       "english": "en/yapay-zeka-nedir-nasil-kullanilir.html",
@@ -253,18 +253,18 @@
     },
     "yapay-zeka-reklamlarinda-karsilastirma-ve-fayda-2.html": {
       "english": "en/yapay-zeka-reklamlarinda-karsilastirma-ve-fayda-2.html",
-      "source_sha256": "3ac6d6a6042c47978ad2971039384d6012df6fe6a0b020c7a2b6cd3c00dcbb33",
-      "english_sha256": "201312fff9e646f656cd7048692c857c2ca53f44e81e75ff6263500cd34027cb"
+      "source_sha256": "124a49c5f2d47b03d92b9f94da03c96bc2fcd8cd7d6e3b255b72fa080cfab416",
+      "english_sha256": "8eab99d2e2cba35fbadc5375ca4f2bf0e2a18d49649bbf2ff1f57f9b95d21ea4"
     },
     "yapay-zeka-reklamlarinda-karsilastirma-ve-fayda.html": {
       "english": "en/yapay-zeka-reklamlarinda-karsilastirma-ve-fayda.html",
-      "source_sha256": "ff519b294e46121166ef553e7232f0c8411190b6ac6f97a604f9db4de9039c9d",
+      "source_sha256": "9f0ba7c27a9049030af2b3f77135de9f559ce8764a21caee1c65da3d816636c7",
       "english_sha256": "b64099e598fd257f0bf14b48184cb16fab38a7030094e84ed1c004ff92058ad6"
     },
     "yazilar.html": {
       "english": "en/yazilar.html",
-      "source_sha256": "e2aa5129c3e12509ee02697d921cbd66708a77454cbfee8d78c2252a5f60ba07",
-      "english_sha256": "70db39c222167ae1d27501c211fbfbf69ed3a2fbfb31d859744108eaf9c78f82"
+      "source_sha256": "0e8c41ce392dd1486ad425d9007cb85d10f61fb9edf601c02358a1dc4277ce62",
+      "english_sha256": "d4e6ea7157a2c2bc1ff57982eb3440d52071fb96217b383a872267e2ab4d2504"
     },
     "yonetici-degisikligi-kamu-hizmetini-nasil-tazeler.html": {
       "english": "en/yonetici-degisikligi-kamu-hizmetini-nasil-tazeler.html",
@@ -318,8 +318,8 @@
     },
     "gundemin-sosyolojisi.html": {
       "english": "en/sociology-of-current-affairs.html",
-      "source_sha256": "ce7ad2f942492de2b0fa36c80a4e1d58411478962426a7549a0a096172e7bcdf",
-      "english_sha256": "4681e30922f4cab86823a1233dc028c0985cfb39e2a8f1659534193dac1a4863"
+      "source_sha256": "e3f82d0419bb83cdd07268727041b4b9129ab215280299b3e880f841474e4a36",
+      "english_sha256": "ca2de578397eec74282c6751503b4b1894b20ef53f73c586088dffb2d0e64168"
     },
     "arda-guler-sosyolojisi.html": {
       "english": "en/the-sociology-of-arda-guler.html",
@@ -400,6 +400,11 @@
       "english": "en/sociology-of-international-trade-and-the-economy.html",
       "source_sha256": "6354d56779fb050a4c2d71da58a19480aaa90fe1a9600b85d83deaa50a6ea0c4",
       "english_sha256": "f1a0399eb4bf1f8e52c0973751205c68052184a03c0c8cc8a011d4aa764211c2"
+    },
+    "asgari-ucret-alana-az-verene-cok.html": {
+      "english": "en/asgari-ucret-alana-az-verene-cok.html",
+      "source_sha256": "be04bcac0298c0e90d6d1a19ec19eca70dee5ad66f5dbdb0f6b8b4e015b58a5a",
+      "english_sha256": "f7edf8f027a3981de1f7acd93cdd9e4d61ecca0044e039469292fd43d399abc6"
     }
   }
 }
