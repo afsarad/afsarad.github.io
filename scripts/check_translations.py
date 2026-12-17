@@ -18,7 +18,7 @@ class Page(HTMLParser):
   if tag=='link' and a.get('rel')=='canonical':self.canonical=a.get('href')
 def check():
  manifest=json.loads((ROOT/'translations.json').read_text());errors=[]
- records=manifest['pages'];actual=pages()
+ records=manifest['pages'];landings=manifest.get('localized_landings',{});actual=pages()-set(landings)
  if actual!=set(records):errors.append('Update translations.json: new or removed Turkish page detected: '+str(actual.symmetric_difference(records)))
  for source,entry in records.items():
   target=entry['english']
@@ -32,6 +32,25 @@ def check():
   tr_url=url if source=='index.html' and tr.canonical==url else url+source
   if tr.alternates.get('en')!=url+target or en.alternates.get('tr')!=tr_url:errors.append('Missing reciprocal language links: '+source)
   if en.canonical!=url+target:errors.append('Wrong canonical: '+target)
+ # Localized landing pages are distinct from full TR–EN article pairs.
+ # Verify each registered file, declared language, canonical, and reciprocal home links.
+ url='https://afsarad.github.io/'
+ homes={'tr':url,'en':url+'en/index.html'}
+ for path,entry in landings.items():
+  lang=entry['language']
+  if path!=lang+'/index.html' or lang in homes:
+   errors.append('Invalid localized landing record: '+path);continue
+  homes[lang]=url+path
+  p=ROOT/path
+  if not p.is_file():errors.append('Missing localized landing: '+path);continue
+  if digest(path)!=entry['sha256']:errors.append('Unreviewed localized landing: '+path)
+  page=Page(p.read_text())
+  if page.language!=lang or page.canonical!=url+path:errors.append('Wrong localized landing language or canonical: '+path)
+ for path in ['index.html','en/index.html',*landings]:
+  if not (ROOT/path).is_file():continue
+  page=Page((ROOT/path).read_text())
+  for lang,href in homes.items():
+   if page.alternates.get(lang)!=href:errors.append('Missing reciprocal localized home link: '+path+' '+lang)
  if errors:
   print('\n'.join(errors));return 1
  print(f'Validated {len(records)} Turkish–English page pairs; both editions match their reviewed content.');return 0

@@ -93,8 +93,8 @@
     },
     "index.html": {
       "english": "en/index.html",
-      "source_sha256": "8f75b6f34948ad83206ec7986663b3ad7b001beb6144484d7ebd1b01ec6a58f7",
-      "english_sha256": "df54a43116614118004d869614109bdb66bf783a466c3188a516274998d533cb"
+      "source_sha256": "cb77de332af552c9c96cafa141bdd8202561527a3dc6d45626d93f0ca3cf15dd",
+      "english_sha256": "af9f3ffc79a4faee96c82197b2b224ba6b8f6ad5cbfd13e42b730887f110c78c"
     },
     "insan-ozgurluk-sorumluluk.html": {
       "english": "en/insan-ozgurluk-sorumluluk.html",
@@ -133,8 +133,8 @@
     },
     "kitaplar.html": {
       "english": "en/kitaplar.html",
-      "source_sha256": "8416f4dcb424e1916e3069d70fd66dec2c0a2c70a9fd749ec2ce39b67f8acd60",
-      "english_sha256": "a0ee6eea2cd0403836d391b39b953997a2770456b4f8d196367bc0fc53853cd1"
+      "source_sha256": "8f8a1dfa914e224190b34e03f2922389899915f442af749a78acea1c588377a9",
+      "english_sha256": "57be86eaec4ad62862647e02af66608196a4ccea3f8b261c8112da88d2f3a9b3"
     },
     "kitaplar/ibn-haldunla-devlet-refah-ve-cozulme.html": {
       "english": "en/kitaplar/ibn-haldunla-devlet-refah-ve-cozulme.html",
@@ -405,6 +405,25 @@
       "english": "en/asgari-ucret-alana-az-verene-cok.html",
       "source_sha256": "e6b0411aa64ed6fb2115386f285de16eb3e65a57db9288a885d04151321f6a9a",
       "english_sha256": "bdd75774daa62fa9e3cf9998ca4541c630e49e43908ee7e0506fb30acc4cee37"
+    },
+    "irrara-yagmurun-cekildigi-yer.html": {
+      "english": "en/irrara-yagmurun-cekildigi-yer.html",
+      "source_sha256": "fe896a358b28ac520c0a7d5112081ef245b260022bb0e7942b60bcb1103ccfc2",
+      "english_sha256": "0ff596710d5aad71fa664cd95991bf000f513e02556e405ce17cdc58c1369358"
+    }
+  },
+  "localized_landings": {
+    "es/index.html": {
+      "language": "es",
+      "sha256": "df746badee93a09a89adc8cc706369739e5d50c67c9bc25171a3ff06cc4bac5a"
+    },
+    "hi/index.html": {
+      "language": "hi",
+      "sha256": "e879d57c9a7d194aa0d37a18710534e52b9b1b5268066ee9e9489d3ead2cb2be"
+    },
+    "zh/index.html": {
+      "language": "zh",
+      "sha256": "d3f144ae2a39e97707b897bed8e3a76525c886637b0247097f7b86fe1b72c31c"
     }
   }
 }
