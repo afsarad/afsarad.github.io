@@ -93,8 +93,8 @@
     },
     "index.html": {
       "english": "en/index.html",
-      "source_sha256": "cb77de332af552c9c96cafa141bdd8202561527a3dc6d45626d93f0ca3cf15dd",
-      "english_sha256": "af9f3ffc79a4faee96c82197b2b224ba6b8f6ad5cbfd13e42b730887f110c78c"
+      "source_sha256": "dbdfb407b5461644911cdb9998e555cd6c988cf2036b30432c8ccead56656aa0",
+      "english_sha256": "2fda1c4606492f1d31f5dc23b464b3d609e60879e95d1f6a3c128ed73551bcb1"
     },
     "insan-ozgurluk-sorumluluk.html": {
       "english": "en/insan-ozgurluk-sorumluluk.html",
@@ -318,8 +318,8 @@
     },
     "gundemin-sosyolojisi.html": {
       "english": "en/sociology-of-current-affairs.html",
-      "source_sha256": "e3f82d0419bb83cdd07268727041b4b9129ab215280299b3e880f841474e4a36",
-      "english_sha256": "ca2de578397eec74282c6751503b4b1894b20ef53f73c586088dffb2d0e64168"
+      "source_sha256": "f7f0dc00d53832744f6196ff769f4ef1af789cb34f078896a0f5dc51250ff64e",
+      "english_sha256": "208de6ba6918ea0dc2895f0c98b90cb1972343c9d55f09577052574ab7342a8b"
     },
     "arda-guler-sosyolojisi.html": {
       "english": "en/the-sociology-of-arda-guler.html",
@@ -410,6 +410,11 @@
       "english": "en/irrara-yagmurun-cekildigi-yer.html",
       "source_sha256": "fe896a358b28ac520c0a7d5112081ef245b260022bb0e7942b60bcb1103ccfc2",
       "english_sha256": "0ff596710d5aad71fa664cd95991bf000f513e02556e405ce17cdc58c1369358"
+    },
+    "insan-yalnizken-ne-kadar-insansa-o-kadar-insandir.html": {
+      "english": "en/insan-yalnizken-ne-kadar-insansa-o-kadar-insandir.html",
+      "source_sha256": "15556aaad62caff14b7705d3daee86bd1f0af97c5d4a564498fd5f1a6ee6818e",
+      "english_sha256": "5293e69a5501090dae947d4e41acd6e0295998cbca9eb50b5a622eddd5c54d62"
     }
   },
   "localized_landings": {
