@@ -133,8 +133,8 @@
     },
     "kitaplar.html": {
       "english": "en/kitaplar.html",
-      "source_sha256": "8f8a1dfa914e224190b34e03f2922389899915f442af749a78acea1c588377a9",
-      "english_sha256": "57be86eaec4ad62862647e02af66608196a4ccea3f8b261c8112da88d2f3a9b3"
+      "source_sha256": "fb0077aa42d57cdd3b535cb3476a39198d0b14892ad2934b02b72aa75043b66b",
+      "english_sha256": "4610f91df6c5dbbfb99c91274dba0c01cf56e7d460103fae40a26bd1527b7fb2"
     },
     "kitaplar/ibn-haldunla-devlet-refah-ve-cozulme.html": {
       "english": "en/kitaplar/ibn-haldunla-devlet-refah-ve-cozulme.html",
@@ -338,8 +338,8 @@
     },
     "dusuncenin-ruhu.html": {
       "english": "en/dusuncenin-ruhu.html",
-      "source_sha256": "fec9d55f36d0f463c4bf6256290773c274cec47ec9fb11fbbc3124b0ff5264d6",
-      "english_sha256": "f74db302d8ac67da00544b0cc20b894a56386b025a2a21fc95e1eb4753b4604d"
+      "source_sha256": "9cee32e33bad6ebc500ca5394bef4f565803398b811daad5b956035f6ceacfaf",
+      "english_sha256": "39e5d344c00fa9a53856b376652eb120acd06411769a2e0c4d10ba5c6dc88797"
     },
     "bir-tepsi-baklava-ortak-miras.html": {
       "english": "en/a-tray-of-baklava-shared-heritage.html",
