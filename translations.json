@@ -93,8 +93,8 @@
     },
     "index.html": {
       "english": "en/index.html",
-      "source_sha256": "b1716ff2095f3bef36d136848afe5da70f2d9ed7ef27d2330e84e7cbb5206667",
-      "english_sha256": "60cc2d0cd6c9957fb341cde04dcc9ca2784dcb9b6440902517aec18efe2b7048"
+      "source_sha256": "8f75b6f34948ad83206ec7986663b3ad7b001beb6144484d7ebd1b01ec6a58f7",
+      "english_sha256": "df54a43116614118004d869614109bdb66bf783a466c3188a516274998d533cb"
     },
     "insan-ozgurluk-sorumluluk.html": {
       "english": "en/insan-ozgurluk-sorumluluk.html",
@@ -248,8 +248,8 @@
     },
     "yapay-zeka-nedir-nasil-kullanilir.html": {
       "english": "en/yapay-zeka-nedir-nasil-kullanilir.html",
-      "source_sha256": "4cfd184f42adf5301be19cb21e202391b1561ee634405782a79f04858f99f5fe",
-      "english_sha256": "c6b865e6f3bc02e66461c837c10080e3c7032a987807680c1b0432eca01cd32f"
+      "source_sha256": "264a77e6dbfb4e782b105af9134ef4f0e6dd1ed4a2fd6ebee0d50dc40b048b38",
+      "english_sha256": "5fe072cdd20bca34ceadd1c734dffd7c24855285b47fd4a7361b6853a2316393"
     },
     "yapay-zeka-reklamlarinda-karsilastirma-ve-fayda-2.html": {
       "english": "en/yapay-zeka-reklamlarinda-karsilastirma-ve-fayda-2.html",
