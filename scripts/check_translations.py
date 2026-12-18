@@ -18,7 +18,10 @@ class Page(HTMLParser):
   if tag=='link' and a.get('rel')=='canonical':self.canonical=a.get('href')
 def check():
  manifest=json.loads((ROOT/'translations.json').read_text());errors=[]
- records=manifest['pages'];landings=manifest.get('localized_landings',{});actual=pages()-set(landings)
+ records=manifest['pages'];landings=manifest.get('localized_landings',{});localized=manifest.get('localized_articles',{})
+ localized_paths=[entry['path'] for variants in localized.values() for entry in variants.values()]
+ if len(localized_paths)!=len(set(localized_paths)):errors.append('Duplicate localized article path')
+ actual=pages()-set(landings)-set(localized_paths)
  if actual!=set(records):errors.append('Update translations.json: new or removed Turkish page detected: '+str(actual.symmetric_difference(records)))
  for source,entry in records.items():
   target=entry['english']
@@ -51,6 +54,26 @@ def check():
   page=Page((ROOT/path).read_text())
   for lang,href in homes.items():
    if page.alternates.get(lang)!=href:errors.append('Missing reciprocal localized home link: '+path+' '+lang)
+ # Full multilingual article editions are reviewed separately; require registered language,
+ # canonical, matching content digest and reciprocal alternates across every edition.
+ for source,variants in localized.items():
+  if source not in records:
+   errors.append('Localized article has no Turkish–English pair: '+source);continue
+  editions={'tr':source,'en':records[source]['english']}
+  for lang,entry in variants.items():
+   path=entry['path']
+   if lang not in homes or lang in ('tr','en') or not path.startswith(lang+'/') or path in landings or path in records:
+    errors.append('Invalid localized article record: '+path);continue
+   editions[lang]=path
+   if not (ROOT/path).is_file():errors.append('Missing localized article: '+path)
+   elif digest(path)!=entry['sha256']:errors.append('Unreviewed localized article: '+path)
+  for lang,path in editions.items():
+   if not (ROOT/path).is_file():continue
+   page=Page((ROOT/path).read_text())
+   if page.language!=lang or page.canonical!=url+path:errors.append('Wrong localized article language or canonical: '+path)
+   for other,target in editions.items():
+    if page.alternates.get(other)!=url+target:errors.append('Missing reciprocal localized article link: '+path+' '+other)
+   if page.alternates.get('x-default')!=url+source:errors.append('Missing x-default for localized article: '+path)
  if errors:
   print('\n'.join(errors));return 1
  print(f'Validated {len(records)} Turkish–English page pairs; both editions match their reviewed content.');return 0

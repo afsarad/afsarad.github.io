@@ -93,8 +93,8 @@
     },
     "index.html": {
       "english": "en/index.html",
-      "source_sha256": "dbdfb407b5461644911cdb9998e555cd6c988cf2036b30432c8ccead56656aa0",
-      "english_sha256": "2fda1c4606492f1d31f5dc23b464b3d609e60879e95d1f6a3c128ed73551bcb1"
+      "source_sha256": "15a862fbaa5a0f40c1b3a7319bf8d8717e5665aa1d7b81527fbf61bdf6b9621a",
+      "english_sha256": "28915f9d602049a6c5c38d2365aae135966456a8fe90e6c1920efefaf75632c5"
     },
     "insan-ozgurluk-sorumluluk.html": {
       "english": "en/insan-ozgurluk-sorumluluk.html",
@@ -263,8 +263,8 @@
     },
     "yazilar.html": {
       "english": "en/yazilar.html",
-      "source_sha256": "0e8c41ce392dd1486ad425d9007cb85d10f61fb9edf601c02358a1dc4277ce62",
-      "english_sha256": "d4e6ea7157a2c2bc1ff57982eb3440d52071fb96217b383a872267e2ab4d2504"
+      "source_sha256": "9c51f2291aede4f3a70ab910a18a8e60db9eb48d221cf9a358d44c11dfb1580e",
+      "english_sha256": "deb2be2f4862c8c2c32655af8b125e387df6be91efb86a11062898ddeb374bfe"
     },
     "yonetici-degisikligi-kamu-hizmetini-nasil-tazeler.html": {
       "english": "en/yonetici-degisikligi-kamu-hizmetini-nasil-tazeler.html",
@@ -318,8 +318,8 @@
     },
     "gundemin-sosyolojisi.html": {
       "english": "en/sociology-of-current-affairs.html",
-      "source_sha256": "f7f0dc00d53832744f6196ff769f4ef1af789cb34f078896a0f5dc51250ff64e",
-      "english_sha256": "208de6ba6918ea0dc2895f0c98b90cb1972343c9d55f09577052574ab7342a8b"
+      "source_sha256": "5e764a7cee23a00fa87bfe7892e243b74af73cd91cb5a3b54587df7a4d11c97c",
+      "english_sha256": "bd81095552ca548931f524f2adeda3434ad1e7752ea831c9e3639f050d0f6936"
     },
     "arda-guler-sosyolojisi.html": {
       "english": "en/the-sociology-of-arda-guler.html",
@@ -413,22 +413,43 @@
     },
     "insan-yalnizken-ne-kadar-insansa-o-kadar-insandir.html": {
       "english": "en/insan-yalnizken-ne-kadar-insansa-o-kadar-insandir.html",
-      "source_sha256": "15556aaad62caff14b7705d3daee86bd1f0af97c5d4a564498fd5f1a6ee6818e",
-      "english_sha256": "5293e69a5501090dae947d4e41acd6e0295998cbca9eb50b5a622eddd5c54d62"
+      "source_sha256": "4583ddd4c75e73c5eebcbcc3b3251dee88e139d16e79ccd2c61ce69166f56d22",
+      "english_sha256": "64cf1c95d2e8a5454f65509542bce25d93d44921ef896436c149f3b9a1cf79c6"
+    },
+    "bir-ogrenci-kendini-ne-zaman-buraya-ait-hisseder.html": {
+      "english": "en/when-does-a-student-feel-they-belong.html",
+      "source_sha256": "2148f0d2068c64b2f0ab82a53df45203db6f91f512296a3926007a9cb2107baa",
+      "english_sha256": "631b8b3960d6bcd559f73029e46fe1109865ee2bef67e55efe5688cd7ea8644d"
     }
   },
   "localized_landings": {
     "es/index.html": {
       "language": "es",
-      "sha256": "df746badee93a09a89adc8cc706369739e5d50c67c9bc25171a3ff06cc4bac5a"
+      "sha256": "b6f590ae5033b1e3d80ec3ae7d04af83494a7a4ac3163c2401e0e2c15168b348"
     },
     "hi/index.html": {
       "language": "hi",
-      "sha256": "e879d57c9a7d194aa0d37a18710534e52b9b1b5268066ee9e9489d3ead2cb2be"
+      "sha256": "94edb48e4b554b0884afcb27122afe8cddd03c51921886d86846b029eb90877c"
     },
     "zh/index.html": {
       "language": "zh",
-      "sha256": "d3f144ae2a39e97707b897bed8e3a76525c886637b0247097f7b86fe1b72c31c"
+      "sha256": "cf299c5adb4d5ba76b26bd73bfd799d742595d780abcd7670ed5c00bbabda15b"
+    }
+  },
+  "localized_articles": {
+    "bir-ogrenci-kendini-ne-zaman-buraya-ait-hisseder.html": {
+      "es": {
+        "path": "es/cuando-un-estudiante-se-siente-parte.html",
+        "sha256": "739c3b909ad140ea9ec8a2ac5c308e99ea8e2b7f6b3be43750aa749d86be7f03"
+      },
+      "zh": {
+        "path": "zh/student-belonging.html",
+        "sha256": "17c69dd9ff994f12dae67616825e0138755c0fbf32e55a22632038e688423976"
+      },
+      "hi": {
+        "path": "hi/student-belonging.html",
+        "sha256": "4163578160d3972b172b0259a59ff6e38416b4a0b6c15cbfb657a7c93fd7bdfd"
+      }
     }
   }
 }
