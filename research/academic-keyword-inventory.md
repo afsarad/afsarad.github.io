@@ -39,3 +39,16 @@ Editoryal terminoloji önerileri; arama hacmi ve rekabet ölçülmedi. Her satı
 | HI | असबिय्या और सामूहिक कार्रवाई | सामाजिक एकजुटता; राजनीतिक सत्ता; संस्थानीकरण; पारस्परिक विश्वास; साझा लक्ष्य; पक्षपात; ऐतिहासिक परिवर्तन | एकजुटता कब राजनीतिक सत्ता में बदलती है? साझा लक्ष्य प्राप्त होने के बाद संगठन कैसे बदलता है? समूह की एकजुटता कब बहिष्कारी बनती है? |
 
 Ortak kuramsal dayanak ve iç bağlantılar yukarıdaki TR/EN/ES kaydında belirtilmiştir. Arama niyeti: kavramsal bilgi ve akademik araştırma. Çince basitleştirilmiş yazı, Portekizce genel kullanım tercih edilmiştir; yerel arama verisiyle doğrulama beklenmektedir.
+
+### Kalan altı dil — 18 Aralık 2026
+
+| Dil | Ana kavram | Yardımcı kavramlar | Araştırma soruları |
+|---|---|---|---|
+| RU | Асабийя и коллективное действие | социальная солидарность; политическая власть; институционализация; взаимное доверие; общая цель; фаворитизм; исторические изменения | Когда солидарность превращается в политическую власть? Как меняется организация после достижения общей цели? Когда групповая солидарность становится исключающей? |
+| JA | アサビーヤと集合行為 | 社会的連帯；政治権力；制度化；相互信頼；共通目標；えこひいき；歴史的変容 | 連帯はいつ政治権力に転化するのか。共通目標の達成後、組織はどう変化するのか。集団内の連帯はいつ排他的になるのか。 |
+| IT | Asabiyya e azione collettiva | solidarietà sociale; potere politico; istituzionalizzazione; fiducia reciproca; obiettivo comune; favoritismo; trasformazione storica | Quando la solidarietà si trasforma in potere politico? Come cambia un'organizzazione dopo aver raggiunto il suo obiettivo comune? Quando la solidarietà di gruppo diventa escludente? |
+| BN | আসাবিয়্যা ও সমষ্টিগত ক্রিয়া | সামাজিক সংহতি; রাজনৈতিক ক্ষমতা; প্রাতিষ্ঠানিকীকরণ; পারস্পরিক আস্থা; অভিন্ন লক্ষ্য; পক্ষপাত; ঐতিহাসিক পরিবর্তন | সংহতি কখন রাজনৈতিক ক্ষমতায় রূপান্তরিত হয়? অভিন্ন লক্ষ্য অর্জনের পর সংগঠন কীভাবে বদলে যায়? গোষ্ঠীগত সংহতি কখন অন্যদের বর্জন করে? |
+| ID | Asabiyah dan tindakan kolektif | solidaritas sosial; kekuasaan politik; pelembagaan; kepercayaan timbal balik; tujuan bersama; favoritisme; perubahan historis | Kapan solidaritas berubah menjadi kekuasaan politik? Bagaimana organisasi berubah setelah mencapai tujuan bersama? Kapan solidaritas kelompok menjadi eksklusif? |
+| UR | عصبیت اور اجتماعی عمل | سماجی یکجہتی؛ سیاسی اقتدار؛ ادارہ جاتی تشکیل؛ باہمی اعتماد؛ مشترکہ مقصد؛ جانب داری؛ تاریخی تبدیلی | یکجہتی کب سیاسی اقتدار میں بدلتی ہے؟ مشترکہ مقصد حاصل ہونے کے بعد تنظیم کیسے بدلتی ہے؟ گروہی یکجہتی کب دوسروں کو خارج کرنے لگتی ہے؟ |
+
+Bu altı dil için de ortak kaynak, kuramsal dayanak ve iç bağlantılar ilk kayıttaki gibidir. Arama niyeti: kavramsal bilgi edinme ve akademik araştırma. Bunlar editoryal önerilerdir; bağımsız dil uzmanı denetimi, yerel arama hacmi ve rekabet ölçümü yapılmamıştır. Tam metin çevirisi veya yayın değildir.
