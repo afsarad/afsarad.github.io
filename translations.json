@@ -93,8 +93,8 @@
     },
     "index.html": {
       "english": "en/index.html",
-      "source_sha256": "e97603dd842c4f535698eefc755ebab30dcabd86d7bae515719c3b5cfa242965",
-      "english_sha256": "5504a5ad96431841e6d1c54ed0c355292d80ecc4081ad567f0129a18f632a9e3"
+      "source_sha256": "aef6fcde79c62d0cb1d98a41f7336760e0d0bfac7ad8cb482db6f7474fd4c9e3",
+      "english_sha256": "e56e795a8bc2e7ac190e92dc3919c6d7e584213d9acf03f88c20b06560c6f8c6"
     },
     "insan-ozgurluk-sorumluluk.html": {
       "english": "en/insan-ozgurluk-sorumluluk.html",
@@ -208,8 +208,8 @@
     },
     "sorularla-islamiyet.html": {
       "english": "en/sorularla-islamiyet.html",
-      "source_sha256": "4768a11a6806951f97d4f228892f591b176c9c5234511a52bac59a4934fb957c",
-      "english_sha256": "ff29bb58f106c285ae6aa5eef40ec2901d5d08a42fb6f8f82f91707cbdbc24fb"
+      "source_sha256": "40edfe0386d55a02785854ad97c5980a667fc3b8233f6b43213599c421ab9e7c",
+      "english_sha256": "3472dbc4db722683d174c440792a4f6c5e037253405326fd2608c55cd341ef21"
     },
     "sorumluluk-daireleri.html": {
       "english": "en/sorumluluk-daireleri.html",
@@ -430,15 +430,23 @@
   "localized_landings": {
     "es/index.html": {
       "language": "es",
-      "sha256": "947b10b23b058714bcd0c7a7b09010a223fb25bf8fc10fed12e5b5e7f9dba896"
+      "sha256": "de63b7be2829dedac8d89bf2209fa789f36b0da2ef658b7ae583188af13339f7"
     },
     "hi/index.html": {
       "language": "hi",
-      "sha256": "df9b6ae5b0a7d5e85a19a43bdf3415942776c9f0acc452b8308203b2547cdfe9"
+      "sha256": "f12214ccc9c227d94ef41c757c5a7fb5774d491ae342c7a5914499900e22995a"
     },
     "zh/index.html": {
       "language": "zh",
-      "sha256": "be2fef8dfc3fddfacaa3390b7628c6f33cdf88106e002a29f1a603fbbdcb3727"
+      "sha256": "c8904a794ad581467d6232e6875f9b1762febbd02194d022bc5419d981b3c1fe"
+    },
+    "fr/index.html": {
+      "language": "fr",
+      "sha256": "3c7bd662f4d1f5aa185a3f907b53910cb7c15a888813a8d793664d940a105676"
+    },
+    "de/index.html": {
+      "language": "de",
+      "sha256": "2b6980c1b191757cdce97ae9aa6f146afcdcad67cd28fc14b74a58ddda34c58b"
     }
   },
   "localized_articles": {
