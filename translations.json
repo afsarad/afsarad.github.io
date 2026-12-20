@@ -143,8 +143,8 @@
     },
     "konular-ve-sorular.html": {
       "english": "en/konular-ve-sorular.html",
-      "source_sha256": "8115c180be129f1c1ede6da71c6898a39854279904659478f27d7f0755c6fc4f",
-      "english_sha256": "5cf8b27522f1ce315e4e060ff6a911835eb39bb08988bb8d4bc5eeb291e84c84"
+      "source_sha256": "e1891f0df9a795389a3636facf021d639fc3e317be2cb6869b84e06904be4478",
+      "english_sha256": "8043ed347b6fd0154cb645b3a334b59ecfa837283296038f15cf923cc0744671"
     },
     "kuran-hadis-risale-i-nur-okuma-rehberi.html": {
       "english": "en/kuran-hadis-risale-i-nur-okuma-rehberi.html",
@@ -430,55 +430,55 @@
   "localized_landings": {
     "es/index.html": {
       "language": "es",
-      "sha256": "08605798b5bf62e63f1671d2086a6875ee9fa21a63d2bd6a382ee627ea79b250"
+      "sha256": "8fa22ba9ff0b773ec29964188c09ce8c975ee0d287a0a93be7e90a1ada43c7b7"
     },
     "hi/index.html": {
       "language": "hi",
-      "sha256": "fa80277e00b5a07972deea18da10cdef20f52a5d6ba78af319dd934a24d3d9e5"
+      "sha256": "d225b0828e0e43f25cc76a4aa576cd188683839f9c90ca2be43a409d75c6d1f5"
     },
     "zh/index.html": {
       "language": "zh",
-      "sha256": "d8f8a23dfa83cb8a9aa3b67fbaa7e8a1d4387d8ba91e50fedfaa4c62b20e4637"
+      "sha256": "dd15d9c1bc2d878038a6863ea6ce48e94016f9c79a5ea67fbafdd72e3939a2eb"
     },
     "fr/index.html": {
       "language": "fr",
-      "sha256": "cfe5217108a66243428b66e28e3ff7db49ca8a0a5a857d25e1a109056a61fa3e"
+      "sha256": "d68b02ae2748835e6c33b9864a35421050e76babfac6ce6e6177db14cceb7411"
     },
     "de/index.html": {
       "language": "de",
-      "sha256": "04357abed9a3e9d3adde51e82693c873002d56e610531c4870955b37212d46a6"
+      "sha256": "514ae2f9796d879f1b0503640c93a10ac379ddcef068fe2dcd91989de2fecbe5"
     },
     "ar/index.html": {
       "language": "ar",
-      "sha256": "de69aeb1fc85d9aa6b09f843e47f192c33e324158b356559b3c9d33c2786c4b0"
+      "sha256": "5e6435725f9bce67327d479a5d1a8f9aefd25392d0a2397c79fe5708ab412da5"
     },
     "pt/index.html": {
       "language": "pt",
-      "sha256": "1252b76f1bbd5ade1354c8b60c1c16a7771e0dc78f8e5a9728178cf4fd0c98df"
+      "sha256": "76cb40fa2633a986b2d5ab2551317fb2499f50f369a848a7275bd5aa7aacead2"
     },
     "ru/index.html": {
       "language": "ru",
-      "sha256": "8813c62456de7d90cfc70388fa1eef247ac9d25e7a35e135b086e0acbd5f9dcd"
+      "sha256": "c360e647c2e4a9d12f4a5ab83a12dc5b729b2b3bd57b1e1bb6e9f75b8e625a69"
     },
     "ja/index.html": {
       "language": "ja",
-      "sha256": "693da028c903501162faf7558fa2741b558c3f5547f0fed874c142f4ded40198"
+      "sha256": "a1e3db3b8e6df3c971d03396a55d97d16a7b673d6f5d4f7d2550a9564070af98"
     },
     "it/index.html": {
       "language": "it",
-      "sha256": "50ad2325a8852ea017bd5848c86cc7b1f7f48b3b11b853f749993a05b7c0ea9c"
+      "sha256": "64ab2081e5bd3a544a03a11021f124c02db85a75e1a77cd026149b0c98f3556a"
     },
     "bn/index.html": {
       "language": "bn",
-      "sha256": "90249635746c39461da07a0e6c9d827f9d41cc888b314ae4581560036cc23596"
+      "sha256": "8013d166ec99e10249d13b55369c51bd0649d33841ae4882e59b77db6ee88fe3"
     },
     "id/index.html": {
       "language": "id",
-      "sha256": "5782ea3e570bce8a091dd94b3d35b290de98d9bec1082659536837977c155244"
+      "sha256": "f56c74fb6a0f5214e0a45a198f62bc4eee011a86947bd32571aa926bc3e8400e"
     },
     "ur/index.html": {
       "language": "ur",
-      "sha256": "1597a6522ac5873e4aa1ed7900ee39ba230a6dc2ed36b8e69d7795602675e3bc"
+      "sha256": "d1c7c85c54da3ae1974b11f31ec236740f1d1f2acaa5d78616ee5017054d8bb4"
     }
   },
   "localized_articles": {
@@ -508,6 +508,60 @@
       "hi": {
         "path": "hi/valuing-disaster-prevention.html",
         "sha256": "030bc9660c87700f8beab817402c8968c445f192d4c96fa597a71ed137cddeb7"
+      }
+    },
+    "konular-ve-sorular.html": {
+      "es": {
+        "path": "es/temas-y-preguntas.html",
+        "sha256": "b01f58220f49089aa5f21878610e56c832c2d3c51f8f446c569695caf3f1e95f"
+      },
+      "zh": {
+        "path": "zh/shehui-lishi-zhexue.html",
+        "sha256": "09d23060f59d1b9f7570fb726e36cc16c9284ccb05a2d75589dc961b646f1f15"
+      },
+      "hi": {
+        "path": "hi/samaj-itihas-darshan.html",
+        "sha256": "13916a17471dd2881ef14c090244acdc01d6237ec3055e45da424138805df783"
+      },
+      "ar": {
+        "path": "ar/almojtamaa-wal-tarikh.html",
+        "sha256": "500f831991a6cd3a2e57da9f247485f468f8928f1e760b0f7cc53ca77b177690"
+      },
+      "fr": {
+        "path": "fr/societe-histoire-philosophie.html",
+        "sha256": "f89bfa4f2295f7b028335ebf26209b09b9957c0692a9135a991f2bddad7ff577"
+      },
+      "pt": {
+        "path": "pt/sociedade-historia-filosofia.html",
+        "sha256": "d4dc3b7a39d84b1da8bb912b04aa9a1e591f99aed0e928dd5d30d96c216dcd98"
+      },
+      "de": {
+        "path": "de/gesellschaft-geschichte-philosophie.html",
+        "sha256": "f5e015e4335252f3eabcf3592a6ddf8c7cdc48fcd8555c4334aad8ea99cf1854"
+      },
+      "ru": {
+        "path": "ru/obshchestvo-istoriya-filosofiya.html",
+        "sha256": "28754752f700276126953664eb2735371963e98264151cffd5250788d3947ca2"
+      },
+      "ja": {
+        "path": "ja/shakai-rekishi-tetsugaku.html",
+        "sha256": "7d3f18d0852bfe6d4f926d0612a8374d186f991e9accc0d85229de5f0dd1fda1"
+      },
+      "it": {
+        "path": "it/societa-storia-filosofia.html",
+        "sha256": "17ebe5c7d36c0aa8e335749b573044bcc67911494fc6a221b91a03d622ec3f9d"
+      },
+      "bn": {
+        "path": "bn/somaj-itihas-dorshon.html",
+        "sha256": "dd72a3ef79ec47a46e5364078852428931d506a689e6eeb2a2544dd910b3eb1e"
+      },
+      "id": {
+        "path": "id/masyarakat-sejarah-filsafat.html",
+        "sha256": "26e0b7d2ed43f27635c8957d5a8555ef4c246826c21fde9ac89ffb0e1ae997a5"
+      },
+      "ur": {
+        "path": "ur/muashra-tareekh-falsafa.html",
+        "sha256": "b5db2d14320134bcfd6e3490d00c7e6ff7e5fdd09642651ec2e830ba56cd76ae"
       }
     }
   }
