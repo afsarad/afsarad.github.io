@@ -93,8 +93,8 @@
     },
     "index.html": {
       "english": "en/index.html",
-      "source_sha256": "15a862fbaa5a0f40c1b3a7319bf8d8717e5665aa1d7b81527fbf61bdf6b9621a",
-      "english_sha256": "28915f9d602049a6c5c38d2365aae135966456a8fe90e6c1920efefaf75632c5"
+      "source_sha256": "e97603dd842c4f535698eefc755ebab30dcabd86d7bae515719c3b5cfa242965",
+      "english_sha256": "5504a5ad96431841e6d1c54ed0c355292d80ecc4081ad567f0129a18f632a9e3"
     },
     "insan-ozgurluk-sorumluluk.html": {
       "english": "en/insan-ozgurluk-sorumluluk.html",
@@ -263,8 +263,8 @@
     },
     "yazilar.html": {
       "english": "en/yazilar.html",
-      "source_sha256": "9c51f2291aede4f3a70ab910a18a8e60db9eb48d221cf9a358d44c11dfb1580e",
-      "english_sha256": "deb2be2f4862c8c2c32655af8b125e387df6be91efb86a11062898ddeb374bfe"
+      "source_sha256": "bc12bf04564a3f625224019b79e5768735f4d92be0917c0cd6df6c5622d2ea66",
+      "english_sha256": "ff4dd69d847bb9488eef7566c75f89f0760b610dd07078e2300b29d0a6cc41c6"
     },
     "yonetici-degisikligi-kamu-hizmetini-nasil-tazeler.html": {
       "english": "en/yonetici-degisikligi-kamu-hizmetini-nasil-tazeler.html",
@@ -318,8 +318,8 @@
     },
     "gundemin-sosyolojisi.html": {
       "english": "en/sociology-of-current-affairs.html",
-      "source_sha256": "5e764a7cee23a00fa87bfe7892e243b74af73cd91cb5a3b54587df7a4d11c97c",
-      "english_sha256": "bd81095552ca548931f524f2adeda3434ad1e7752ea831c9e3639f050d0f6936"
+      "source_sha256": "2db906cb0d1bd812c23a76005ab1c8ca0ae7926f3713b688c924e49875ae5a61",
+      "english_sha256": "aad8a36fdef144864abc4347652c7da9789f5e7e8a7f1db22da4f7205ef48bdd"
     },
     "arda-guler-sosyolojisi.html": {
       "english": "en/the-sociology-of-arda-guler.html",
@@ -420,20 +420,25 @@
       "english": "en/when-does-a-student-feel-they-belong.html",
       "source_sha256": "2148f0d2068c64b2f0ab82a53df45203db6f91f512296a3926007a9cb2107baa",
       "english_sha256": "631b8b3960d6bcd559f73029e46fe1109865ee2bef67e55efe5688cd7ea8644d"
+    },
+    "felaket-yasanmadan-tedbirin-degeri.html": {
+      "english": "en/can-we-value-precautions-before-disaster.html",
+      "source_sha256": "aa532f072090ef67381fa6d90754ac7209c4d26e65c9f4cc643cfecc576aeff6",
+      "english_sha256": "4eee146472d499beeb93ae26f6c2359437500a0c1c8df2589f499226a4813079"
     }
   },
   "localized_landings": {
     "es/index.html": {
       "language": "es",
-      "sha256": "b6f590ae5033b1e3d80ec3ae7d04af83494a7a4ac3163c2401e0e2c15168b348"
+      "sha256": "947b10b23b058714bcd0c7a7b09010a223fb25bf8fc10fed12e5b5e7f9dba896"
     },
     "hi/index.html": {
       "language": "hi",
-      "sha256": "94edb48e4b554b0884afcb27122afe8cddd03c51921886d86846b029eb90877c"
+      "sha256": "df9b6ae5b0a7d5e85a19a43bdf3415942776c9f0acc452b8308203b2547cdfe9"
     },
     "zh/index.html": {
       "language": "zh",
-      "sha256": "cf299c5adb4d5ba76b26bd73bfd799d742595d780abcd7670ed5c00bbabda15b"
+      "sha256": "be2fef8dfc3fddfacaa3390b7628c6f33cdf88106e002a29f1a603fbbdcb3727"
     }
   },
   "localized_articles": {
@@ -449,6 +454,20 @@
       "hi": {
         "path": "hi/student-belonging.html",
         "sha256": "4163578160d3972b172b0259a59ff6e38416b4a0b6c15cbfb657a7c93fd7bdfd"
+      }
+    },
+    "felaket-yasanmadan-tedbirin-degeri.html": {
+      "es": {
+        "path": "es/valorar-la-prevencion-antes-del-desastre.html",
+        "sha256": "52ab1a8dd04111467f4f7c4b94f74cfc6dacccb8b5557027873244cdbee908c6"
+      },
+      "zh": {
+        "path": "zh/valuing-disaster-prevention.html",
+        "sha256": "4c3106868dbc9bf492a7b57a638a562d93a14093a3b9e5d4c00fdbe6d19d4154"
+      },
+      "hi": {
+        "path": "hi/valuing-disaster-prevention.html",
+        "sha256": "030bc9660c87700f8beab817402c8968c445f192d4c96fa597a71ed137cddeb7"
       }
     }
   }
