@@ -93,8 +93,8 @@
     },
     "index.html": {
       "english": "en/index.html",
-      "source_sha256": "b358076ce9f77405620d8107407a886892c2f003c9514b87924e6bc848662a37",
-      "english_sha256": "e3b1b8746b470bb92cf36a9c6e06e2a6be0e32d481502cf13fe4c404fcc9167d"
+      "source_sha256": "7ffc7e2656546d9f0625d1b428ec4f27ccc23520229f5fb9a5b7a323dcac0a9f",
+      "english_sha256": "601c966d7fbc62029aa5612bb897ccfba15e488cd020e988a2e6e5c08bac4d2e"
     },
     "insan-ozgurluk-sorumluluk.html": {
       "english": "en/insan-ozgurluk-sorumluluk.html",
@@ -263,8 +263,8 @@
     },
     "yazilar.html": {
       "english": "en/yazilar.html",
-      "source_sha256": "bc12bf04564a3f625224019b79e5768735f4d92be0917c0cd6df6c5622d2ea66",
-      "english_sha256": "ff4dd69d847bb9488eef7566c75f89f0760b610dd07078e2300b29d0a6cc41c6"
+      "source_sha256": "025fb006bceccd73f0e9546f41b338b29611f6d11ddaf84dc9459f7663a0ebdf",
+      "english_sha256": "fdfb6be40a9d33490d4068107c78a281fe9577247deb0619dd5d6583b74ceead"
     },
     "yonetici-degisikligi-kamu-hizmetini-nasil-tazeler.html": {
       "english": "en/yonetici-degisikligi-kamu-hizmetini-nasil-tazeler.html",
@@ -318,8 +318,8 @@
     },
     "gundemin-sosyolojisi.html": {
       "english": "en/sociology-of-current-affairs.html",
-      "source_sha256": "2db906cb0d1bd812c23a76005ab1c8ca0ae7926f3713b688c924e49875ae5a61",
-      "english_sha256": "aad8a36fdef144864abc4347652c7da9789f5e7e8a7f1db22da4f7205ef48bdd"
+      "source_sha256": "6372cddde487eb25f65a03bf29a15b2bcb7044c53174d8716416364b68573287",
+      "english_sha256": "8793b5fc81ae9f332465551c39256b8d8d3edc7c494dbd3a4b7f2445afc0949f"
     },
     "arda-guler-sosyolojisi.html": {
       "english": "en/the-sociology-of-arda-guler.html",
@@ -425,60 +425,65 @@
       "english": "en/can-we-value-precautions-before-disaster.html",
       "source_sha256": "aa532f072090ef67381fa6d90754ac7209c4d26e65c9f4cc643cfecc576aeff6",
       "english_sha256": "4eee146472d499beeb93ae26f6c2359437500a0c1c8df2589f499226a4813079"
+    },
+    "devlet-korumasi-bittiginde-hayata-kim-hazirlar.html": {
+      "english": "en/who-prepares-young-people-for-life-when-state-care-ends.html",
+      "source_sha256": "06ae7292488f21b6e881a26231603189fe676a8cb85580430dba263764d57645",
+      "english_sha256": "a6976c21967f1acf0dc5629ea637b638e48ff265cac998fa24e52416450af2cb"
     }
   },
   "localized_landings": {
     "es/index.html": {
       "language": "es",
-      "sha256": "8fa22ba9ff0b773ec29964188c09ce8c975ee0d287a0a93be7e90a1ada43c7b7"
+      "sha256": "618df6e67927861a39706f6526c4328e08e46378748fb636fb083d511a8bd526"
     },
     "hi/index.html": {
       "language": "hi",
-      "sha256": "d225b0828e0e43f25cc76a4aa576cd188683839f9c90ca2be43a409d75c6d1f5"
+      "sha256": "4b8b6c7daca4105b2e2a8495578ffee02144a71ec08775fefa123ab4ab69ac72"
     },
     "zh/index.html": {
       "language": "zh",
-      "sha256": "dd15d9c1bc2d878038a6863ea6ce48e94016f9c79a5ea67fbafdd72e3939a2eb"
+      "sha256": "0bfee96ffd04e1debc213ca91ff4101d8cb8d8cf322b76cb366394460cf94ea0"
     },
     "fr/index.html": {
       "language": "fr",
-      "sha256": "d68b02ae2748835e6c33b9864a35421050e76babfac6ce6e6177db14cceb7411"
+      "sha256": "34244ff3bf59ec4b52edea1c52ededb90f4c02a90246a43010d876f0a0576999"
     },
     "de/index.html": {
       "language": "de",
-      "sha256": "514ae2f9796d879f1b0503640c93a10ac379ddcef068fe2dcd91989de2fecbe5"
+      "sha256": "7cd94026541a658fb231a8c8106d8a526e343b481b6c88a3b3212cfb769dbf08"
     },
     "ar/index.html": {
       "language": "ar",
-      "sha256": "5e6435725f9bce67327d479a5d1a8f9aefd25392d0a2397c79fe5708ab412da5"
+      "sha256": "70522dfad0c45eb362ef4081b4713b5f67a464404054aed8a4c2de119c673fcc"
     },
     "pt/index.html": {
       "language": "pt",
-      "sha256": "76cb40fa2633a986b2d5ab2551317fb2499f50f369a848a7275bd5aa7aacead2"
+      "sha256": "cb9042b52b40659da6c1027a4d4a020fc3bca158a18ff713152c6d364b992b3b"
     },
     "ru/index.html": {
       "language": "ru",
-      "sha256": "c360e647c2e4a9d12f4a5ab83a12dc5b729b2b3bd57b1e1bb6e9f75b8e625a69"
+      "sha256": "98bd0e41887f5c115629134264afea35709aeb6bfb43740ffa2ad44e87d03acd"
     },
     "ja/index.html": {
       "language": "ja",
-      "sha256": "a1e3db3b8e6df3c971d03396a55d97d16a7b673d6f5d4f7d2550a9564070af98"
+      "sha256": "f0165e2af351f9416603811d21dd0ceb73df278cf6d33dfafb7eb7cb04dff24a"
     },
     "it/index.html": {
       "language": "it",
-      "sha256": "64ab2081e5bd3a544a03a11021f124c02db85a75e1a77cd026149b0c98f3556a"
+      "sha256": "9425cb5a9b794f4220234aca2fc323289ff28a8d18876c194e8e219019047a5b"
     },
     "bn/index.html": {
       "language": "bn",
-      "sha256": "8013d166ec99e10249d13b55369c51bd0649d33841ae4882e59b77db6ee88fe3"
+      "sha256": "9a677b03a4c57030985550eb5b31281da6f6fb7aabe61e3b04c32dd4a02c7aff"
     },
     "id/index.html": {
       "language": "id",
-      "sha256": "f56c74fb6a0f5214e0a45a198f62bc4eee011a86947bd32571aa926bc3e8400e"
+      "sha256": "677332e867f9f01d93b3b968294722eff5c281fb6829d09a4f2399fb0d12e798"
     },
     "ur/index.html": {
       "language": "ur",
-      "sha256": "d1c7c85c54da3ae1974b11f31ec236740f1d1f2acaa5d78616ee5017054d8bb4"
+      "sha256": "c9da9ac360a440bbe0df73302a73e79c919f121ca7ab9f1d07ed2648770d292a"
     }
   },
   "localized_articles": {
@@ -562,6 +567,60 @@
       "ur": {
         "path": "ur/muashra-tareekh-falsafa.html",
         "sha256": "b5db2d14320134bcfd6e3490d00c7e6ff7e5fdd09642651ec2e830ba56cd76ae"
+      }
+    },
+    "devlet-korumasi-bittiginde-hayata-kim-hazirlar.html": {
+      "es": {
+        "path": "es/vida-despues-de-la-proteccion-estatal.html",
+        "sha256": "eebf26bb996f105308e7f63966ef2f914e8998aeac2e3368056cd8d9fbfd7fbc"
+      },
+      "fr": {
+        "path": "fr/vie-apres-la-protection-de-letat.html",
+        "sha256": "55e0b7ee3408ebf7c8c48c6d5dd784702dec8dcab701396e7a29c1e3a6a1d748"
+      },
+      "pt": {
+        "path": "pt/vida-apos-protecao-estatal.html",
+        "sha256": "629f10ed4573f9b9b5a325f19ab2748081fa55d6a10701e2f1c2640feae13ae5"
+      },
+      "de": {
+        "path": "de/leben-nach-staatlicher-fuersorge.html",
+        "sha256": "14b9730ec0cd2ef29a7e35b134686909e5dd194c16decee84d7f034abb24df29"
+      },
+      "it": {
+        "path": "it/vita-dopo-la-protezione-statale.html",
+        "sha256": "75b347b250d65b4a582f1125173a5253db12618925cb72d39e3f1f7ff8c704c3"
+      },
+      "zh": {
+        "path": "zh/life-after-state-care.html",
+        "sha256": "757deb3df3665d4a83d4dad187b815746890be3f9aa72ea79837047a7724789e"
+      },
+      "hi": {
+        "path": "hi/life-after-state-care.html",
+        "sha256": "76eb8f33adf87b6305ce5fbcfbdeb53870ec6e1a972d5503251863ecc7274914"
+      },
+      "ar": {
+        "path": "ar/alhayat-baad-riayat-aldawla.html",
+        "sha256": "aae1a077c41fc6404aca7da0703530ec9e46c4a9761b25969a7536e63ead56fd"
+      },
+      "ru": {
+        "path": "ru/zhizn-posle-gosudarstvennoy-opeki.html",
+        "sha256": "04c94505d5fee37481b855e71a9071c5147a50e6a72a8b2e531d97f8280bd2d6"
+      },
+      "ja": {
+        "path": "ja/life-after-state-care.html",
+        "sha256": "baadf92777eac57e420af776824f246e128d06015cb93bc0a842daf92f1737f6"
+      },
+      "bn": {
+        "path": "bn/life-after-state-care.html",
+        "sha256": "69078083f812783bc22abc60d35bbcebfd7f685366bd040e6d17c96ec0d76799"
+      },
+      "id": {
+        "path": "id/kehidupan-setelah-perlindungan-negara.html",
+        "sha256": "27084c7add1417d2c1147a3ca7cffe4240f242ea122a4df90c9df167e86b386e"
+      },
+      "ur": {
+        "path": "ur/life-after-state-care.html",
+        "sha256": "abdd46b9b4ed5197f3aeb5e91856f76fefab72537629bfdbd37fa2f944dc04ab"
       }
     }
   }
