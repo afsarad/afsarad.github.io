@@ -18,8 +18,8 @@
     },
     "asabiyet-ve-ortak-hareket.html": {
       "english": "en/asabiyet-ve-ortak-hareket.html",
-      "source_sha256": "e6dc34f48a41e8281993158c864b2d206f7007557f730968668a8f106972e4d0",
-      "english_sha256": "08c4e192d50c4ea7407a959083654b16827eeef1c93258cffe86e45f1e451bf8"
+      "source_sha256": "cbb6b5a8bd57f67b5bedf3f4012ceb55cfd3836d08d0c44ac05dc52f2c8e14af",
+      "english_sha256": "df5516b7bcb53b247017deb427ab9f8a66b1c4cf4c8675fd0096c1d557dedef7"
     },
     "ayni-sarkida-aglamak-ve-oynamak-hakimin-narinda-huzun-ritim-ve-donusum.html": {
       "english": "en/ayni-sarkida-aglamak-ve-oynamak-hakimin-narinda-huzun-ritim-ve-donusum.html",
@@ -518,7 +518,7 @@
     "konular-ve-sorular.html": {
       "es": {
         "path": "es/temas-y-preguntas.html",
-        "sha256": "b01f58220f49089aa5f21878610e56c832c2d3c51f8f446c569695caf3f1e95f"
+        "sha256": "a23a93e8d9239884efb89433c70e2a1333965bee26f4f83ad33bc47d6c2a5b53"
       },
       "zh": {
         "path": "zh/shehui-lishi-zhexue.html",
@@ -621,6 +621,12 @@
       "ur": {
         "path": "ur/life-after-state-care.html",
         "sha256": "abdd46b9b4ed5197f3aeb5e91856f76fefab72537629bfdbd37fa2f944dc04ab"
+      }
+    },
+    "asabiyet-ve-ortak-hareket.html": {
+      "es": {
+        "path": "es/asabiyet-ve-ortak-hareket.html",
+        "sha256": "68683c3e9bb59d6a03f21991e584d6e2e997d523416989f5492caaef670e3452"
       }
     }
   }
