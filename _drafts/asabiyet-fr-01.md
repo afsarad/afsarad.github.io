@@ -3,8 +3,8 @@ published: false
 lang: fr
 source: asabiyet-ve-ortak-hareket.html
 status: partial
-sections: 3
-next_section: 4
+sections: 7
+next_section: 8
 ---
 # Asabiyya et action collective
 Adem Afşar — Analyste sociologique interdisciplinaire
@@ -38,3 +38,45 @@ Pour que la solidarité se transforme en pouvoir politique, des conditions telle
 L'importance qu'Ibn Khaldoun accorde à la relation entre l'asabiyya et le pouvoir souverain offre une explication historique de cette transformation. [1]
 
 > La capacité d'agir ensemble rend possible l'émergence d'un pouvoir commun ; mais la manière dont ce pouvoir sera exercé constitue une question de responsabilité distincte.
+
+## 4. Que se passe-t-il lorsque l'objectif commun est atteint ?
+
+L'une des questions fondamentales de cette étude est de savoir comment le groupement évolue lorsque l'objectif commun est atteint.
+
+Une organisation initialement constituée pour répondre à un besoin déterminé peut souhaiter poursuivre son existence après avoir atteint son objectif.
+
+Cette volonté n'est pas toujours négative. Elle peut être utile pour préserver les acquis, répondre à de nouveaux besoins et assurer la continuité institutionnelle.
+
+Toutefois, une divergence peut également apparaître entre l'objectif commun initial et les intérêts ultérieurs de l'organisation.
+
+**Question fondamentale de recherche.** Dans quelles conditions une structure créée pour répondre à un besoin commun continue-t-elle de servir son objectif initial, et dans quelles conditions fait-elle de la préservation de sa propre existence son objectif prioritaire ?
+
+## 5. De la solidarité à l'ordre institutionnel
+
+Lorsque l'action collective s'inscrit dans la durée, des besoins apparaissent, notamment la répartition des tâches, la définition des procédures de décision et la gestion des ressources.
+
+À ce stade, les liens personnels initiaux peuvent être partiellement remplacés par des règles, des fonctions et des relations institutionnelles.
+
+Cependant, l'institutionnalisation et la solidarité ne sont pas nécessairement antagonistes. Les institutions peuvent préserver les objectifs communs tout en remodelant les relations entre leurs membres.
+
+Il convient donc d'examiner non seulement l'existence de l'institution, mais aussi l'objectif qu'elle sert et les personnes envers lesquelles elle est responsable.
+
+## 6. La dimension excluante de la solidarité
+
+Un fort attachement au groupe peut engendrer la confiance et l'entraide entre ses membres.
+
+Toutefois, ce même attachement peut également conduire à reléguer au second plan les droits des personnes extérieures au groupe.
+
+Par exemple, le soutien mutuel entre les salariés d'une institution peut produire des résultats positifs. Mais si ce soutien se transforme en dissimulation des erreurs commises ou en préférence accordée à la proximité personnelle plutôt qu'à la compétence, il entre en conflit avec la responsabilité publique.
+
+Le fait que la relation entre l'asabiyya et le favoritisme soit également discutée dans les travaux universitaires contemporains montre que le concept ne doit pas être envisagé uniquement sous l'angle d'une solidarité positive. [3]
+
+## 7. L'affaiblissement de l'asabiyya
+
+Ibn Khaldoun examine les changements susceptibles de survenir dans les conditions de vie et les relations de solidarité du groupe dirigeant à mesure que le pouvoir politique se consolide.
+
+Dans cette approche, la relation entre le pouvoir, la prospérité et les formes de gouvernement revêt une importance particulière. Les conditions de lutte propres à la période fondatrice ne sont pas les mêmes que celles d'un gouvernement établi. [1]
+
+Toutefois, cette explication historique ne permet pas de conclure directement que tous les États traversent les mêmes étapes ou s'effondrent de la même manière.
+
+Les institutions contemporaines, l'ordre juridique, la technologie, les relations internationales et les structures économiques doivent faire l'objet d'une évaluation distincte.
