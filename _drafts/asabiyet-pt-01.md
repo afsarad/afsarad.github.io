@@ -81,4 +81,72 @@ Por exemplo, o apoio mútuo entre trabalhadores de uma instituição pode produz
 
 O facto de a relação entre asabiyet e favoritismo ser também discutida em estudos académicos contemporâneos mostra que o conceito não deve ser entendido exclusivamente como solidariedade positiva. [3]
 
-<!-- Rascunho não publicado: secções 1–6 de 12. Próximo passo: secção 7; referências completas na secção 11. -->
+## 7. O enfraquecimento da asabiyet
+
+Ibn Khaldun discute como, com a consolidação do poder político, podem ocorrer mudanças nas condições de vida da comunidade governante e nas suas relações de solidariedade.
+
+Nesta abordagem, importa a relação entre poder, prosperidade e formas de governo. As condições de luta do período de fundação não são as mesmas que as do período de governo consolidado. [1]
+
+Contudo, desta explicação histórica não se pode concluir diretamente que todos os Estados atravessarão as mesmas etapas ou entrarão em colapso da mesma forma.
+
+As instituições contemporâneas, a ordem jurídica, a tecnologia, as relações internacionais e as estruturas económicas devem ser avaliadas separadamente.
+
+## 8. Ciclo ou transformação?
+
+Neste ponto, a discussão da asabiyet converge com a abordagem de outro dos nossos estudos conceptuais, «Não um ciclo, mas uma espiral» (Döngü Değil, Sarmal).
+
+A transformação, ao longo da história, das comunidades que adquiriram poder através da solidariedade pode sugerir a repetição de processos semelhantes.
+
+Contudo, a semelhança não significa que as condições históricas sejam idênticas.
+
+Cada nova estrutura política e social configura-se a partir dos conhecimentos, das instituições e das experiências herdados de períodos anteriores.
+
+Por conseguinte, ao estudar as transformações históricas, é necessário distinguir os padrões recorrentes das condições que se alteram.
+
+## 9. Avaliação crítica
+
+Algumas questões permanecem em aberto quanto à utilização do conceito de asabiyet para explicar as sociedades contemporâneas.
+
+Através de que mecanismos encontra correspondência, nas sociedades de grande dimensão e complexidade, a vinculação desenvolvida por meio do parentesco e das relações presenciais?
+
+Se as expectativas dos indivíduos unidos em torno de um objetivo comum diferem entre si, como deve ser avaliado o êxito dessa união?
+
+Se o benefício que uma comunidade proporciona aos seus membros é obtido à custa do prejuízo causado a outras comunidades, como deve ser avaliada essa união?
+
+Estas questões exigem que se investiguem conjuntamente o poder explicativo histórico da asabiyet e os limites da sua aplicação às sociedades atuais.
+
+## 10. Conclusão
+
+A asabiyet é um conceito histórico importante para compreender a capacidade das pessoas de agirem em conjunto.
+
+Contudo, a existência de solidariedade não significa que esta seja, em todas as circunstâncias, justa, inclusiva ou benéfica para a sociedade no seu conjunto.
+
+Tão importante como compreender por que surge a ação coletiva é saber com que finalidade se mantém, quem a dirige e quem é afetado pelas suas consequências.
+
+> O poder de uma comunidade para agir em conjunto deve ser avaliado não apenas pelo que consegue realizar, mas também pela forma como assume a responsabilidade pelo que realizou.
+
+Esta proposição não é uma citação de Ibn Khaldun. Constitui a proposição conclusiva de natureza reflexiva deste estudo, desenvolvida a partir do conceito de asabiyet.
+
+## 11. Referências académicas
+
+As fontes seguintes constituem os fundamentos teóricos deste estudo. O conjunto destas fontes não deve ser entendido como uma confirmação direta de cada interpretação apresentada no texto.
+
+- [1] Ibn Khaldun. *The Muqaddimah: An Introduction to History.* Tradução de Franz Rosenthal. Princeton University Press, 1958. [Registo da editora](https://doi.org/10.1515/9780691281926-026).
+- [2] Stanford Encyclopedia of Philosophy. *Medieval Political Philosophy.* Análises relativas à conceção de autoridade política e de asabiyet em Ibn Khaldun. [Consultar a fonte](https://plato.stanford.edu/entries/medieval-political/).
+- [3] Orhan, U., Uçkaç, Z. e Uçgun, E. (2026). *Two Sides of the Coin in The State Administration: Asabiyya and Nepotism In Ibn Khaldun's Muqaddimah.* International Journal of Economics, Business and Politics, 10(2). [Consultar o artigo](https://dergipark.org.tr/en/pub/ueip/article/1938642).
+
+## 12. Plano de desenvolvimento académico
+
+Em trabalhos posteriores, serão selecionadas as secções pertinentes da Muqaddimah, verificadas as páginas da tradução utilizada e pormenorizadas as referências no corpo do texto.
+
+As relações entre asabiyet, solidariedade social, institucionalização e autoridade política serão comparadas com diferentes abordagens teóricas.
+
+Em particular, serão apresentadas separadamente as explicações originais de Ibn Khaldun, as interpretações de investigadores posteriores e as avaliações do próprio Adem Afşar.
+
+Este trabalho não constitui ainda um artigo académico concluído e revisto por pares, mas um estudo conceptual cuja fundamentação bibliográfica será desenvolvida.
+
+**Nota do autor:** Este texto constitui uma reflexão de Adem Afşar sobre a asabiyet e a ação coletiva. A comparação teórica e a fundamentação académica pormenorizada serão ampliadas em trabalhos posteriores.
+
+© 2026 Adem Afşar. Todos os direitos reservados.
+
+<!-- Rascunho não publicado: secções 1–12 de 12; próximo passo: revisão comparativa integral, HTML e integração técnica. -->
