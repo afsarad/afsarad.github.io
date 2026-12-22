@@ -18,8 +18,8 @@
     },
     "asabiyet-ve-ortak-hareket.html": {
       "english": "en/asabiyet-ve-ortak-hareket.html",
-      "source_sha256": "9aa44f5a88e6dd859f7f70cdbbc610fb3417d766ac194dc519008dc4d25cece8",
-      "english_sha256": "f97fca752fcd4af60678d9fc53cfe37027277ccdcddd3c2fddcf78f8afcb943e"
+      "source_sha256": "c308be83c27ff156c0f3a9e5c146f63361fa20c14dc81c049398cbda87824e33",
+      "english_sha256": "8a2df9e05b19e654f8630ab9053ea4a34c51c01bb8845d6568b26089b3842ab3"
     },
     "ayni-sarkida-aglamak-ve-oynamak-hakimin-narinda-huzun-ritim-ve-donusum.html": {
       "english": "en/ayni-sarkida-aglamak-ve-oynamak-hakimin-narinda-huzun-ritim-ve-donusum.html",
@@ -626,11 +626,15 @@
     "asabiyet-ve-ortak-hareket.html": {
       "es": {
         "path": "es/asabiyet-ve-ortak-hareket.html",
-        "sha256": "17dbefdd70adf4691e02124113d5d02e54f58d24de5c7a452a4872116d0d2f84"
+        "sha256": "bddd3c9453ea6fec47bb1cc2e53921260811b3a8a6089ed402001a81520cf2ce"
       },
       "fr": {
         "path": "fr/asabiyet-ve-ortak-hareket.html",
-        "sha256": "e0121792588892ca3dd6d8ce36637104c794a602701b8da8ddb52b43e5e0a857"
+        "sha256": "a8ec1dd2729a167f8bd893a4f79f4ce994604a65fb5829a221030ac99267b915"
+      },
+      "pt": {
+        "path": "pt/asabiyet-ve-ortak-hareket.html",
+        "sha256": "69278460f5753defe5edd33dfaf12b298d555165dc7ba5a795c069295c027358"
       }
     }
   }
