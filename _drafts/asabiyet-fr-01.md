@@ -2,14 +2,17 @@
 published: false
 lang: fr
 source: asabiyet-ve-ortak-hareket.html
-status: partial
-sections: 7
-next_section: 8
+status: translated_pending_review
+sections: 12
+next_section: null
+next_step: comparative_review_and_html_publication
+references: 3
+source_blob_review: pending
 ---
 # Asabiyya et action collective
 Adem Afşar — Analyste sociologique interdisciplinaire
 De la solidarité au pouvoir politique, de l'objectif commun à l'ordre institutionnel.
-Étude conceptuelle — 1 novembre 2026.
+Étude conceptuelle — 1er novembre 2026.
 
 Pourquoi les êtres humains agissent-ils ensemble ? Comment un danger commun, un besoin partagé ou l'attente d'un avenir commun réunissent-ils des individus différents ?
 Ces questions montrent que la solidarité sociale ne relève pas uniquement de la proximité affective, mais aussi de la capacité à produire une action collective.
@@ -80,3 +83,61 @@ Dans cette approche, la relation entre le pouvoir, la prospérité et les formes
 Toutefois, cette explication historique ne permet pas de conclure directement que tous les États traversent les mêmes étapes ou s'effondrent de la même manière.
 
 Les institutions contemporaines, l'ordre juridique, la technologie, les relations internationales et les structures économiques doivent faire l'objet d'une évaluation distincte.
+
+## 8. Cycle ou transformation ?
+
+À ce stade, la discussion sur l'asabiyya rejoint l'approche développée dans une autre de nos études conceptuelles, « Non pas un cycle, mais une spirale » (Döngü Değil, Sarmal).
+
+Les transformations des communautés qui, au cours de l'histoire, ont acquis du pouvoir grâce à la solidarité peuvent suggérer la répétition de processus similaires.
+
+Cependant, la similitude ne signifie pas que les conditions historiques soient identiques.
+
+Chaque nouvelle structure politique et sociale se façonne avec les connaissances, les institutions et les expériences héritées des périodes précédentes.
+
+Il convient donc, dans l'étude des transformations historiques, de distinguer les configurations récurrentes des conditions qui évoluent.
+
+## 9. Évaluation critique
+
+Certaines questions restent ouvertes lorsqu'on utilise le concept d'asabiyya pour expliquer les sociétés contemporaines.
+
+Par quels mécanismes les liens d'attachement issus de la parenté et des relations de face à face trouvent-ils leur équivalent dans les sociétés vastes et complexes ?
+
+Si les attentes des individus réunis autour d'un objectif commun diffèrent, comment mesurer la réussite de leur groupement ?
+
+Comment évaluer un groupement lorsque les avantages qu'il procure à ses membres sont obtenus au détriment d'autres communautés ?
+
+Ces questions exigent d'étudier conjointement la portée explicative historique de l'asabiyya et les limites de son application aux sociétés actuelles.
+
+## 10. Conclusion
+
+L'asabiyya est un concept historique important pour comprendre la capacité des êtres humains à agir ensemble.
+
+Toutefois, l'existence de la solidarité ne signifie pas qu'elle soit toujours juste, inclusive ou bénéfique à l'ensemble de la société.
+
+Il importe de comprendre non seulement pourquoi l'action collective apparaît, mais aussi dans quel but elle se poursuit, qui la dirige et qui est affecté par ses conséquences.
+
+> La capacité d'une communauté à agir ensemble doit être évaluée non seulement au regard de ce qu'elle peut accomplir, mais aussi de la manière dont elle assume la responsabilité de ce qu'elle a accompli.
+
+Cette proposition n'est pas une citation d'Ibn Khaldoun. Elle constitue la proposition conclusive de cette étude, élaborée à partir du concept d'asabiyya.
+
+## 11. Sources académiques
+
+Les sources suivantes constituent les fondements théoriques de cette étude. Elles ne doivent pas être considérées, dans leur ensemble, comme une validation directe de chacune des interprétations présentées dans le texte.
+
+1. **[1] Ibn Khaldoun.** *The Muqaddimah: An Introduction to History.* Traduit par Franz Rosenthal. Princeton University Press, 1958. [Notice de l'éditeur](https://doi.org/10.1515/9780691281926-026).
+2. **[2] Stanford Encyclopedia of Philosophy.** *Medieval Political Philosophy.* Analyses de la conception de l'autorité politique et de l'asabiyya chez Ibn Khaldoun. [Consulter la source](https://plato.stanford.edu/entries/medieval-political/).
+3. **[3] Orhan, U., Uçkaç, Z. et Uçgun, E.** (2026). *Two Sides of the Coin in The State Administration: Asabiyya and Nepotism In Ibn Khaldun's Muqaddimah.* International Journal of Economics, Business and Politics, 10(2). [Consulter l'article](https://dergipark.org.tr/en/pub/ueip/article/1938642).
+
+## 12. Programme de développement académique
+
+Dans les travaux ultérieurs, les passages pertinents de la Muqaddima seront sélectionnés, les numéros de page de la traduction utilisée seront vérifiés et les références dans le corps du texte seront précisées.
+
+Les relations entre l'asabiyya, la solidarité sociale, l'institutionnalisation et l'autorité politique seront comparées à partir de différentes approches théoriques.
+
+Les explications originales d'Ibn Khaldoun, les interprétations des chercheurs ultérieurs et les analyses propres à Adem Afşar seront notamment présentées séparément.
+
+Cette étude n'est pas encore un article scientifique achevé et évalué par les pairs, mais une étude conceptuelle dont la documentation bibliographique doit être approfondie.
+
+**Note de l'auteur :** Ce texte constitue une réflexion d'Adem Afşar sur l'asabiyya et l'action collective. La comparaison théorique et la documentation académique détaillée seront développées dans des travaux ultérieurs.
+
+© 2026 Adem Afşar. Tous droits réservés.
