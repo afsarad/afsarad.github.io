@@ -635,6 +635,10 @@
       "pt": {
         "path": "pt/asabiyet-ve-ortak-hareket.html",
         "sha256": "69278460f5753defe5edd33dfaf12b298d555165dc7ba5a795c069295c027358"
+      },
+      "de": {
+        "path": "de/asabiyet-ve-ortak-hareket.html",
+        "sha256": "a1644805142a7cab5895ccf8f752e8824e97e4ed05a4b8b4f04dd0d19be0f28a"
       }
     }
   }
