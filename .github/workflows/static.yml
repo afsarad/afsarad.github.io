@@ -37,12 +37,17 @@ jobs:
         run: python3 scripts/check_risale_glossary.py
       - name: Setup Pages
         uses: actions/configure-pages@v5
+      # Source drafts remain in Git but are never placed in the public Pages artifact.
+      - name: Stage only published site files
+        run: |
+          mkdir -p "$RUNNER_TEMP/pages-public"
+          git archive HEAD | tar --exclude='_drafts' --exclude='_drafts/*' -xf - -C "$RUNNER_TEMP/pages-public"
+          test ! -e "$RUNNER_TEMP/pages-public/_drafts"
       # Fresh commit starts a new workflow run with a single Pages artifact.
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          # Upload entire repository
-          path: '.'
+          path: ${{ runner.temp }}/pages-public
           name: pages-${{ github.run_id }}-${{ github.run_attempt }}
       - name: Deploy to GitHub Pages
         id: deployment

@@ -6,7 +6,7 @@ import hashlib,json,sys
 ROOT=Path(__file__).resolve().parents[1]
 EXCLUDED={'index-english.html','google6aae26d58307514f.html'}
 def pages():
- return {str(p.relative_to(ROOT)) for p in ROOT.rglob('*.html') if not any(x in p.relative_to(ROOT).parts for x in ('.git','en','.preview','.openai')) and p.name not in EXCLUDED}
+ return {str(p.relative_to(ROOT)) for p in ROOT.rglob('*.html') if not any(x in p.relative_to(ROOT).parts for x in ('.git','en','.preview','.openai')) and p.relative_to(ROOT).parts[0]!='_drafts' and p.name not in EXCLUDED}
 def digest(path):return hashlib.sha256((ROOT/path).read_bytes()).hexdigest()
 class Page(HTMLParser):
  def __init__(self,text):
