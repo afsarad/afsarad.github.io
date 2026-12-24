@@ -93,8 +93,8 @@
     },
     "index.html": {
       "english": "en/index.html",
-      "source_sha256": "7946af77814b7d3906b7b1c7a23efdaa1cb92078a0049fbfe1a852c736c1eef5",
-      "english_sha256": "4bd6aa1bc0bb4425a56220201224c348379fed3630c1c114560d25ffaf783714"
+      "source_sha256": "2ff5ccdcf665e442017c4ffbc4a5f9b2dcc8e137971d9b7e7705238c7a64e8b3",
+      "english_sha256": "f0fe438964df00d4a93107d32d11584b840099aa46cd067afd0e2e68561c8e29"
     },
     "insan-ozgurluk-sorumluluk.html": {
       "english": "en/insan-ozgurluk-sorumluluk.html",
@@ -263,8 +263,8 @@
     },
     "yazilar.html": {
       "english": "en/yazilar.html",
-      "source_sha256": "0de27e53c58fa088a9549ac29112cac9db57f9c79cbf5692d8d8a1025623b3e9",
-      "english_sha256": "422f5759c7d74a4786268e504f09ad5b81b62e8093d44fe8f3f16100d66670f8"
+      "source_sha256": "30ae8e0a134ccc56594f22be392ff3d5dcd569a99c0a761e9fd9f4ca11cb4514",
+      "english_sha256": "6439a60e64d7be992fd83194331b441da15987fb56aa2c9326b0e65d2bc715e8"
     },
     "yonetici-degisikligi-kamu-hizmetini-nasil-tazeler.html": {
       "english": "en/yonetici-degisikligi-kamu-hizmetini-nasil-tazeler.html",
@@ -318,8 +318,8 @@
     },
     "gundemin-sosyolojisi.html": {
       "english": "en/sociology-of-current-affairs.html",
-      "source_sha256": "aa6cde8722539e572bea9838e517574d803b2d6df7f074987439fa058abc24c3",
-      "english_sha256": "9472e3dc4998f1a14a5e2881ea3d728ab21da15cf3af50d0f3d5cac539f84430"
+      "source_sha256": "0f2e4442671c850a4cbde74893a331edb3c8acabd6c3db7e232c5e0f3bf2c8cc",
+      "english_sha256": "39e7629ada269913d6875e51728ffb8f2e719a24923d24a55b38d4f5061fbe47"
     },
     "arda-guler-sosyolojisi.html": {
       "english": "en/the-sociology-of-arda-guler.html",
@@ -435,6 +435,11 @@
       "english": "en/asgari-ucret-ii-ayni-taban-farkli-destek.html",
       "source_sha256": "cb487870c263fa7177d1a96e4eb25d18648339ccec19a20295d334efaba51a13",
       "english_sha256": "86eca3c542436e0229ee79f3ef47055c023d2d4e0b90f71474ff593d78aed3de"
+    },
+    "asgari-ucret-ayni-isletmelerin-gucu-neden-farkli.html": {
+      "english": "en/asgari-ucret-ayni-isletmelerin-gucu-neden-farkli.html",
+      "source_sha256": "03f1e2b223fbb83e3ba31e207594b68937183a8905e6c9f4959c87bc49d678be",
+      "english_sha256": "9ef9a7221e1727cae2b3b46215daaf0110d16a7165c3f88b3fa17938ab5381e7"
     }
   },
   "localized_landings": {
