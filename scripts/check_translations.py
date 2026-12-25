@@ -3,6 +3,7 @@
 from pathlib import Path
 from html.parser import HTMLParser
 import hashlib,json,sys
+import xml.etree.ElementTree as ET
 ROOT=Path(__file__).resolve().parents[1]
 EXCLUDED={'index-english.html','google6aae26d58307514f.html'}
 def pages():
@@ -10,18 +11,24 @@ def pages():
 def digest(path):return hashlib.sha256((ROOT/path).read_bytes()).hexdigest()
 class Page(HTMLParser):
  def __init__(self,text):
-  super().__init__();self.language='';self.alternates={};self.canonical='';self.feed(text)
+  super().__init__();self.language='';self.direction='';self.alternates={};self.canonical='';self.links=set();self.robots='';self.refresh='';self.feed(text)
  def handle_starttag(self,tag,attrs):
   a=dict(attrs)
-  if tag=='html':self.language=a.get('lang','')
+  if tag=='html':self.language=a.get('lang','');self.direction=a.get('dir','')
+  if tag=='a' and a.get('href'):self.links.add(a['href'])
+  if tag=='meta' and a.get('name')=='robots':self.robots=a.get('content','')
+  if tag=='meta' and a.get('http-equiv','').lower()=='refresh':self.refresh=a.get('content','')
   if tag=='link' and a.get('rel')=='alternate':self.alternates[a.get('hreflang')]=a.get('href')
   if tag=='link' and a.get('rel')=='canonical':self.canonical=a.get('href')
 def check():
  manifest=json.loads((ROOT/'translations.json').read_text());errors=[]
- records=manifest['pages'];landings=manifest.get('localized_landings',{});localized=manifest.get('localized_articles',{})
+ records=manifest['pages'];landings=manifest.get('localized_landings',{});localized=manifest.get('localized_articles',{});sections=manifest.get('localized_sections',{})
  localized_paths=[entry['path'] for variants in localized.values() for entry in variants.values()]
  if len(localized_paths)!=len(set(localized_paths)):errors.append('Duplicate localized article path')
- actual=pages()-set(landings)-set(localized_paths)
+ section_paths=[entry['path'] for section in sections.values() for entry in section['editions'].values()]+[path for section in sections.values() for path in section.get('aliases',{})]
+ if len(section_paths)!=len(set(section_paths)) or set(section_paths)&(set(records)|set(landings)|set(localized_paths)):
+  errors.append('Duplicate localized section path or overlapping translation record')
+ actual=pages()-set(landings)-set(localized_paths)-set(section_paths)
  if actual!=set(records):errors.append('Update translations.json: new or removed Turkish page detected: '+str(actual.symmetric_difference(records)))
  for source,entry in records.items():
   target=entry['english']
@@ -74,7 +81,49 @@ def check():
    for other,target in editions.items():
     if page.alternates.get(other)!=url+target:errors.append('Missing reciprocal localized article link: '+path+' '+other)
    if page.alternates.get('x-default')!=url+source:errors.append('Missing x-default for localized article: '+path)
+ # Full multilingual sections use directory URLs. English lives under en/<section>/,
+ # with optional explicitly registered redirects from previous paths. Every edition and
+ # redirect remains hash-checked, and all languages must be present and reciprocal.
+ sitemap={e.text for e in ET.parse(ROOT/'sitemap.xml').getroot().iter('{http://www.sitemaps.org/schemas/sitemap/0.9}loc')}
+ for name,section in sections.items():
+  if not name or '/' in name or name.startswith('.'):
+   errors.append('Invalid localized section name: '+name);continue
+  editions=section['editions'];aliases=section.get('aliases',{})
+  if set(editions)!=set(homes):errors.append('Incomplete localized section languages: '+name)
+  declared={lang:entry['canonical'] for lang,entry in editions.items()}
+  expected_paths=set()
+  for lang,entry in editions.items():
+   path=entry['path'];expected=name+'/index.html' if lang=='tr' else 'en/'+name+'/index.html' if lang=='en' else name+'/'+lang+'/index.html'
+   expected_paths.add(expected)
+   canonical=url+expected.removesuffix('index.html')
+   if path!=expected or entry['canonical']!=canonical:errors.append('Invalid localized section path or URL: '+path)
+   if canonical not in sitemap:errors.append('Localized section missing from sitemap: '+canonical)
+   if not (ROOT/path).is_file():errors.append('Missing localized section page: '+path);continue
+   if digest(path)!=entry['sha256']:errors.append('Unreviewed localized section: '+path)
+   page=Page((ROOT/path).read_text())
+   if page.language!=lang or page.canonical!=canonical or page.direction!=('rtl' if lang in ('ar','ur') else 'ltr') or 'noindex' in page.robots:
+    errors.append('Wrong localized section language, canonical, direction or indexing: '+path)
+   if page.alternates!={**declared,'x-default':declared.get('tr')}:errors.append('Missing or wrong localized section alternates: '+path)
+   if not set(declared.values())<=page.links:errors.append('Incomplete localized section language navigation: '+path)
+   hp='index.html' if lang=='tr' else lang+'/index.html'
+   home_rel='/' if lang=='tr' else '/'+hp
+   if home_rel not in page.links:errors.append('Missing academic home link: '+path)
+   if (ROOT/hp).is_file():
+    home_page=Page((ROOT/hp).read_text())
+    if '/'+canonical.removeprefix(url) not in home_page.links and canonical not in home_page.links:errors.append('Missing home link to localized section: '+hp)
+  for path,entry in aliases.items():
+   expected_alias=name+'/en/index.html'
+   if path!=expected_alias or entry['target']!=declared.get('en'):
+    errors.append('Invalid localized section redirect: '+path);continue
+   expected_paths.add(path)
+   if url+path.removesuffix('index.html') in sitemap:errors.append('Redirect must not appear in sitemap: '+path)
+   if not (ROOT/path).is_file():errors.append('Missing section redirect: '+path);continue
+   page=Page((ROOT/path).read_text())
+   if digest(path)!=entry['sha256'] or page.language!='en' or page.canonical!=entry['target'] or 'noindex' not in page.robots or page.refresh!='0;url='+entry['target'] or entry['target'] not in page.links:
+    errors.append('Invalid or unreviewed localized section redirect: '+path)
+  actual_section={str(p.relative_to(ROOT)) for folder in (ROOT/name,ROOT/'en'/name) for p in folder.rglob('*.html')}
+  if actual_section!=expected_paths:errors.append('Unregistered or missing localized section files: '+str(actual_section.symmetric_difference(expected_paths)))
  if errors:
   print('\n'.join(errors));return 1
- print(f'Validated {len(records)} Turkish–English page pairs; both editions match their reviewed content.');return 0
+ print(f'Validated {len(records)} Turkish–English page pairs; both editions match their reviewed content; {sum(len(s["editions"]) for s in sections.values())} localized section editions validated.');return 0
 if __name__=='__main__':sys.exit(check())

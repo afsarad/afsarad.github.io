@@ -93,8 +93,8 @@
     },
     "index.html": {
       "english": "en/index.html",
-      "source_sha256": "2ff5ccdcf665e442017c4ffbc4a5f9b2dcc8e137971d9b7e7705238c7a64e8b3",
-      "english_sha256": "f0fe438964df00d4a93107d32d11584b840099aa46cd067afd0e2e68561c8e29"
+      "source_sha256": "69f460661b9fbbee7bf4c8dfe49b214fff6de8f1bf81e18d8fc0350c332f5379",
+      "english_sha256": "e1108b3a88612febe701016b6c311fce532db658c7261663d8ac292c834d1071"
     },
     "insan-ozgurluk-sorumluluk.html": {
       "english": "en/insan-ozgurluk-sorumluluk.html",
@@ -445,55 +445,55 @@
   "localized_landings": {
     "es/index.html": {
       "language": "es",
-      "sha256": "618df6e67927861a39706f6526c4328e08e46378748fb636fb083d511a8bd526"
+      "sha256": "c8976a6e0d92cf09d3675c44f3ac08d73c4c28d3dd6bca9d226e958014661a39"
     },
     "hi/index.html": {
       "language": "hi",
-      "sha256": "4b8b6c7daca4105b2e2a8495578ffee02144a71ec08775fefa123ab4ab69ac72"
+      "sha256": "ae6b6245be226f98356cd0ac638209a8d19cd897ebcbac383d10810e6364690a"
     },
     "zh/index.html": {
       "language": "zh",
-      "sha256": "0bfee96ffd04e1debc213ca91ff4101d8cb8d8cf322b76cb366394460cf94ea0"
+      "sha256": "a086e381abc6a7cd6990c29de96dea60cff1b96a1b9d379ddbd903587f61f9d9"
     },
     "fr/index.html": {
       "language": "fr",
-      "sha256": "34244ff3bf59ec4b52edea1c52ededb90f4c02a90246a43010d876f0a0576999"
+      "sha256": "636ffda905e505385c33909c67755627b332a6f7f998f990fe15a7d02bed9f41"
     },
     "de/index.html": {
       "language": "de",
-      "sha256": "7cd94026541a658fb231a8c8106d8a526e343b481b6c88a3b3212cfb769dbf08"
+      "sha256": "e775054c58efc3b03df94396c2f705e1d139b0e5c6b83d6565d607d3c09bb8af"
     },
     "ar/index.html": {
       "language": "ar",
-      "sha256": "70522dfad0c45eb362ef4081b4713b5f67a464404054aed8a4c2de119c673fcc"
+      "sha256": "9be0c69a0099becce072fa9ac20ace91c40b6ad29cdb5fa1fd1b32c62a410ca5"
     },
     "pt/index.html": {
       "language": "pt",
-      "sha256": "cb9042b52b40659da6c1027a4d4a020fc3bca158a18ff713152c6d364b992b3b"
+      "sha256": "dd1864eb38b065c24e8aac266660150a78b3f54cf91d2b525f052537f30ed233"
     },
     "ru/index.html": {
       "language": "ru",
-      "sha256": "98bd0e41887f5c115629134264afea35709aeb6bfb43740ffa2ad44e87d03acd"
+      "sha256": "ee511c6244091ee19a7845df451b9831bcbe67cc0fa70e7b69713fb6dad834c2"
     },
     "ja/index.html": {
       "language": "ja",
-      "sha256": "f0165e2af351f9416603811d21dd0ceb73df278cf6d33dfafb7eb7cb04dff24a"
+      "sha256": "e1e889e394adc5058308344feaa71a796c2c89c3e36493ecca8cd194c6b62962"
     },
     "it/index.html": {
       "language": "it",
-      "sha256": "9425cb5a9b794f4220234aca2fc323289ff28a8d18876c194e8e219019047a5b"
+      "sha256": "5846adb3e1a8b843f965b8c1300ba3bbdec3f859342e39dfdfd864f251bbad34"
     },
     "bn/index.html": {
       "language": "bn",
-      "sha256": "9a677b03a4c57030985550eb5b31281da6f6fb7aabe61e3b04c32dd4a02c7aff"
+      "sha256": "a3c440eacd9f3d318e0615393551e237e1c71f95af075cd36b45dcfcf9264144"
     },
     "id/index.html": {
       "language": "id",
-      "sha256": "677332e867f9f01d93b3b968294722eff5c281fb6829d09a4f2399fb0d12e798"
+      "sha256": "6ff11691d4bac10e58fadb043150d3aae2db656b19560117ddffa596b707f846"
     },
     "ur/index.html": {
       "language": "ur",
-      "sha256": "c9da9ac360a440bbe0df73302a73e79c919f121ca7ab9f1d07ed2648770d292a"
+      "sha256": "39386976d70707da75b09cf56cb2a69912a45db2e575e14e9a5272a8895e06ed"
     }
   },
   "localized_articles": {
@@ -649,6 +649,93 @@
       "de": {
         "path": "de/asabiyet-ve-ortak-hareket.html",
         "sha256": "a1644805142a7cab5895ccf8f752e8824e97e4ed05a4b8b4f04dd0d19be0f28a"
+      }
+    }
+  },
+  "localized_sections": {
+    "danismanlik": {
+      "editions": {
+        "tr": {
+          "path": "danismanlik/index.html",
+          "canonical": "https://afsarad.github.io/danismanlik/",
+          "sha256": "1baccebdd2d37390d0186e2dcc4c7b0e441cf3e4c49921e5327f0bf12f7a7dca"
+        },
+        "en": {
+          "path": "en/danismanlik/index.html",
+          "canonical": "https://afsarad.github.io/en/danismanlik/",
+          "sha256": "aa7f136b2144d2d500e49fc2946940f07e561528ab951e45ea25ac5f78bb35d7"
+        },
+        "es": {
+          "path": "danismanlik/es/index.html",
+          "canonical": "https://afsarad.github.io/danismanlik/es/",
+          "sha256": "8107f31d3971cfbb701bffcffe7ccf812818b301ea71d6cd1fc9039104fd5ad5"
+        },
+        "zh": {
+          "path": "danismanlik/zh/index.html",
+          "canonical": "https://afsarad.github.io/danismanlik/zh/",
+          "sha256": "cfcfddf39d53fc1f79781017affb983cc5ac841e8e47b8526f4fba2bdab2ef87"
+        },
+        "hi": {
+          "path": "danismanlik/hi/index.html",
+          "canonical": "https://afsarad.github.io/danismanlik/hi/",
+          "sha256": "753290bbe6802c1c843afe9572fada767f3545450f3b77619c6254bf3422763c"
+        },
+        "ar": {
+          "path": "danismanlik/ar/index.html",
+          "canonical": "https://afsarad.github.io/danismanlik/ar/",
+          "sha256": "e0c4fec2ffe9ce6d4da320eb3be40a170678eb43733543fd9b7b7862eb1da95b"
+        },
+        "fr": {
+          "path": "danismanlik/fr/index.html",
+          "canonical": "https://afsarad.github.io/danismanlik/fr/",
+          "sha256": "0f8127918496c579ad29b07f5f04a2063d1a6c02ffc76dd55e91400f4735c013"
+        },
+        "pt": {
+          "path": "danismanlik/pt/index.html",
+          "canonical": "https://afsarad.github.io/danismanlik/pt/",
+          "sha256": "da1564c1205adde7a95544d1c5ad12320d45c8e093dfa2a888643380b7718c46"
+        },
+        "de": {
+          "path": "danismanlik/de/index.html",
+          "canonical": "https://afsarad.github.io/danismanlik/de/",
+          "sha256": "c49c8184e1a93c227fef75835806e8964b1a6121e58d7d53bcf35c1b556e1c5a"
+        },
+        "ru": {
+          "path": "danismanlik/ru/index.html",
+          "canonical": "https://afsarad.github.io/danismanlik/ru/",
+          "sha256": "12c6277e19e6864211153a65b6454bf9ff0609d11922c82f1259f1acb6280ba0"
+        },
+        "ja": {
+          "path": "danismanlik/ja/index.html",
+          "canonical": "https://afsarad.github.io/danismanlik/ja/",
+          "sha256": "aa86be368a273664bb2afb3fcdad09c7021756b1a7ad5bb6acdd300d47b1cb5e"
+        },
+        "it": {
+          "path": "danismanlik/it/index.html",
+          "canonical": "https://afsarad.github.io/danismanlik/it/",
+          "sha256": "58a4c6f4f8a440958e117a9d0fc790686115933e2f667616c2c1c2d2ab8785f5"
+        },
+        "bn": {
+          "path": "danismanlik/bn/index.html",
+          "canonical": "https://afsarad.github.io/danismanlik/bn/",
+          "sha256": "578db23662d548abac29579f12bb420505c38733182ff2db22d7fea57f20b914"
+        },
+        "id": {
+          "path": "danismanlik/id/index.html",
+          "canonical": "https://afsarad.github.io/danismanlik/id/",
+          "sha256": "8c5495041aa4de170fa934f02033dae46d6d16e673150882ae723fa0d2853a26"
+        },
+        "ur": {
+          "path": "danismanlik/ur/index.html",
+          "canonical": "https://afsarad.github.io/danismanlik/ur/",
+          "sha256": "47a4b4783cb1f5c3eb5dbc92b3bae245ae1af5b1ca3009c19dbef2c93557176d"
+        }
+      },
+      "aliases": {
+        "danismanlik/en/index.html": {
+          "target": "https://afsarad.github.io/en/danismanlik/",
+          "sha256": "82e03fb1493672dc8a9548cb803395bbdd68e1a71672338b57dcf47694f17139"
+        }
       }
     }
   }
