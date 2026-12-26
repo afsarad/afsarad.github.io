@@ -93,8 +93,8 @@
     },
     "index.html": {
       "english": "en/index.html",
-      "source_sha256": "69f460661b9fbbee7bf4c8dfe49b214fff6de8f1bf81e18d8fc0350c332f5379",
-      "english_sha256": "e1108b3a88612febe701016b6c311fce532db658c7261663d8ac292c834d1071"
+      "source_sha256": "3970447afcabf8419583950f5f4218898c9faf4a54e6dc2cbfac3a22320288df",
+      "english_sha256": "50768d9838c2e0e121c9dd84197071cedc42d66ef4199766d9560798e1b991cf"
     },
     "insan-ozgurluk-sorumluluk.html": {
       "english": "en/insan-ozgurluk-sorumluluk.html",
@@ -263,8 +263,8 @@
     },
     "yazilar.html": {
       "english": "en/yazilar.html",
-      "source_sha256": "30ae8e0a134ccc56594f22be392ff3d5dcd569a99c0a761e9fd9f4ca11cb4514",
-      "english_sha256": "6439a60e64d7be992fd83194331b441da15987fb56aa2c9326b0e65d2bc715e8"
+      "source_sha256": "d0c7a6da8d65e31974028dc219e9034406d7b8d4acec6a7749312baf80e771af",
+      "english_sha256": "1bae05a188273ac19cc2b08caa4c2a13425f70d0e0b432439294c52036acd190"
     },
     "yonetici-degisikligi-kamu-hizmetini-nasil-tazeler.html": {
       "english": "en/yonetici-degisikligi-kamu-hizmetini-nasil-tazeler.html",
@@ -318,8 +318,8 @@
     },
     "gundemin-sosyolojisi.html": {
       "english": "en/sociology-of-current-affairs.html",
-      "source_sha256": "0f2e4442671c850a4cbde74893a331edb3c8acabd6c3db7e232c5e0f3bf2c8cc",
-      "english_sha256": "39e7629ada269913d6875e51728ffb8f2e719a24923d24a55b38d4f5061fbe47"
+      "source_sha256": "ce57de4a204e5a6d16bd1427ecfaade1cec70986c13cdc19d67a02a0588f616b",
+      "english_sha256": "bbb934bcbb74e071ed4d3054047d41644f5d6496242b746cd5df6b1dc2fa726b"
     },
     "arda-guler-sosyolojisi.html": {
       "english": "en/the-sociology-of-arda-guler.html",
@@ -440,6 +440,11 @@
       "english": "en/asgari-ucret-ayni-isletmelerin-gucu-neden-farkli.html",
       "source_sha256": "03f1e2b223fbb83e3ba31e207594b68937183a8905e6c9f4959c87bc49d678be",
       "english_sha256": "9ef9a7221e1727cae2b3b46215daaf0110d16a7165c3f88b3fa17938ab5381e7"
+    },
+    "gelecege-guven-insan-yarinini-ne-zaman-kurabilir.html": {
+      "english": "en/gelecege-guven-insan-yarinini-ne-zaman-kurabilir.html",
+      "source_sha256": "07e493794f03082235da9f23af6818832f9b23c519d5590bdbf592ad6f0c245b",
+      "english_sha256": "ae45423d4b458db6c259b0170ae59a6b8c406d3fb28d4dc4d48de25a17e6d697"
     }
   },
   "localized_landings": {
