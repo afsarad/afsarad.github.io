@@ -93,8 +93,8 @@
     },
     "index.html": {
       "english": "en/index.html",
-      "source_sha256": "3970447afcabf8419583950f5f4218898c9faf4a54e6dc2cbfac3a22320288df",
-      "english_sha256": "50768d9838c2e0e121c9dd84197071cedc42d66ef4199766d9560798e1b991cf"
+      "source_sha256": "30da4ecaec40086c2306e11bc84881731f77cf0239f9304b645fa625631c4527",
+      "english_sha256": "4059e343476e065db8925f3bfe377cba25e327bd46637ce11649b624eb358c49"
     },
     "insan-ozgurluk-sorumluluk.html": {
       "english": "en/insan-ozgurluk-sorumluluk.html",
@@ -263,8 +263,8 @@
     },
     "yazilar.html": {
       "english": "en/yazilar.html",
-      "source_sha256": "d0c7a6da8d65e31974028dc219e9034406d7b8d4acec6a7749312baf80e771af",
-      "english_sha256": "1bae05a188273ac19cc2b08caa4c2a13425f70d0e0b432439294c52036acd190"
+      "source_sha256": "73798377219f166b6f9479893df997fc0c625504a9c06617f914f441bcc1cbd6",
+      "english_sha256": "7645f2db6fba5bcbf1ebb52278a507eda7eeb962171ca47a569b9e0920a1b218"
     },
     "yonetici-degisikligi-kamu-hizmetini-nasil-tazeler.html": {
       "english": "en/yonetici-degisikligi-kamu-hizmetini-nasil-tazeler.html",
@@ -318,8 +318,8 @@
     },
     "gundemin-sosyolojisi.html": {
       "english": "en/sociology-of-current-affairs.html",
-      "source_sha256": "ce57de4a204e5a6d16bd1427ecfaade1cec70986c13cdc19d67a02a0588f616b",
-      "english_sha256": "bbb934bcbb74e071ed4d3054047d41644f5d6496242b746cd5df6b1dc2fa726b"
+      "source_sha256": "f105e84f34fe98751514fe419a16ee5f763daa0e618b1b81c5d2862f4a539d5a",
+      "english_sha256": "4ccf03f002cf75f793acca9a8212f3c940ce909be65fe990f4d1c424e0a13eb4"
     },
     "arda-guler-sosyolojisi.html": {
       "english": "en/the-sociology-of-arda-guler.html",
@@ -445,60 +445,65 @@
       "english": "en/gelecege-guven-insan-yarinini-ne-zaman-kurabilir.html",
       "source_sha256": "07e493794f03082235da9f23af6818832f9b23c519d5590bdbf592ad6f0c245b",
       "english_sha256": "ae45423d4b458db6c259b0170ae59a6b8c406d3fb28d4dc4d48de25a17e6d697"
+    },
+    "bir-evi-yikmak-mi-bir-hayati-yeniden-kurmak-mi.html": {
+      "english": "en/bir-evi-yikmak-mi-bir-hayati-yeniden-kurmak-mi.html",
+      "source_sha256": "b91fa414584f1e5201fadf4e979c4d9d51e22b182c88c64f5ea3297cf386f877",
+      "english_sha256": "d339e4b45e7cf354f95b9bc9b83a9decf38e8c29dc5f75644ab17279e1e6acc7"
     }
   },
   "localized_landings": {
     "es/index.html": {
       "language": "es",
-      "sha256": "c8976a6e0d92cf09d3675c44f3ac08d73c4c28d3dd6bca9d226e958014661a39"
+      "sha256": "a0d39866efa65dea989fdb5cb3b684a70f28ffa6c1a4df64cf35ab251fc8b0a9"
     },
     "hi/index.html": {
       "language": "hi",
-      "sha256": "ae6b6245be226f98356cd0ac638209a8d19cd897ebcbac383d10810e6364690a"
+      "sha256": "c4ccce65af6c3706a7738dda04bcc93d96ff02027a38c630dee27d26d2f5693d"
     },
     "zh/index.html": {
       "language": "zh",
-      "sha256": "a086e381abc6a7cd6990c29de96dea60cff1b96a1b9d379ddbd903587f61f9d9"
+      "sha256": "470207bd9522db568e88478d5416b4efc31300e606870bb2bffcb5595c97a40c"
     },
     "fr/index.html": {
       "language": "fr",
-      "sha256": "636ffda905e505385c33909c67755627b332a6f7f998f990fe15a7d02bed9f41"
+      "sha256": "22c38d238b3a9559d1e3390b7c4db4b8e3a7b947d956f534a7cf6a44bfa1b947"
     },
     "de/index.html": {
       "language": "de",
-      "sha256": "e775054c58efc3b03df94396c2f705e1d139b0e5c6b83d6565d607d3c09bb8af"
+      "sha256": "a31c083b94a51796d52e9cb6cfe69f7a64323e69e640826dfc871be4dc44f6df"
     },
     "ar/index.html": {
       "language": "ar",
-      "sha256": "9be0c69a0099becce072fa9ac20ace91c40b6ad29cdb5fa1fd1b32c62a410ca5"
+      "sha256": "6a199e84ec7b321378e11e333909b4b86865f365b6bafc846b765eccb7eac0c9"
     },
     "pt/index.html": {
       "language": "pt",
-      "sha256": "dd1864eb38b065c24e8aac266660150a78b3f54cf91d2b525f052537f30ed233"
+      "sha256": "41513537177cbd116a5a3029cee4938697f1ce3ddff2a785efcff0fbb24661fe"
     },
     "ru/index.html": {
       "language": "ru",
-      "sha256": "ee511c6244091ee19a7845df451b9831bcbe67cc0fa70e7b69713fb6dad834c2"
+      "sha256": "17f90d8cb6fe2b9fc047a0f6eca46a6d766b19264d42227f91d43da1d3bd87ae"
     },
     "ja/index.html": {
       "language": "ja",
-      "sha256": "e1e889e394adc5058308344feaa71a796c2c89c3e36493ecca8cd194c6b62962"
+      "sha256": "7bec0aa65e5f148f9955727bdf32047bc1f616493ac7fba08c73346c9805f138"
     },
     "it/index.html": {
       "language": "it",
-      "sha256": "5846adb3e1a8b843f965b8c1300ba3bbdec3f859342e39dfdfd864f251bbad34"
+      "sha256": "bdd7b187d91a19d63a13bce334087b1cf737c3ef66bd8eb4a00549dcc038a34c"
     },
     "bn/index.html": {
       "language": "bn",
-      "sha256": "a3c440eacd9f3d318e0615393551e237e1c71f95af075cd36b45dcfcf9264144"
+      "sha256": "281b7a1ec114df0701c33354c615fe40a87cdd3beedd6a52bbc6cf99a03bfad1"
     },
     "id/index.html": {
       "language": "id",
-      "sha256": "6ff11691d4bac10e58fadb043150d3aae2db656b19560117ddffa596b707f846"
+      "sha256": "1f3946989b22dcd9dfbdc8e66c539e485418ffc14512def184c66463f57451ef"
     },
     "ur/index.html": {
       "language": "ur",
-      "sha256": "39386976d70707da75b09cf56cb2a69912a45db2e575e14e9a5272a8895e06ed"
+      "sha256": "6e4fce5376db7858366ab4d5c7edc41bcaf3289d54985f15f2f9aa6376e84824"
     }
   },
   "localized_articles": {
@@ -654,6 +659,60 @@
       "de": {
         "path": "de/asabiyet-ve-ortak-hareket.html",
         "sha256": "a1644805142a7cab5895ccf8f752e8824e97e4ed05a4b8b4f04dd0d19be0f28a"
+      }
+    },
+    "bir-evi-yikmak-mi-bir-hayati-yeniden-kurmak-mi.html": {
+      "es": {
+        "path": "es/bir-evi-yikmak-mi-bir-hayati-yeniden-kurmak-mi.html",
+        "sha256": "7d940df830c6544817161754038c30ecbcd0d82bc068ec373abaed5a4043e6a2"
+      },
+      "zh": {
+        "path": "zh/bir-evi-yikmak-mi-bir-hayati-yeniden-kurmak-mi.html",
+        "sha256": "287b28d45cb449fe489f86806a72b3311f622aa128a9b0fcf7bb52e2358ff892"
+      },
+      "hi": {
+        "path": "hi/bir-evi-yikmak-mi-bir-hayati-yeniden-kurmak-mi.html",
+        "sha256": "90f8df81a3f46183bf0810bae51e6ffef98841678bcea0870e10ccd4227ba7bc"
+      },
+      "ar": {
+        "path": "ar/bir-evi-yikmak-mi-bir-hayati-yeniden-kurmak-mi.html",
+        "sha256": "641126d04eda3970f84fd02215e4ccd57669c2257f02f03de28e7d35fb468859"
+      },
+      "fr": {
+        "path": "fr/bir-evi-yikmak-mi-bir-hayati-yeniden-kurmak-mi.html",
+        "sha256": "632cfcfdd5d2f612e6c63ec7dd8775cb89ecb13d5db884641824f1e6fa44502e"
+      },
+      "pt": {
+        "path": "pt/bir-evi-yikmak-mi-bir-hayati-yeniden-kurmak-mi.html",
+        "sha256": "dc13a8cf94bf6c1b4d15806eb1aade8611eaf405188d2c5f5cad50424d21ffe7"
+      },
+      "de": {
+        "path": "de/bir-evi-yikmak-mi-bir-hayati-yeniden-kurmak-mi.html",
+        "sha256": "1bc673f193b75ceed9f2f70d7e60dc3e8cb587586457bc48c52945afee519f33"
+      },
+      "ru": {
+        "path": "ru/bir-evi-yikmak-mi-bir-hayati-yeniden-kurmak-mi.html",
+        "sha256": "7cee30632bfc85c9d8743d9b2233a6a5fbd130e5365b772846a5e4cf84e45bd7"
+      },
+      "ja": {
+        "path": "ja/bir-evi-yikmak-mi-bir-hayati-yeniden-kurmak-mi.html",
+        "sha256": "f8b679597551759e33c185c85cafc4d5bac9c6133477bf832c63448aaf7dcffa"
+      },
+      "it": {
+        "path": "it/bir-evi-yikmak-mi-bir-hayati-yeniden-kurmak-mi.html",
+        "sha256": "ebda102fec1d95fcb36966e2dac4096d096d0e8839722fb35ed05ece0d848f94"
+      },
+      "bn": {
+        "path": "bn/bir-evi-yikmak-mi-bir-hayati-yeniden-kurmak-mi.html",
+        "sha256": "876308a1e702d78943b8ae5299407ac939aa2aa6068cea6b3917489250e5e562"
+      },
+      "id": {
+        "path": "id/bir-evi-yikmak-mi-bir-hayati-yeniden-kurmak-mi.html",
+        "sha256": "0fa7b4c592607911bf5e8341df04d550f4893da5b20a01677f9dd8f0b1a15307"
+      },
+      "ur": {
+        "path": "ur/bir-evi-yikmak-mi-bir-hayati-yeniden-kurmak-mi.html",
+        "sha256": "d89c89d2a6c45ddd4ad149f172e5e528ada0f23665b2dfefcfff6397d4affc5e"
       }
     }
   },
