@@ -6,3 +6,47 @@ body.navigation-hub .hub-main{max-width:880px;width:calc(100% - 32px);margin:18p
 .hub-card{display:flex;align-items:center;justify-content:space-between;gap:10px;background:white;padding:12px 14px;border:1px solid #d7dfe6;border-radius:10px;border-inline-start:4px solid #b68149;min-height:72px;box-shadow:0 2px 6px #142b4210;overflow-wrap:anywhere}.hub-card:hover{background:#eef4f9;border-color:#a3b5c7}.hub-card strong{font-size:15px;line-height:1.28;display:block;color:#172b45}.hub-card small{display:block;font-size:12.5px;color:#485b6b;line-height:1.36;margin-top:3px}.hub-card .arrow{font-size:21px;color:#82572f;flex:none}html[dir=rtl] .hub-card .arrow{transform:rotate(180deg)}.hub-card.stk{border-inline-start-color:#267969}.hub-card.stk strong{color:#176452}
 .hub-note{font-size:13px;color:#475566;margin:10px 0;line-height:1.5}.hub-more{margin:14px 0 0;padding:12px;border:1px solid #d7dfe6;border-radius:9px;background:#fff}.hub-more summary{font-size:14px;font-weight:650;cursor:pointer;color:#172b45}.hub-more[open]>div{margin-top:14px}.hub-cta{display:inline-flex;align-items:center;padding:10px 16px;background:#172b45;color:#fff!important;border-radius:8px;font-weight:650;min-height:44px}.hub-main #hizmetler .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr))}.hub-main #hizmetler h3{font-size:17px}.hub-main #hizmetler article p{font-size:14px}body.navigation-hub footer{background:#172b45;color:#eee;padding:16px;font:13px/1.5 system-ui,sans-serif;text-align:center}body.navigation-hub footer a{color:#fff!important;text-decoration:underline}
 @media(max-width:650px){body.navigation-hub .hub-main{width:calc(100% - 24px);margin:14px auto 24px}.hub-card-grid{grid-template-columns:1fr;gap:7px}.hub-card{padding:9px 12px;min-height:62px;border-radius:8px}.hub-card strong{font-size:14.5px}.hub-card small{font-size:12.5px}.hub-group h2{margin-bottom:8px!important}.hub-main .hub-group{margin-bottom:18px!important}.hub-header{padding:14px 12px!important}.hub-languages summary{padding:4px 9px}.hub-cta{min-height:42px}.hub-more{padding:10px}}
+/* R02: use Adem Afşar's existing portrait only in the personal home banners.
+   Keep the photograph decorative, out of the tab order, and the text real HTML. */
+body.navigation-hub:has(>main.hub-main>#yayinlar) .hub-header{
+  position:relative;isolation:isolate;overflow:hidden;
+  min-height:184px;
+  background:#172b45;
+}
+body.navigation-hub:has(>main.hub-main>#yayinlar) .hub-header::before{
+  content:"";position:absolute;z-index:-1;pointer-events:none;
+  inset:0 0 0 auto;width:min(44%,365px);
+  background:url("/adem-afsar-orijinal.jpg") center 4%/cover no-repeat;
+  filter:blur(1.5px);opacity:.89;
+  mask-image:linear-gradient(90deg,transparent 0%,#000 48%);
+}
+body.navigation-hub:has(>main.hub-main>#yayinlar) .hub-header::after{
+  content:"";position:absolute;z-index:-1;pointer-events:none;inset:0;
+  background:linear-gradient(90deg,#172b45 0%,#172b45 48%,rgba(23,43,69,.94) 57%,rgba(23,43,69,.45) 76%,rgba(23,43,69,.26) 100%);
+}
+body.navigation-hub:has(>main.hub-main>#yayinlar) .hub-header>h1,
+body.navigation-hub:has(>main.hub-main>#yayinlar) .hub-header>p,
+body.navigation-hub:has(>main.hub-main>#yayinlar) .hub-header>.tag{
+  max-width:min(100%,510px);text-shadow:0 2px 8px #101e31;
+}
+body.navigation-hub:has(>main.hub-main>#yayinlar) .hub-header>.tag,
+body.navigation-hub:has(>main.hub-main>#yayinlar) .hub-header>.hub-top+p{
+  color:#f1d3b1;line-height:1.5;font-weight:650;margin-top:10px;
+}
+html[dir=rtl] body.navigation-hub:has(>main.hub-main>#yayinlar) .hub-header::before{inset:0 auto 0 0;mask-image:linear-gradient(270deg,transparent 0%,#000 48%)}
+html[dir=rtl] body.navigation-hub:has(>main.hub-main>#yayinlar) .hub-header::after{
+  background:linear-gradient(270deg,#172b45 0%,#172b45 48%,rgba(23,43,69,.94) 57%,rgba(23,43,69,.45) 76%,rgba(23,43,69,.26) 100%);
+}
+@media(max-width:650px){
+  body.navigation-hub:has(>main.hub-main>#yayinlar) .hub-header{min-height:165px}
+  body.navigation-hub:has(>main.hub-main>#yayinlar) .hub-header::before{width:54%;background-position:center 7%;opacity:.88}
+  body.navigation-hub:has(>main.hub-main>#yayinlar) .hub-header::after{
+    background:linear-gradient(90deg,#172b45 0%,rgba(23,43,69,.99) 41%,rgba(23,43,69,.89) 58%,rgba(23,43,69,.46) 80%,rgba(23,43,69,.30) 100%);
+  }
+  html[dir=rtl] body.navigation-hub:has(>main.hub-main>#yayinlar) .hub-header::after{
+    background:linear-gradient(270deg,#172b45 0%,rgba(23,43,69,.99) 41%,rgba(23,43,69,.89) 58%,rgba(23,43,69,.46) 80%,rgba(23,43,69,.30) 100%);
+  }
+  body.navigation-hub:has(>main.hub-main>#yayinlar) .hub-header>.tag,
+  body.navigation-hub:has(>main.hub-main>#yayinlar) .hub-header>.hub-top+p{max-width:76%;margin-top:8px}
+  body.navigation-hub:has(>main.hub-main>#yayinlar) .hub-header>p:last-child{max-width:69%}
+}
