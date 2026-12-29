@@ -1,0 +1,90 @@
+/* Common editorial header, R04. The original red portrait remains a decorative,
+   sharply rendered corner image. The approved personal home hero is unchanged. */
+@media screen {
+  header.aa-portrait-header {
+    --aa-portrait-width:clamp(92px, 14vw, 180px);
+    position:relative!important; isolation:isolate; box-sizing:border-box;
+    overflow:hidden; min-height:118px;
+    padding-block:22px 24px!important;
+    padding-inline-start:max(16px,calc((100% - 880px)/2))!important;
+    padding-inline-end:max(calc(var(--aa-portrait-width) + 10px),calc((100% - 880px)/2))!important;
+    background:#172b45!important; color:#fff!important;
+    border-top:4px solid #b68149!important;
+    text-align:start!important;
+  }
+  header.aa-portrait-header::before {
+    content:"";position:absolute;pointer-events:none;z-index:-1;
+    inset-inline-end:0;inset-block-end:0;
+    inline-size:var(--aa-portrait-width);block-size:clamp(105px,14vw,170px);
+    background:url("/adem-afsar-orijinal.jpg") center 6%/cover no-repeat;
+    opacity:.94;filter:none;
+    -webkit-mask-image:linear-gradient(90deg,transparent,#000 50%);
+    mask-image:linear-gradient(90deg,transparent,#000 50%);
+  }
+  header.aa-portrait-header::after {
+    content:"";position:absolute;pointer-events:none;z-index:-1;
+    inset-inline-end:0;inset-block-end:0;
+    inline-size:var(--aa-portrait-width);block-size:clamp(105px,14vw,170px);
+    background:linear-gradient(180deg,#172b45 0%,rgba(23,43,69,.08) 22%),
+      linear-gradient(90deg,#172b45 0%,rgba(23,43,69,.25) 60%,rgba(23,43,69,.22) 100%);
+  }
+  html[dir=rtl] header.aa-portrait-header::before {
+    -webkit-mask-image:linear-gradient(270deg,transparent,#000 50%);
+    mask-image:linear-gradient(270deg,transparent,#000 50%);
+  }
+  html[dir=rtl] header.aa-portrait-header::after {
+    background:linear-gradient(180deg,#172b45 0%,rgba(23,43,69,.08) 22%),
+      linear-gradient(270deg,#172b45 0%,rgba(23,43,69,.25) 60%,rgba(23,43,69,.22) 100%);
+  }
+  header.aa-portrait-header h1 {
+    color:#fff!important;font-family:system-ui,sans-serif!important;
+    font-size:clamp(24px,4.6vw,38px)!important;line-height:1.2!important;
+    letter-spacing:-.018em;font-weight:700!important;margin:7px 0 8px!important;
+    text-shadow:0 2px 8px #101e31;overflow-wrap:anywhere;max-width:100%;
+    text-align:start!important;
+  }
+  header.aa-portrait-header :where(p, time, .kunye, .role, .byline, .alt-baslik, .sub, .volume, .by, .kicker, .ust-etiket, .bezeme) {
+    color:#e8edf1!important;overflow-wrap:anywhere;
+  }
+  header.aa-portrait-header :where(p,.kunye,.role,.byline,.alt-baslik,.sub) {
+    font-size:14px!important;line-height:1.5!important;margin-block:5px!important;
+    text-align:start!important;
+  }
+  header.aa-portrait-header :where(.tag,.eyebrow,.kicker,.ust-etiket,.bezeme) {color:#f1d3b1!important}
+  header.aa-portrait-header > :where(div,nav,details) {max-width:100%}
+  header.aa-portrait-header :where(a,summary){overflow-wrap:anywhere;color:#f5e6d4}
+  header.aa-portrait-header :where(nav) {flex-wrap:wrap}
+  header.aa-portrait-header :where(a:focus-visible,summary:focus-visible) {outline:2px solid #f1d3b1;outline-offset:3px}
+  header.aa-portrait-header:not(:has(h1)) {display:flex;align-items:center}
+  header.aa-portrait-header.aa-portrait-title {margin-block:12px;padding-block:18px!important}
+  header.aa-portrait-header.aa-portrait-title h1{margin:0!important}
+  header.aa-portrait-header .hero-inner {min-width:0}
+  header.aa-portrait-header .hero-inner > * {min-width:0}
+  @media(max-width:650px){
+    header.aa-portrait-header{
+      --aa-portrait-width:clamp(80px,24vw,100px);
+      min-height:105px;padding-block:14px 17px!important;
+      padding-inline-start:12px!important;
+      padding-inline-end:calc(var(--aa-portrait-width) + 5px)!important;
+    }
+    header.aa-portrait-header h1{font-size:clamp(22px,6vw,32px)!important}
+    header.aa-portrait-header :where(p,.kunye,.role,.byline,.alt-baslik,.sub){font-size:13px!important}
+    header.aa-portrait-header :where(nav){gap:6px 9px}
+  }
+}
+
+@media screen {
+  header.aa-portrait-header .aa-portrait-languages {margin:0 0 8px;max-width:100%;font:13px/1.5 system-ui,sans-serif}
+  header.aa-portrait-header .aa-portrait-languages summary {display:inline-block;cursor:pointer;border:1px solid #aabacb;border-radius:7px;padding:6px 10px;color:#fff!important;min-height:34px}
+  header.aa-portrait-header .aa-portrait-languages summary::before {content:"▸ ";color:#f1d3b1}
+  header.aa-portrait-header .aa-portrait-languages[open] summary::before {content:"▾ "}
+  header.aa-portrait-header .aa-portrait-languages nav {display:flex;flex-wrap:wrap;gap:6px 10px!important;padding:8px!important;background:#203c57!important;margin:8px 0 0!important;border-radius:6px;box-shadow:none!important}
+  header.aa-portrait-header .aa-portrait-languages nav a {color:#fff!important;font-size:13px!important}
+}
+
+/* Preserve readable dark lettering on the Irrara books' pale-gold CTA. */
+@media screen {
+  header.aa-portrait-header.hero a.cta {color:#172b45!important}
+  header.aa-portrait-header nav:not(.hub-languages nav) a {font-size:13px}
+  header.aa-portrait-header nav:not(.hub-languages nav) {line-height:1.5}
+}
