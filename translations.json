@@ -93,8 +93,8 @@
     },
     "index.html": {
       "english": "en/index.html",
-      "source_sha256": "2c292d75c301485d3db51747ec2f791ca3c196894ea3345d8f8b77acd111aca4",
-      "english_sha256": "42f70dc0d02bc399a058815bfe619270189a1fe3493c88aff2b6f8874faeb039"
+      "source_sha256": "7b3e9b252d20437e965443a5daed750c624db80172ba4332587b8a09c5d7e720",
+      "english_sha256": "c553358180455d8359e229f92500bf16099e9952a9870cd52f668f43064392e5"
     },
     "insan-ozgurluk-sorumluluk.html": {
       "english": "en/insan-ozgurluk-sorumluluk.html",
@@ -460,55 +460,55 @@
   "localized_landings": {
     "es/index.html": {
       "language": "es",
-      "sha256": "6e68c20d9d04faa73080da6c4e2d381d298699756e86326d6dfc06be2f9e3c7e"
+      "sha256": "47e60755d1861516880798daabedaea48296655c82ce2cdfa6d0d1ba34df469a"
     },
     "hi/index.html": {
       "language": "hi",
-      "sha256": "0b2971108695ebcf478525889c1b75517100dce89bfb86303fb5023290557f32"
+      "sha256": "1018de120a252ae18943f40fb858e2801a731346f23a629a086c0b732f96ac2d"
     },
     "zh/index.html": {
       "language": "zh",
-      "sha256": "59e08bb6a1140c6b0e7e65c01a0f92fe9064f45e33c9b28e8f1fb353992189a2"
+      "sha256": "938b08dfde7274d78ab59ff3b9ddc25e4fe11bfb340e94aa1f214b5951f650db"
     },
     "fr/index.html": {
       "language": "fr",
-      "sha256": "069a7d8bddc786a2e8461c6b9fb08e800898a0d856c20ec8c84e6c060ed767a8"
+      "sha256": "bd947dd79d2452ebc6dc0e0ccf32316bc4bd0a163866948df68c5ffedb1612b6"
     },
     "de/index.html": {
       "language": "de",
-      "sha256": "14bac7e468ffc885fb12dd9b2f52a066af68ece4fb2a5316538aa617b1ec9664"
+      "sha256": "4e35c1c302d2562817dc7e65694a570120cc097e80a6727401eb78245cebebe1"
     },
     "ar/index.html": {
       "language": "ar",
-      "sha256": "4c7ff28b6add38c7171a22f9c8dcd7c90f3bceccbb9d2acee1bccaa805c63dbb"
+      "sha256": "fc4ab965c8ccffd9736c7e5ac042c42a93a4c9d2474190c4de601a6e2ab3cf0d"
     },
     "pt/index.html": {
       "language": "pt",
-      "sha256": "dfdf973be7c09283a5ecb15283ae56c7ec2541f3a3cc74eaf994246c2b70ab9b"
+      "sha256": "0d752e3617a61994febf62b841e1d9e52c0d97e209416ac9664a7e641396b6ee"
     },
     "ru/index.html": {
       "language": "ru",
-      "sha256": "bb562921a64b95bac15bbe584e8ee937ede2fd87fe2d56781a34ccb7e3e3de9c"
+      "sha256": "5d821fe8de21a92f6034ea02a1b368145eace6799cb194d66389c793ff6095cf"
     },
     "ja/index.html": {
       "language": "ja",
-      "sha256": "029f6c0dfd9ec31632d3261dbe1add592b787f60e89666d4427d85808579c58c"
+      "sha256": "472a923a4499158bb1169691f3981cf2024d5b29c64df3aa915df4c5dab3907e"
     },
     "it/index.html": {
       "language": "it",
-      "sha256": "4e1c6dc7372bd3c45f861eadcbf0880d34c45844093f64cc3be357aefb31870e"
+      "sha256": "c53f7fee63651d4c90dc7b8d915dc5b340b9c4fc32b0a9c4ab322866627bc844"
     },
     "bn/index.html": {
       "language": "bn",
-      "sha256": "c2b7efdc9f8b216f62f20f8be3d2d814bb8bf89d237976ff779ad767910f5886"
+      "sha256": "ed831cb79efe252b435b434d76fdfba12dc14cc8788318206a997450cde795bb"
     },
     "id/index.html": {
       "language": "id",
-      "sha256": "72256c65b8593631fc68398aebdcc4b157fa6c0a7f976dcf47af43559717c437"
+      "sha256": "c1fccb8e7c1b1e035870bdbd226a519af5890708acb1fe2ae56d48f01c40021b"
     },
     "ur/index.html": {
       "language": "ur",
-      "sha256": "380476dd47d088f4bd47ee73dfc84fab9cee40bd954de85241b69963b066fffa"
+      "sha256": "75b46a8e7d1ad5acfe364d3f8bb76d6d6e0be67bd291777073f86b4e9cd886f9"
     }
   },
   "localized_articles": {
