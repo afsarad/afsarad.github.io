@@ -144,3 +144,57 @@
     mask-image:linear-gradient(270deg,transparent 0%,#000 48%),linear-gradient(180deg,#000 78%,transparent 100%);
   }
 }
+
+/* R06: keep the language control in the outer corner, not over the face.
+   On expansion the native 15-language panel remains in the header flow. */
+@media screen {
+  body.navigation-hub header.aa-portrait-header.hub-header .hub-top {
+    min-height:36px;
+  }
+  body.navigation-hub header.aa-portrait-header.hub-header .hub-languages {
+    position:static;
+  }
+  body.navigation-hub header.aa-portrait-header.hub-header .hub-languages > summary {
+    position:absolute;inset-block-start:9px;inset-inline-end:7px;
+    z-index:2;background:rgba(23,43,69,.88);
+    padding:5px 8px!important;min-height:34px;
+    font-size:12px!important;line-height:1.5;
+  }
+  body.navigation-hub header.aa-portrait-header.hub-header .hub-languages[open] {
+    flex-basis:100%;margin:0;
+  }
+  body.navigation-hub header.aa-portrait-header.hub-header .hub-languages[open] nav {
+    margin-top:4px;
+  }
+  @media(min-width:651px){
+    body.navigation-hub header.aa-portrait-header.hub-header .hub-languages > summary {
+      inset-block-start:14px;inset-inline-end:14px;
+    }
+  }
+}
+@media screen and (max-width:650px) {
+  body.navigation-hub header.aa-portrait-header.hub-header .hub-top > a {
+    max-inline-size:calc(100% - 26px);
+    overflow-wrap:anywhere;
+  }
+  body.navigation-hub header.aa-portrait-header.hub-header .hub-languages > summary {
+    max-inline-size:93px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+  }
+}
+/* RTL pages have the portrait on the left; keep the control physically right
+   here too, as requested, so it cannot cover the face on either reading side. */
+@media screen {
+  html[dir=rtl] body.navigation-hub header.aa-portrait-header.hub-header .hub-languages > summary {
+    inset-inline-end:auto;inset-inline-start:7px;
+  }
+  @media(min-width:651px){
+    html[dir=rtl] body.navigation-hub header.aa-portrait-header.hub-header .hub-languages > summary {
+      inset-inline-start:14px;
+    }
+  }
+  @media(max-width:650px){
+    html[dir=rtl] body.navigation-hub header.aa-portrait-header.hub-header .hub-top > a {
+      margin-inline-start:100px;max-inline-size:calc(100% - 105px);
+    }
+  }
+}
