@@ -25,7 +25,7 @@ def check():
  records=manifest['pages'];landings=manifest.get('localized_landings',{});localized=manifest.get('localized_articles',{});sections=manifest.get('localized_sections',{})
  localized_paths=[entry['path'] for variants in localized.values() for entry in variants.values()]
  if len(localized_paths)!=len(set(localized_paths)):errors.append('Duplicate localized article path')
- section_paths=[entry['path'] for section in sections.values() for entry in section['editions'].values()]+[path for section in sections.values() for path in section.get('aliases',{})]
+ section_paths=[entry['path'] for section in sections.values() for entry in section['editions'].values()]+[path for section in sections.values() for path in section.get('aliases',{})]+[entry['path'] for section in sections.values() for subsection in section.get('subsections',{}).values() for entry in subsection['editions'].values()]
  if len(section_paths)!=len(set(section_paths)) or set(section_paths)&(set(records)|set(landings)|set(localized_paths)):
   errors.append('Duplicate localized section path or overlapping translation record')
  actual=pages()-set(landings)-set(localized_paths)-set(section_paths)
@@ -121,9 +121,37 @@ def check():
    page=Page((ROOT/path).read_text())
    if digest(path)!=entry['sha256'] or page.language!='en' or page.canonical!=entry['target'] or 'noindex' not in page.robots or page.refresh!='0;url='+entry['target'] or entry['target'] not in page.links:
     errors.append('Invalid or unreviewed localized section redirect: '+path)
+  # Nested sections retain their parent's locale URL layout. The parent page,
+  # rather than the academic homepage, must link to each corresponding edition.
+  for slug,subsection in section.get('subsections',{}).items():
+   if not slug or '/' in slug or slug.startswith('.') or slug in homes:
+    errors.append('Invalid localized subsection slug: '+str(slug));continue
+   subeditions=subsection['editions']
+   if set(subeditions)!=set(editions):errors.append('Incomplete localized subsection languages: '+name+'/'+slug)
+   subdeclared={lang:entry['canonical'] for lang,entry in subeditions.items()}
+   for lang,entry in subeditions.items():
+    if lang not in editions:
+     errors.append('Unknown parent edition: '+lang);continue
+    parent=editions[lang]
+    expected=str(Path(parent['path']).parent/slug/'index.html')
+    expected_paths.add(expected)
+    canonical=url+expected.removesuffix('index.html')
+    path=entry['path']
+    if path!=expected or entry['canonical']!=canonical:errors.append('Invalid localized subsection path or URL: '+path)
+    if canonical not in sitemap:errors.append('Localized subsection missing from sitemap: '+canonical)
+    if not (ROOT/path).is_file():errors.append('Missing localized subsection page: '+path);continue
+    if digest(path)!=entry['sha256']:errors.append('Unreviewed localized subsection: '+path)
+    page=Page((ROOT/path).read_text())
+    if page.language!=lang or page.canonical!=canonical or page.direction!=('rtl' if lang in ('ar','ur') else 'ltr') or 'noindex' in page.robots:
+     errors.append('Wrong localized subsection language, canonical, direction or indexing: '+path)
+    if page.alternates!={**subdeclared,'x-default':subdeclared.get('tr')}:errors.append('Missing or wrong localized subsection alternates: '+path)
+    if not set(subdeclared.values())<=page.links:errors.append('Incomplete localized subsection language navigation: '+path)
+    if parent['canonical'] not in page.links:errors.append('Missing localized subsection parent link: '+path)
+    if (ROOT/parent['path']).is_file() and canonical not in Page((ROOT/parent['path']).read_text()).links:
+     errors.append('Missing parent link to localized subsection: '+parent['path'])
   actual_section={str(p.relative_to(ROOT)) for folder in (ROOT/name,ROOT/'en'/name) for p in folder.rglob('*.html')}
   if actual_section!=expected_paths:errors.append('Unregistered or missing localized section files: '+str(actual_section.symmetric_difference(expected_paths)))
  if errors:
   print('\n'.join(errors));return 1
- print(f'Validated {len(records)} Turkish–English page pairs; both editions match their reviewed content; {sum(len(s["editions"]) for s in sections.values())} localized section editions validated.');return 0
+ print(f'Validated {len(records)} Turkish–English page pairs; both editions match their reviewed content; {sum(len(s["editions"]) for s in sections.values())} localized section editions and {sum(len(sub["editions"]) for s in sections.values() for sub in s.get("subsections",{}).values())} localized subsection editions validated.');return 0
 if __name__=='__main__':sys.exit(check())
