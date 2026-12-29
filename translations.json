@@ -93,8 +93,8 @@
     },
     "index.html": {
       "english": "en/index.html",
-      "source_sha256": "30da4ecaec40086c2306e11bc84881731f77cf0239f9304b645fa625631c4527",
-      "english_sha256": "4059e343476e065db8925f3bfe377cba25e327bd46637ce11649b624eb358c49"
+      "source_sha256": "25b5ffeca263a7a0cb68c092eddcbb6f4800ca5e6196f8475398784b0466a393",
+      "english_sha256": "4e904694303dbebf9cfb651f8d1b77c625056c24d8dcb275845eab2a0731e159"
     },
     "insan-ozgurluk-sorumluluk.html": {
       "english": "en/insan-ozgurluk-sorumluluk.html",
@@ -263,8 +263,8 @@
     },
     "yazilar.html": {
       "english": "en/yazilar.html",
-      "source_sha256": "73798377219f166b6f9479893df997fc0c625504a9c06617f914f441bcc1cbd6",
-      "english_sha256": "7645f2db6fba5bcbf1ebb52278a507eda7eeb962171ca47a569b9e0920a1b218"
+      "source_sha256": "a168f40ada7feece8c5e7291a10c863ad26538c4f3671b177c5af8e59b9b26f7",
+      "english_sha256": "b6a26d1aa45f7b876063f0fe2ed8ad27fcf6608c5658bd814112dc53442b0506"
     },
     "yonetici-degisikligi-kamu-hizmetini-nasil-tazeler.html": {
       "english": "en/yonetici-degisikligi-kamu-hizmetini-nasil-tazeler.html",
@@ -318,8 +318,8 @@
     },
     "gundemin-sosyolojisi.html": {
       "english": "en/sociology-of-current-affairs.html",
-      "source_sha256": "f105e84f34fe98751514fe419a16ee5f763daa0e618b1b81c5d2862f4a539d5a",
-      "english_sha256": "4ccf03f002cf75f793acca9a8212f3c940ce909be65fe990f4d1c424e0a13eb4"
+      "source_sha256": "3b7008ca5e27c8a4a6cdf98f8ad3aec9cfecdeeaabcbeb3657459bc379b5f87e",
+      "english_sha256": "a2c28464f48bc7d7d81f940addc2435501930808d1ef6f5a294015afc0ef15ca"
     },
     "arda-guler-sosyolojisi.html": {
       "english": "en/the-sociology-of-arda-guler.html",
@@ -450,60 +450,65 @@
       "english": "en/bir-evi-yikmak-mi-bir-hayati-yeniden-kurmak-mi.html",
       "source_sha256": "b91fa414584f1e5201fadf4e979c4d9d51e22b182c88c64f5ea3297cf386f877",
       "english_sha256": "d339e4b45e7cf354f95b9bc9b83a9decf38e8c29dc5f75644ab17279e1e6acc7"
+    },
+    "kamuya-hizmet-etmek-mi-kamu-guvencesine-kavusmak-mi.html": {
+      "english": "en/kamuya-hizmet-etmek-mi-kamu-guvencesine-kavusmak-mi.html",
+      "source_sha256": "c7b97a7625722cbeb43f275f7c59c4d63351ea4800e4f70bc540413f4603a482",
+      "english_sha256": "6684eb357c11eb9506c348f7b3d81c42904c897b5ebee04bb2c71ece36975307"
     }
   },
   "localized_landings": {
     "es/index.html": {
       "language": "es",
-      "sha256": "a0d39866efa65dea989fdb5cb3b684a70f28ffa6c1a4df64cf35ab251fc8b0a9"
+      "sha256": "be9880d20ed47d5632a73eff552eb6f1094ad20415843b586e116e21070aecc1"
     },
     "hi/index.html": {
       "language": "hi",
-      "sha256": "c4ccce65af6c3706a7738dda04bcc93d96ff02027a38c630dee27d26d2f5693d"
+      "sha256": "b367eb3ec72ed9e55c0b66285055fe544c726c5ea137225ce2e18ef32ca7e574"
     },
     "zh/index.html": {
       "language": "zh",
-      "sha256": "470207bd9522db568e88478d5416b4efc31300e606870bb2bffcb5595c97a40c"
+      "sha256": "e78440eaac00aea2219fa5a4c53b29c5afcc91e532d52d22d9e1cdbeaf20f919"
     },
     "fr/index.html": {
       "language": "fr",
-      "sha256": "22c38d238b3a9559d1e3390b7c4db4b8e3a7b947d956f534a7cf6a44bfa1b947"
+      "sha256": "8638afa42b45cec086dd25dd35a5b94744964030a6f574e381d8b1c395d60f6c"
     },
     "de/index.html": {
       "language": "de",
-      "sha256": "a31c083b94a51796d52e9cb6cfe69f7a64323e69e640826dfc871be4dc44f6df"
+      "sha256": "8dcdec8b139148420528f7f3a1d8425821d66a5d18dce8cd1496ba51eb536252"
     },
     "ar/index.html": {
       "language": "ar",
-      "sha256": "6a199e84ec7b321378e11e333909b4b86865f365b6bafc846b765eccb7eac0c9"
+      "sha256": "084fc882a2976594e04500a608bc713e5ad42c5b409bb633e7df59e7bc6f7089"
     },
     "pt/index.html": {
       "language": "pt",
-      "sha256": "41513537177cbd116a5a3029cee4938697f1ce3ddff2a785efcff0fbb24661fe"
+      "sha256": "512d92d45d48fc65aa3a4cc69da44a432fc14790fe14cd2e3a69e70d4729e645"
     },
     "ru/index.html": {
       "language": "ru",
-      "sha256": "17f90d8cb6fe2b9fc047a0f6eca46a6d766b19264d42227f91d43da1d3bd87ae"
+      "sha256": "1bd57aa8c37998ada8d35f591fd4bfeaf4f6dbd76177bf5c58f580986203afc3"
     },
     "ja/index.html": {
       "language": "ja",
-      "sha256": "7bec0aa65e5f148f9955727bdf32047bc1f616493ac7fba08c73346c9805f138"
+      "sha256": "51b01da4618aa75b853f5b20424b5aa04ed025bd2f2ee41c5c34c96dc346a470"
     },
     "it/index.html": {
       "language": "it",
-      "sha256": "bdd7b187d91a19d63a13bce334087b1cf737c3ef66bd8eb4a00549dcc038a34c"
+      "sha256": "f609b1d35b35e7bca4f020304e774e8de334ad28ab96a0470b2f8f805f3a7a62"
     },
     "bn/index.html": {
       "language": "bn",
-      "sha256": "281b7a1ec114df0701c33354c615fe40a87cdd3beedd6a52bbc6cf99a03bfad1"
+      "sha256": "89ea4c918499011dac5d59bca50bfcf574b17edb04a30200ae1eadfa7483130b"
     },
     "id/index.html": {
       "language": "id",
-      "sha256": "1f3946989b22dcd9dfbdc8e66c539e485418ffc14512def184c66463f57451ef"
+      "sha256": "cccd0dd7e719d384129aaad453e660862e39cc6742b82eb807d358badb34496f"
     },
     "ur/index.html": {
       "language": "ur",
-      "sha256": "6e4fce5376db7858366ab4d5c7edc41bcaf3289d54985f15f2f9aa6376e84824"
+      "sha256": "0e928b7a1b3e4c5101d82602bec682fa98f6663a1bbf0f58ab160aae23639e3b"
     }
   },
   "localized_articles": {
@@ -713,6 +718,60 @@
       "ur": {
         "path": "ur/bir-evi-yikmak-mi-bir-hayati-yeniden-kurmak-mi.html",
         "sha256": "d89c89d2a6c45ddd4ad149f172e5e528ada0f23665b2dfefcfff6397d4affc5e"
+      }
+    },
+    "kamuya-hizmet-etmek-mi-kamu-guvencesine-kavusmak-mi.html": {
+      "es": {
+        "path": "es/kamuya-hizmet-etmek-mi-kamu-guvencesine-kavusmak-mi.html",
+        "sha256": "1c2a01967f8da9e10a9ca00fac668a9375a6e9bf104ee6e4932820b760f4a2e9"
+      },
+      "zh": {
+        "path": "zh/kamuya-hizmet-etmek-mi-kamu-guvencesine-kavusmak-mi.html",
+        "sha256": "7ecbde43fb518149e022b2521d483d49ceceea6b416971299f1f576cc50ef335"
+      },
+      "hi": {
+        "path": "hi/kamuya-hizmet-etmek-mi-kamu-guvencesine-kavusmak-mi.html",
+        "sha256": "f61f58bd4ffd191b3c488a113aa35f079a3274f518ef9c3e806f8248dd4f5b2b"
+      },
+      "ar": {
+        "path": "ar/kamuya-hizmet-etmek-mi-kamu-guvencesine-kavusmak-mi.html",
+        "sha256": "c3c98fa8ef736dd5990e424e7e1c78d4b1b87a598c93023e62c4981e6387f3a8"
+      },
+      "fr": {
+        "path": "fr/kamuya-hizmet-etmek-mi-kamu-guvencesine-kavusmak-mi.html",
+        "sha256": "09b0dc55502ef9f8f167453d67ca2b06e9b5f2f8371aa3eb37379e950ecf8c94"
+      },
+      "pt": {
+        "path": "pt/kamuya-hizmet-etmek-mi-kamu-guvencesine-kavusmak-mi.html",
+        "sha256": "41a89df84087930ea5b950d83d30524bf4c365cb7a2f531bdf3a9021d8c44265"
+      },
+      "de": {
+        "path": "de/kamuya-hizmet-etmek-mi-kamu-guvencesine-kavusmak-mi.html",
+        "sha256": "e4aaf09fa091613fdb566d3d0b03318fd82be33735bb784f7c77dc3bbc02b6cd"
+      },
+      "ru": {
+        "path": "ru/kamuya-hizmet-etmek-mi-kamu-guvencesine-kavusmak-mi.html",
+        "sha256": "1c53963b0ab9317d577aaad258354fb630d1083eae52630960e668a186da3d0e"
+      },
+      "ja": {
+        "path": "ja/kamuya-hizmet-etmek-mi-kamu-guvencesine-kavusmak-mi.html",
+        "sha256": "1fa00ab6441f1420bf1142223bf8d74f60b8041e3205e97336a9703134ef2a42"
+      },
+      "it": {
+        "path": "it/kamuya-hizmet-etmek-mi-kamu-guvencesine-kavusmak-mi.html",
+        "sha256": "6500d025839551eb75683124c96018483126b9786f5e028942bc38e824a8c683"
+      },
+      "bn": {
+        "path": "bn/kamuya-hizmet-etmek-mi-kamu-guvencesine-kavusmak-mi.html",
+        "sha256": "e469a0c887cace301d328f4766626d8b368addfda8cd0c14bedf7c7296c7e1f9"
+      },
+      "id": {
+        "path": "id/kamuya-hizmet-etmek-mi-kamu-guvencesine-kavusmak-mi.html",
+        "sha256": "03af421fb830a22257faf8a88a9e7cc3422b461704d4e8a71b8d96e9770f0572"
+      },
+      "ur": {
+        "path": "ur/kamuya-hizmet-etmek-mi-kamu-guvencesine-kavusmak-mi.html",
+        "sha256": "c853278fb2c4f1d9ee61398b0e936a9a5b8042d876d5f8a40a9a5af35bf82e35"
       }
     }
   },
