@@ -455,6 +455,11 @@
       "english": "en/kamuya-hizmet-etmek-mi-kamu-guvencesine-kavusmak-mi.html",
       "source_sha256": "7e3fb316b4bda870e63b52cdc7f27536685b9836d57dc7eecffbf3b812ab5fce",
       "english_sha256": "14a703baa640985c47e8b17e263b16729d6f6898eb491b914259c778194d3f94"
+    },
+    "irrara/privacy/index.html": {
+      "english": "en/irrara/privacy/index.html",
+      "source_sha256": "e00aadc53e12af72bcad15b8e61a86546d69c711fc6ba49d7252655c6461e7cd",
+      "english_sha256": "ec50d7ebd57b707f6528a1e9827a1bba39f56fab67fc51b13288ee7a2b91a506"
     }
   },
   "localized_landings": {
