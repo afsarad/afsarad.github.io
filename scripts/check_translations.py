@@ -11,15 +11,21 @@ def pages():
 def digest(path):return hashlib.sha256((ROOT/path).read_bytes()).hexdigest()
 class Page(HTMLParser):
  def __init__(self,text):
-  super().__init__();self.language='';self.direction='';self.alternates={};self.canonical='';self.links=set();self.robots='';self.refresh='';self.feed(text)
+  super().__init__();self.language='';self.direction='';self.alternates={};self.canonical='';self.links=set();self.robots='';self.refresh='';self.nav_depth=0;self.details_depth=0;self.unfolded_language_links=0;self.feed(text)
  def handle_starttag(self,tag,attrs):
   a=dict(attrs)
+  if tag=='nav':self.nav_depth+=1
+  if tag=='details':self.details_depth+=1
+  if tag=='a' and a.get('hreflang') and self.nav_depth and not self.details_depth:self.unfolded_language_links+=1
   if tag=='html':self.language=a.get('lang','');self.direction=a.get('dir','')
   if tag=='a' and a.get('href'):self.links.add(a['href'])
   if tag=='meta' and a.get('name')=='robots':self.robots=a.get('content','')
   if tag=='meta' and a.get('http-equiv','').lower()=='refresh':self.refresh=a.get('content','')
   if tag=='link' and a.get('rel')=='alternate':self.alternates[a.get('hreflang')]=a.get('href')
   if tag=='link' and a.get('rel')=='canonical':self.canonical=a.get('href')
+ def handle_endtag(self,tag):
+  if tag=='nav':self.nav_depth=max(0,self.nav_depth-1)
+  if tag=='details':self.details_depth=max(0,self.details_depth-1)
 def check():
  manifest=json.loads((ROOT/'translations.json').read_text());errors=[]
  records=manifest['pages'];landings=manifest.get('localized_landings',{});localized=manifest.get('localized_articles',{});sections=manifest.get('localized_sections',{})
@@ -78,6 +84,7 @@ def check():
    if not (ROOT/path).is_file():continue
    page=Page((ROOT/path).read_text())
    if page.language!=lang or page.canonical!=url+path:errors.append('Wrong localized article language or canonical: '+path)
+   if page.unfolded_language_links>=14:errors.append('Use a closed details selector for the article languages: '+path)
    for other,target in editions.items():
     if page.alternates.get(other)!=url+target:errors.append('Missing reciprocal localized article link: '+path+' '+other)
    if page.alternates.get('x-default')!=url+source:errors.append('Missing x-default for localized article: '+path)

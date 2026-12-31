@@ -428,8 +428,8 @@
     },
     "devlet-korumasi-bittiginde-hayata-kim-hazirlar.html": {
       "english": "en/who-prepares-young-people-for-life-when-state-care-ends.html",
-      "source_sha256": "6fade8cfe89f0d3f72ef497708802bba514056a2759ade8ec9e0dff3467216c8",
-      "english_sha256": "abd9aff049a0f39097a1dc404565cac69254b0a7d0558052b17901bb70e84b5b"
+      "source_sha256": "cc7f0b8a32a86e14aad6a3ea8dcdd8beba6852f9426520b8e439eb726b917e4b",
+      "english_sha256": "b0e33dc84578ed8d856ebb2383265d24595b9bdd943219488f9ee82c922f522d"
     },
     "asgari-ucret-ii-ayni-taban-farkli-destek.html": {
       "english": "en/asgari-ucret-ii-ayni-taban-farkli-destek.html",
@@ -448,13 +448,13 @@
     },
     "bir-evi-yikmak-mi-bir-hayati-yeniden-kurmak-mi.html": {
       "english": "en/bir-evi-yikmak-mi-bir-hayati-yeniden-kurmak-mi.html",
-      "source_sha256": "4252c54cda2ece158477072163046c5958ff63480275de7cf776aec6c3d795e3",
-      "english_sha256": "10a2b736dabf6e7b7ddb30a7d7fed834b92ad1c393848b80961669a123b2d59f"
+      "source_sha256": "f5a55e5c02c9652c4f9a524cdcc52573c689aa6cbf906c241faf1fea235e9468",
+      "english_sha256": "ecfe0a3870fbfc417cd67270e541611f503f42864fde886e6b92135cb8317659"
     },
     "kamuya-hizmet-etmek-mi-kamu-guvencesine-kavusmak-mi.html": {
       "english": "en/kamuya-hizmet-etmek-mi-kamu-guvencesine-kavusmak-mi.html",
-      "source_sha256": "7e3fb316b4bda870e63b52cdc7f27536685b9836d57dc7eecffbf3b812ab5fce",
-      "english_sha256": "14a703baa640985c47e8b17e263b16729d6f6898eb491b914259c778194d3f94"
+      "source_sha256": "eee4bd8f692968927a1f5e5df0a87e3dd87065d76302cae637dd9acbfaa9f56c",
+      "english_sha256": "2dd17c21065118ec82a81b5cc4e882b8db1e455f03d4cb5bc2c461da4c384073"
     },
     "irrara/privacy/index.html": {
       "english": "en/irrara/privacy/index.html",
@@ -463,13 +463,13 @@
     },
     "yilbasi-gecesi-bir-sehri-kim-ayakta-tutar.html": {
       "english": "en/yilbasi-gecesi-bir-sehri-kim-ayakta-tutar.html",
-      "source_sha256": "d78fcf9db582e60f6841a79527dc6ade3af00278a6a0d880210c61c0a5f33d6a",
-      "english_sha256": "7e48fb513fd9d74e1216a5dfb140d9fb2c78654cbebff2ca7a838356bc2aa0ea"
+      "source_sha256": "cfff4197bd5d27ab2ed65fd1708c7de99b0a143777520bd9a583169e32868e0e",
+      "english_sha256": "b2758f6e768eed25930ee47576dcc124c45cb795fad6d9a86196137d1b8e7d7f"
     },
     "yilbasi-dini-rituel-mi-ortak-zamanin-ekonomisi-mi.html": {
       "english": "en/yilbasi-dini-rituel-mi-ortak-zamanin-ekonomisi-mi.html",
-      "source_sha256": "f723bd114efd56fce9714dada77a52fa0385831d4c746435fb9aea5a2b3c3877",
-      "english_sha256": "d1e5346560aa9936279a82cd5b8a201109821155cc3365e16edeb58582aba29b"
+      "source_sha256": "07ae788e06d036314b9d34b2c4128d7b68ec7d45688e946a0d78f9f39d0650fa",
+      "english_sha256": "8c76b7ed8004989fa5f2ed2b7163f9e71086113b1006531381d9c93ede80d223"
     }
   },
   "localized_landings": {
@@ -612,55 +612,55 @@
     "devlet-korumasi-bittiginde-hayata-kim-hazirlar.html": {
       "es": {
         "path": "es/vida-despues-de-la-proteccion-estatal.html",
-        "sha256": "d32aa2099aea790cd19984de4e203440908625f93227c5d30f508b043c429498"
+        "sha256": "3ff3a5344a5ea36d0c841752449a65ef2da0dc3fa45efa7739a422cf1ce02d7b"
       },
       "fr": {
         "path": "fr/vie-apres-la-protection-de-letat.html",
-        "sha256": "2c085ad821ef928d97fe42a314d56995aa630617bd9082d6871fbfe54007d609"
+        "sha256": "b5b33e1a854a6fa6a430e840ae45b46f4ba3d45c08e7116ead3e3217aca41f59"
       },
       "pt": {
         "path": "pt/vida-apos-protecao-estatal.html",
-        "sha256": "651d72f5a62f879424c0064f44cdc3201702ac66600a4e0857d80c23f26ac475"
+        "sha256": "c2a9c90d0b8724cafb8c4cdaaea350d07ac4060114b567c6073289e054586728"
       },
       "de": {
         "path": "de/leben-nach-staatlicher-fuersorge.html",
-        "sha256": "5cd5980a7a94e1e9cafe0e08d7672f808dc29092cff53eebb2557e8cdd735ca2"
+        "sha256": "727556c2e1f7865e172acaacbf6be16641b157b622aeea8b2e22e5a7c2d2abf3"
       },
       "it": {
         "path": "it/vita-dopo-la-protezione-statale.html",
-        "sha256": "05b3a740ce255de858a960d3b98d7db7a6fa0f5a792a5938be27b71b554c49c4"
+        "sha256": "6fd10d462ddb74b4d2166917449921b0e2b1c7ad3a37c6dca2f6d14747b7031c"
       },
       "zh": {
         "path": "zh/life-after-state-care.html",
-        "sha256": "b594e46c17810c33248fe4a03d4db2a2984060c62e6b0ffd734452eb42034080"
+        "sha256": "e7ee3b2af51adcd216add8a2f122bcaf628bb63ba3dd18b1a49ad2d11fca6c92"
       },
       "hi": {
         "path": "hi/life-after-state-care.html",
-        "sha256": "e8099dd00d7cb3058765fce959c5139b8367caf9744bc94d11fa2e8f957b3d19"
+        "sha256": "94a3428d52ea144ffbd5089fc86126f2089bb059fa1a38848373e97596ff478b"
       },
       "ar": {
         "path": "ar/alhayat-baad-riayat-aldawla.html",
-        "sha256": "430f2e2539e742a6ab662033cc125f4e6dc9069c00e3734bc420160f1efc4b9b"
+        "sha256": "6bdf8032a1a1275bc93f2fe9f0f93b1e293781d046d6b174cff25c1c8a850376"
       },
       "ru": {
         "path": "ru/zhizn-posle-gosudarstvennoy-opeki.html",
-        "sha256": "04b44c0561476bf2a0096ae48541ccba7abff56279013f07f9e6182082cbb7df"
+        "sha256": "83476a73ccde666f33c3077905545029c27fdbe32a91522fe2bffd5e0bed7fab"
       },
       "ja": {
         "path": "ja/life-after-state-care.html",
-        "sha256": "1c1e9dfd5c678cc763873ac306424f5d2f9c9621748a763439ec87a41c9027f1"
+        "sha256": "a0f433e59ff60be0d68c8eddf9dde349121164c23ee735d145f102c3bfc7b3a2"
       },
       "bn": {
         "path": "bn/life-after-state-care.html",
-        "sha256": "e85d958aaa94cb31b66267d9b4904a690e4c82f8602c21d691b09abdd9ed89f5"
+        "sha256": "07cb712923d00552ef1391a585f9d2c0bc44fad21c8df4486cf4dbb6ca8f408a"
       },
       "id": {
         "path": "id/kehidupan-setelah-perlindungan-negara.html",
-        "sha256": "aaa7e8d4195e05c86ec21df6e982d3512b76703d009fa1012c06795838fd1906"
+        "sha256": "5d277b9ee7419451983230eeeaa980da262650ba388817cb716ddcba8a310c2f"
       },
       "ur": {
         "path": "ur/life-after-state-care.html",
-        "sha256": "63964e69ddd4b255c46245a64b6f0c9e7bc73988ab04f1d5d5de41f5c30753f2"
+        "sha256": "5c5cd7b87ac64c2e5cc2a8e8c3c880299e52fda71da40b09fe9102f9ea9d0c58"
       }
     },
     "asabiyet-ve-ortak-hareket.html": {
@@ -684,217 +684,217 @@
     "bir-evi-yikmak-mi-bir-hayati-yeniden-kurmak-mi.html": {
       "es": {
         "path": "es/bir-evi-yikmak-mi-bir-hayati-yeniden-kurmak-mi.html",
-        "sha256": "203113342d8adc4f54dd1cc3ae5deaa55955c8dae481069a88b057ca926d5084"
+        "sha256": "14793d5c78c7e6ff780525c939553929229e030da7fb9fb89f3f834fdbd822af"
       },
       "zh": {
         "path": "zh/bir-evi-yikmak-mi-bir-hayati-yeniden-kurmak-mi.html",
-        "sha256": "21bd910e8c801210f719508ae54b922af3690bb11eda3e3cda3aea1bf649fa0a"
+        "sha256": "78fb1624c4680a7a0be33bdf636874efb71ae7db0ccbf7243ac4cb6810659a11"
       },
       "hi": {
         "path": "hi/bir-evi-yikmak-mi-bir-hayati-yeniden-kurmak-mi.html",
-        "sha256": "194817250ecb342038a5716391d068c37078f22965f212c658d0f4de06cb7275"
+        "sha256": "a35cca62c5feec57d3f235e0075fdf97198e367e0cf9e60114ce16e30cc980f2"
       },
       "ar": {
         "path": "ar/bir-evi-yikmak-mi-bir-hayati-yeniden-kurmak-mi.html",
-        "sha256": "93f603da190d5c7e8e9ff8413553296ecea38a80465773017235b3ea0d9c7217"
+        "sha256": "9191592061f7f9b41d097e37f7f8c8cd002a4c9db52cbb7cd7a0309ceecc5a1f"
       },
       "fr": {
         "path": "fr/bir-evi-yikmak-mi-bir-hayati-yeniden-kurmak-mi.html",
-        "sha256": "ce78c372ecfac1d54fb897cc0150bb377a89081a0832b0e59a0bf33d0c44ab50"
+        "sha256": "85aba42e8be0f331efc0c460f7ce8453a570c462b48bb40ede61c9e98d71849a"
       },
       "pt": {
         "path": "pt/bir-evi-yikmak-mi-bir-hayati-yeniden-kurmak-mi.html",
-        "sha256": "2537bc206bdb84416c2c675c9488fa2eb39774c7de64279d93db601278c35da2"
+        "sha256": "36d36cff153895471039559cbff5c8848d9182768685d173af09e96a510f9056"
       },
       "de": {
         "path": "de/bir-evi-yikmak-mi-bir-hayati-yeniden-kurmak-mi.html",
-        "sha256": "a5a667c8239d2729cfb97fb3b4d90dd2d15a6929f8770823f8973434ce7048d1"
+        "sha256": "aca36c455c08d85ceccbe5c53e324d95e4321bafebf6ae43e2dab7cddb3b6537"
       },
       "ru": {
         "path": "ru/bir-evi-yikmak-mi-bir-hayati-yeniden-kurmak-mi.html",
-        "sha256": "5e26157b877614c2725fa88e2de0bf0a7397cb79cc741150f821aae2b73ebec2"
+        "sha256": "fc214e8b13c1fc921293a3fa8aa0a621273ce5d2821ddca531ae49091861b503"
       },
       "ja": {
         "path": "ja/bir-evi-yikmak-mi-bir-hayati-yeniden-kurmak-mi.html",
-        "sha256": "7ff3167e1463607c03ab30c1eaa8b9a7e3f27e0b8bc5d4981cc143484e8ec996"
+        "sha256": "1f066f3bf61e0f011087f11bcae6a3db41665dbb147feda654e159bf96ed82b2"
       },
       "it": {
         "path": "it/bir-evi-yikmak-mi-bir-hayati-yeniden-kurmak-mi.html",
-        "sha256": "233de4afd0d825229b3add0e366b0a6ba3a7ba89ec9a70c9b98db1c1acdd908b"
+        "sha256": "67348cf4437c7827b57b9671fea746d1de295436fccfad2271f0d009685c5309"
       },
       "bn": {
         "path": "bn/bir-evi-yikmak-mi-bir-hayati-yeniden-kurmak-mi.html",
-        "sha256": "d42f4bcb8702a97c915e0ee1e46262a01c5d2fd1c38314e2604ab83182793eb2"
+        "sha256": "9a2e9b1d8c7a42687416ee36e2f0068c1f5a80c8edd5a9c04a17f9688d4aade8"
       },
       "id": {
         "path": "id/bir-evi-yikmak-mi-bir-hayati-yeniden-kurmak-mi.html",
-        "sha256": "047911849fe4365c23c7852f6caf8dfce8da8922939396a94f8c8efdc5b3c298"
+        "sha256": "5ee17d3f6c583ccf3a18fb913411f3d113a84e473712fc124892a98113bd37ea"
       },
       "ur": {
         "path": "ur/bir-evi-yikmak-mi-bir-hayati-yeniden-kurmak-mi.html",
-        "sha256": "4d9fded7152c27bcaae22e648b199551c38716629f0e21107555cc369de24fa1"
+        "sha256": "7c73295de8e87fd198840c5f0aae0919d3b2e1193d6b58bfe27613ab0566a761"
       }
     },
     "kamuya-hizmet-etmek-mi-kamu-guvencesine-kavusmak-mi.html": {
       "es": {
         "path": "es/kamuya-hizmet-etmek-mi-kamu-guvencesine-kavusmak-mi.html",
-        "sha256": "08ca48448ab35de780037eb4cce31646f09acfcc5c113e6e6496dae24ec62eaf"
+        "sha256": "a2a85c5ff31e52c8c358ced3b3c5c678280ae15d4af2bd0422dabec77e2b3b2d"
       },
       "zh": {
         "path": "zh/kamuya-hizmet-etmek-mi-kamu-guvencesine-kavusmak-mi.html",
-        "sha256": "bebd75e34954151f792e7ead423d058b0a184dbae02cea2feed965aa04cba3df"
+        "sha256": "61dcc2e712c7e26e784099d08f5e114bd2d33e027d725f4e60260b38e4e35c45"
       },
       "hi": {
         "path": "hi/kamuya-hizmet-etmek-mi-kamu-guvencesine-kavusmak-mi.html",
-        "sha256": "cce9ab4cb02f69d3461a8323e94326c943958caea515d69b47e6089f7da2cbe2"
+        "sha256": "c6450881ba93963ce2210ad8af39d135dcfc0c0929e541064100e45629eca9e3"
       },
       "ar": {
         "path": "ar/kamuya-hizmet-etmek-mi-kamu-guvencesine-kavusmak-mi.html",
-        "sha256": "a9e410eb848c8e3c5315797cbcd62ca87f96726c9ba683f1fcfc01bc49d23a6d"
+        "sha256": "b220991a709a31efa90273b62b8014756c32314b4e7e64edfa2fb7ff74a5a6e4"
       },
       "fr": {
         "path": "fr/kamuya-hizmet-etmek-mi-kamu-guvencesine-kavusmak-mi.html",
-        "sha256": "ef2626d199f85833cc87f95b8a7e2dd4f583a327020344131dbb8c5d5eae81d4"
+        "sha256": "122845fb2eaf255de936113772acfbe21061e53747327f06a62e63e386716ef2"
       },
       "pt": {
         "path": "pt/kamuya-hizmet-etmek-mi-kamu-guvencesine-kavusmak-mi.html",
-        "sha256": "291f78f2b6bb0acd8bbe8e79b54fd9eec0550b8a5a28990334888a4f2ea01e0b"
+        "sha256": "aebe99ad670306afa07307b33f82e590b7b94153734a483e2a0a8f3324a304ed"
       },
       "de": {
         "path": "de/kamuya-hizmet-etmek-mi-kamu-guvencesine-kavusmak-mi.html",
-        "sha256": "2aa6cc4ffb3c0dc0d9cf802eaef73169993f210a1c541fd9d688d8086409a002"
+        "sha256": "3802ca77b478aba97b6d58a6a4a2a1ad6b582f12704312b17041459dd76cff76"
       },
       "ru": {
         "path": "ru/kamuya-hizmet-etmek-mi-kamu-guvencesine-kavusmak-mi.html",
-        "sha256": "403668fab40c2400736a8b99e88b42c41acbb70cbaf48db1020cd817351339fb"
+        "sha256": "2f80816412f69c2629ce1402dc2c74ae9921bd072a8a86979fe36c13015587a2"
       },
       "ja": {
         "path": "ja/kamuya-hizmet-etmek-mi-kamu-guvencesine-kavusmak-mi.html",
-        "sha256": "44708d9e0f8867fcd20c56938d4b371a8b323ff64affa8f42b02629346733e8a"
+        "sha256": "986757bda29f0a12bb50f9c65b1c236ead775e33179f316b1c57716093e9d2f0"
       },
       "it": {
         "path": "it/kamuya-hizmet-etmek-mi-kamu-guvencesine-kavusmak-mi.html",
-        "sha256": "69c0a6e01398800643651cd6d53fa6522194cbba303ffa9989720b4d251db5be"
+        "sha256": "e3b3578311c9da65f1a52dfa7a3e84ca85d7672f73553ff94f8eb3c99958d36f"
       },
       "bn": {
         "path": "bn/kamuya-hizmet-etmek-mi-kamu-guvencesine-kavusmak-mi.html",
-        "sha256": "c182632274853c28fb1525c640e795499ebfc91814268db63da3aca8c645ef42"
+        "sha256": "0f5175c754aec28d3f839c3acac5d67439e1f9357bb7f0a79f5a4e41bc783f35"
       },
       "id": {
         "path": "id/kamuya-hizmet-etmek-mi-kamu-guvencesine-kavusmak-mi.html",
-        "sha256": "a0aaa488549835f2a44e16af6f3df0565cd993ccf7bb320ec1450cc775cbe9f6"
+        "sha256": "0e0394f446ae4a645406a904b4a53e1453ed4b0e87181e04e4b3b9ff81d77e77"
       },
       "ur": {
         "path": "ur/kamuya-hizmet-etmek-mi-kamu-guvencesine-kavusmak-mi.html",
-        "sha256": "4354a7f01c31b3acb892e78e1c8477e9a971cd197210288e9b2ae3a1fff0ad07"
+        "sha256": "3b074f1d7a586d8c620e152bc09a93f0d197db7a902d729fb8a2cc2db3f0c0b0"
       }
     },
     "yilbasi-gecesi-bir-sehri-kim-ayakta-tutar.html": {
       "es": {
         "path": "es/yilbasi-gecesi-bir-sehri-kim-ayakta-tutar.html",
-        "sha256": "4cbee30e76300f176eb1232b15b94dcc14420dc42f05d0a5cc1e6195ba510c17"
+        "sha256": "0c0ed152bca1d16a6cd0dca6b80689cf9c6266d8f6c08537206f3ec75a35de5e"
       },
       "fr": {
         "path": "fr/yilbasi-gecesi-bir-sehri-kim-ayakta-tutar.html",
-        "sha256": "78f6648dd385cbe9d9ffcf42cf8c818718cc0217bfdbefeaea4e84a5d8dd1c23"
+        "sha256": "22889a111d7e442e01801ddceed78f9f46ea20d71e28de93e1fb37034da56c6f"
       },
       "de": {
         "path": "de/yilbasi-gecesi-bir-sehri-kim-ayakta-tutar.html",
-        "sha256": "6fcca3b804cc1a07a8ecb87c9b66c8d4ee27639956b819d91685447b357ff10b"
+        "sha256": "06a6ffedecf11222c0325ae48eac993506bd8781fb77e4eadf5a14585b5edcc9"
       },
       "pt": {
         "path": "pt/yilbasi-gecesi-bir-sehri-kim-ayakta-tutar.html",
-        "sha256": "030c4a42ff37b6f96eaedde7cf52d4efebdf0ec46be6698e398801a2f65f8740"
+        "sha256": "0e607e4020ccbdb58ce04f989f7380493462fd1e0ac0f3875c1dcabb179069bd"
       },
       "it": {
         "path": "it/yilbasi-gecesi-bir-sehri-kim-ayakta-tutar.html",
-        "sha256": "1023ae51cf2ad82226a83d865d57f55ae15e2dd5af2af184ec41c6a42d4584f1"
+        "sha256": "dd6d5985859e34ffea418293e484f06e4e0c535d5972366332a2e65bdfb606be"
       },
       "zh": {
         "path": "zh/yilbasi-gecesi-bir-sehri-kim-ayakta-tutar.html",
-        "sha256": "226508b9e868af0418bc30bd1dfda37e2326434861460992f11b83d45d634b6f"
+        "sha256": "779461e752f2f75f58caa013a10e2dbb6049b65bd75cb2fe61394993e5e3478b"
       },
       "ja": {
         "path": "ja/yilbasi-gecesi-bir-sehri-kim-ayakta-tutar.html",
-        "sha256": "1e79ba9e10b0a12c23aa27f0b8b987675bad158173719374f32e2bd804f7fbe3"
+        "sha256": "91ddd79ccb0f700d9df107333617e3cba57c7ddd1333da66136f242465cabe49"
       },
       "ru": {
         "path": "ru/yilbasi-gecesi-bir-sehri-kim-ayakta-tutar.html",
-        "sha256": "65888540348c996c2221015e10f5b08bf0eee31601494d8c8e0513bf07704f4b"
+        "sha256": "cd9ea6a9a9e56339c5ceae748ca8f96c105262b1b1c2ed86d84534bc4097b83c"
       },
       "id": {
         "path": "id/yilbasi-gecesi-bir-sehri-kim-ayakta-tutar.html",
-        "sha256": "64e5b71125ecb3f6d5512c1a507f0e60542f74ed4bba7b720f75f60e0845564f"
+        "sha256": "f8e62942253720bcb2071d26837113af110d76ec3540885ad23d6fe079a0a93b"
       },
       "ar": {
         "path": "ar/yilbasi-gecesi-bir-sehri-kim-ayakta-tutar.html",
-        "sha256": "7c5ef56f1c0b94b598b09a370bf15fa261e9e6013549e6b8e1d8e492622d1749"
+        "sha256": "eb08af4f19acf77e76cf6f8a8cf32c5902e177984320cdc5450f07f3e3fc132d"
       },
       "hi": {
         "path": "hi/yilbasi-gecesi-bir-sehri-kim-ayakta-tutar.html",
-        "sha256": "1ec25b1a774e1fbc935770278c7c50fc04ae91d9de4b7b751e125fb766c12f2b"
+        "sha256": "aac9d3c76f91eca8ca2862899785a9d2f4b9e0ccdf8da9fc4d1759a08ec5971c"
       },
       "bn": {
         "path": "bn/yilbasi-gecesi-bir-sehri-kim-ayakta-tutar.html",
-        "sha256": "477d43f27c94856d81ade0b513dd65e522bcb3454ee853cf8845c4dd78caca49"
+        "sha256": "7d8ebf48bb875ade0dab7b511ab36d22e228244adca3cbf407d94e16437caed7"
       },
       "ur": {
         "path": "ur/yilbasi-gecesi-bir-sehri-kim-ayakta-tutar.html",
-        "sha256": "ebe0b38d76a84471cf90e0093c136410109555fb271927e64523757f333dfd30"
+        "sha256": "dd862a57d9f6923ae1f1cdb5d609361ec75085601b2c8f5afee7a42fe427644a"
       }
     },
     "yilbasi-dini-rituel-mi-ortak-zamanin-ekonomisi-mi.html": {
       "es": {
         "path": "es/yilbasi-dini-rituel-mi-ortak-zamanin-ekonomisi-mi.html",
-        "sha256": "9d291897c878953978f27e6a95baed37f4e49668ca12b1946de305a47cf11cfb"
+        "sha256": "6b89881231b190e2525c4cfd754642db83af56cc4214ffe4aff63ffb2854a7a1"
       },
       "fr": {
         "path": "fr/yilbasi-dini-rituel-mi-ortak-zamanin-ekonomisi-mi.html",
-        "sha256": "c931512e681799a72023f697f13a036fc76ebef003865787371e3fee66e065aa"
+        "sha256": "e8f248d19ace8eedd80ffbcfb39b03f8c11c542800e11a8c2310b45ce0db7cf4"
       },
       "de": {
         "path": "de/yilbasi-dini-rituel-mi-ortak-zamanin-ekonomisi-mi.html",
-        "sha256": "3230564e596339aa9d066ad9885cb01752a80ef4af7f837863ef927c3e662fda"
+        "sha256": "ba7e86f19c5180ffde820bb7b08bbc4194357042bb801f4acf6fc04a411b56b1"
       },
       "pt": {
         "path": "pt/yilbasi-dini-rituel-mi-ortak-zamanin-ekonomisi-mi.html",
-        "sha256": "cfca6a91e228a7f7fe5e4ff2cb26cb84a4dd9f4f67fdafbe00b843d554928090"
+        "sha256": "963479300e6619e1a65924c1613e272bb0b69245514eca3f22ae239c7e604db3"
       },
       "it": {
         "path": "it/yilbasi-dini-rituel-mi-ortak-zamanin-ekonomisi-mi.html",
-        "sha256": "9486ba949fa3852e33285a9874b6655cd0f37aac064dde3860e5121cd2824763"
+        "sha256": "83950809370df8f07035f4634255d2f71872329c09fcb40e82dc77ccbd6b83fe"
       },
       "zh": {
         "path": "zh/yilbasi-dini-rituel-mi-ortak-zamanin-ekonomisi-mi.html",
-        "sha256": "da142d87f855748f06c94fb613535ecf52fab07b9989b41a1fff8190e049e680"
+        "sha256": "d25e2642ef82b7b5b8784ad8298228e6d68c34d934c0470b4ab4d39f5f324e7a"
       },
       "ja": {
         "path": "ja/yilbasi-dini-rituel-mi-ortak-zamanin-ekonomisi-mi.html",
-        "sha256": "f3ab5a794a2ffd0a70337310b86bdfd4001b756592411b0722d988ccd5423bab"
+        "sha256": "43b54790a27ac69df91af5d413a766f87df4d3383ca3b21f2e1f419aae5ba116"
       },
       "ru": {
         "path": "ru/yilbasi-dini-rituel-mi-ortak-zamanin-ekonomisi-mi.html",
-        "sha256": "ce37cbd1e5af7bf8ddeb92f8e5b622a72a288b6954604a769156ad255b44ac8d"
+        "sha256": "c3bfc88f928de0fb74b2b9585a001bf8ca455f6292bd89e213f2eacc8eb8e7dc"
       },
       "id": {
         "path": "id/yilbasi-dini-rituel-mi-ortak-zamanin-ekonomisi-mi.html",
-        "sha256": "04f6ed4ac32902da4fb2c3987eb54b53bbfcc5d9a1777566c982fcd1690160af"
+        "sha256": "f44c4db785a10f0d2362d755ec8e6596a01dad883137cb3b60a2162beff4c748"
       },
       "ar": {
         "path": "ar/yilbasi-dini-rituel-mi-ortak-zamanin-ekonomisi-mi.html",
-        "sha256": "6d6b5b1a797bbe0c876d6a880a56150491c9aab8add6db79d6589d2dd2271528"
+        "sha256": "0505071f78f05d3bcd63544613c3f5afd2f98fcb61f61902f64b6adbb0eb6bfc"
       },
       "hi": {
         "path": "hi/yilbasi-dini-rituel-mi-ortak-zamanin-ekonomisi-mi.html",
-        "sha256": "8df18887d28a79cc1ee830f9785a643ed276ba535c4af308f6671c58c3b49475"
+        "sha256": "ea222aa71e73f7cafcba1549346219feb71f3c0f69d03d7eae65317ebb07b549"
       },
       "bn": {
         "path": "bn/yilbasi-dini-rituel-mi-ortak-zamanin-ekonomisi-mi.html",
-        "sha256": "20ed919d1b0ec16ba35116d7031120857c6372111f3a3595f523aff7ba0e8140"
+        "sha256": "858195e8874a0e210b7b6b357e8743efd78426b6a9d49bbda4126c07c5bd1b36"
       },
       "ur": {
         "path": "ur/yilbasi-dini-rituel-mi-ortak-zamanin-ekonomisi-mi.html",
-        "sha256": "1cb7ad771f7ef01eb446b4eaab3ee0da3ca50bf4de3246fa30ee752e52f96b41"
+        "sha256": "515a36a3878380510ef459efde23f1484a7757e370523adf4f2b323271046151"
       }
     }
   },
