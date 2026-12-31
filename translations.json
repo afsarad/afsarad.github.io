@@ -93,8 +93,8 @@
     },
     "index.html": {
       "english": "en/index.html",
-      "source_sha256": "b2ba1326dd4307582ace37889fe2ed883def27284b336e2c052df04b34f2c0c5",
-      "english_sha256": "0bd5bd6a265cb7f659764b83cb60db2a57758666f7efa5a848559b9f0949cb6c"
+      "source_sha256": "55fac1b411773bd3f11690eaad259830d9b2abe1f6f2630aeb409a42f56920a2",
+      "english_sha256": "101040c27c0c04616936e62080fbc007e96910822574e788967fcb46a170f961"
     },
     "insan-ozgurluk-sorumluluk.html": {
       "english": "en/insan-ozgurluk-sorumluluk.html",
@@ -263,8 +263,8 @@
     },
     "yazilar.html": {
       "english": "en/yazilar.html",
-      "source_sha256": "7c3ea3f20ea14e3d5f6f0c7633a82cdad6c61c51dead70bab495f70dcb0a739c",
-      "english_sha256": "0c5bf0a384a8bf3839473df544a9893d904d3de7a928d2819ae85a40462458d2"
+      "source_sha256": "b1ca360b6c13c8d1e1d7ce984a8b229a563728f6674158e1a83f25ccd7411a89",
+      "english_sha256": "5e62a1edf62d45cd9e289f74255c96f3f0b7b9e832b8812438bdd10f6dc79c12"
     },
     "yonetici-degisikligi-kamu-hizmetini-nasil-tazeler.html": {
       "english": "en/yonetici-degisikligi-kamu-hizmetini-nasil-tazeler.html",
@@ -318,8 +318,8 @@
     },
     "gundemin-sosyolojisi.html": {
       "english": "en/sociology-of-current-affairs.html",
-      "source_sha256": "615932c86241e2ce4f27197364b552cdf8a73c48830ff33650e6ac22202a5f72",
-      "english_sha256": "a73c09375b1563a26d6f583b35b9ad0d4e68e4aef531d190d8026ffa57631d1b"
+      "source_sha256": "39cceb3b8f1a68de6665ed46935a8b4e5ac10e2165e42251a0858689013b7960",
+      "english_sha256": "6c905eea73102117f6885ed873d6f59789fcf846b0332a5458def9634f195789"
     },
     "arda-guler-sosyolojisi.html": {
       "english": "en/the-sociology-of-arda-guler.html",
@@ -465,60 +465,65 @@
       "english": "en/yilbasi-gecesi-bir-sehri-kim-ayakta-tutar.html",
       "source_sha256": "d78fcf9db582e60f6841a79527dc6ade3af00278a6a0d880210c61c0a5f33d6a",
       "english_sha256": "7e48fb513fd9d74e1216a5dfb140d9fb2c78654cbebff2ca7a838356bc2aa0ea"
+    },
+    "yilbasi-dini-rituel-mi-ortak-zamanin-ekonomisi-mi.html": {
+      "english": "en/yilbasi-dini-rituel-mi-ortak-zamanin-ekonomisi-mi.html",
+      "source_sha256": "f723bd114efd56fce9714dada77a52fa0385831d4c746435fb9aea5a2b3c3877",
+      "english_sha256": "d1e5346560aa9936279a82cd5b8a201109821155cc3365e16edeb58582aba29b"
     }
   },
   "localized_landings": {
     "es/index.html": {
       "language": "es",
-      "sha256": "942980478bfae5a39378910dd9b3b8ea9ba43911b49a0a7b1c6760f06a36a2d5"
+      "sha256": "855b0bc0c5ba9c356373a351835e51edb8d067ff7cc130710e5f4592fb47317f"
     },
     "hi/index.html": {
       "language": "hi",
-      "sha256": "fe675e945b131786b79f1424f50075131722ea17df53283fd432b1831dc6b8ab"
+      "sha256": "a9fbe06ede0f718f9d0f77251c79e34d62006bc6cba921777553722873d2af8c"
     },
     "zh/index.html": {
       "language": "zh",
-      "sha256": "90c926f050d312eb06371194a3f1988e119d181f82d1efb966fe0323d310bfdc"
+      "sha256": "2139e148985604fe62e12d080ba7114e1168c2224a79d40ad4c32fbc26600f11"
     },
     "fr/index.html": {
       "language": "fr",
-      "sha256": "9075ff3b8f36268000132d00beee1ccb64ea6a3b63aabd3c527015bb6dbeeba0"
+      "sha256": "60ae8812d6b354d6f35482e51e455e821898aeb9548edec34deb912dfbaa1b0d"
     },
     "de/index.html": {
       "language": "de",
-      "sha256": "20915371023259d8ea739b0711d8b0da48b3fe4e7d13bd0a51747b354bd230cb"
+      "sha256": "b06cc269eabcf24ba662339d4ddfe9450dbd9eb24902931ef034aad5e6c07fd5"
     },
     "ar/index.html": {
       "language": "ar",
-      "sha256": "8be9943b8467f99e8fde35cbde4f73e673048cf3bd27c502382a48c99a7a1fc8"
+      "sha256": "64914679af03d8afd3c194f680f2f248b6955b5794ece0de5bd6b8e93d9c2fcc"
     },
     "pt/index.html": {
       "language": "pt",
-      "sha256": "fa1fcd1a8ead43679599763f1eb0cf5e4054d28295a743332ff8128e5baa3a14"
+      "sha256": "169a0ef3d0dab152c1d689784d59e0de8210c86a29a4d84c511775a55f00a1fc"
     },
     "ru/index.html": {
       "language": "ru",
-      "sha256": "2426683faf2259fb4d339a5d45e7155f0242c135516b78708a0c0fbbd0126da6"
+      "sha256": "d1abb3e95abc813bf46c69e2c8468b491b14eb8b6ff758906370f860b49dfc4c"
     },
     "ja/index.html": {
       "language": "ja",
-      "sha256": "42110335e100c2c418327eae1b7afb6f5c10a6adf534b5debf4f8e915a206a9a"
+      "sha256": "2e26144acb5858bd41fef6a45784e95d9a686dc9667abe13b50f5fdaa3519d0d"
     },
     "it/index.html": {
       "language": "it",
-      "sha256": "cf63c050e2e4a699d393bcbcd4d2333a1aeb1a1bd0da37be92a9cc6833bc64d8"
+      "sha256": "1d14c6d70940f412ba96c5868c63a8625d179c549d7e4d75ead41f4fc810f73f"
     },
     "bn/index.html": {
       "language": "bn",
-      "sha256": "d4f57228d188b36bf82719792e3112379c6c9b6c2bf9044caeda0cf6d2130807"
+      "sha256": "581b611ce8bc2803d6c566327c006efddff8017a6996b99b0cf665292ea62917"
     },
     "id/index.html": {
       "language": "id",
-      "sha256": "d51f51d7c425678cc93cce93897cab7f31d97fde39ea83437a7251867c98bbb0"
+      "sha256": "5d66a422a81530e8b689b97f4c3528ac40a0afa88c24ff5318c5a99571118afc"
     },
     "ur/index.html": {
       "language": "ur",
-      "sha256": "6529defdccb4721c20d03885e5a0f60ca2a8314892e39577e7e992428bd6ccf3"
+      "sha256": "bdb97054d02e0d03263647d02dbdf5295b2115ad01f76d7aa640ba75cd98c599"
     }
   },
   "localized_articles": {
@@ -836,6 +841,60 @@
       "ur": {
         "path": "ur/yilbasi-gecesi-bir-sehri-kim-ayakta-tutar.html",
         "sha256": "ebe0b38d76a84471cf90e0093c136410109555fb271927e64523757f333dfd30"
+      }
+    },
+    "yilbasi-dini-rituel-mi-ortak-zamanin-ekonomisi-mi.html": {
+      "es": {
+        "path": "es/yilbasi-dini-rituel-mi-ortak-zamanin-ekonomisi-mi.html",
+        "sha256": "9d291897c878953978f27e6a95baed37f4e49668ca12b1946de305a47cf11cfb"
+      },
+      "fr": {
+        "path": "fr/yilbasi-dini-rituel-mi-ortak-zamanin-ekonomisi-mi.html",
+        "sha256": "c931512e681799a72023f697f13a036fc76ebef003865787371e3fee66e065aa"
+      },
+      "de": {
+        "path": "de/yilbasi-dini-rituel-mi-ortak-zamanin-ekonomisi-mi.html",
+        "sha256": "3230564e596339aa9d066ad9885cb01752a80ef4af7f837863ef927c3e662fda"
+      },
+      "pt": {
+        "path": "pt/yilbasi-dini-rituel-mi-ortak-zamanin-ekonomisi-mi.html",
+        "sha256": "cfca6a91e228a7f7fe5e4ff2cb26cb84a4dd9f4f67fdafbe00b843d554928090"
+      },
+      "it": {
+        "path": "it/yilbasi-dini-rituel-mi-ortak-zamanin-ekonomisi-mi.html",
+        "sha256": "9486ba949fa3852e33285a9874b6655cd0f37aac064dde3860e5121cd2824763"
+      },
+      "zh": {
+        "path": "zh/yilbasi-dini-rituel-mi-ortak-zamanin-ekonomisi-mi.html",
+        "sha256": "da142d87f855748f06c94fb613535ecf52fab07b9989b41a1fff8190e049e680"
+      },
+      "ja": {
+        "path": "ja/yilbasi-dini-rituel-mi-ortak-zamanin-ekonomisi-mi.html",
+        "sha256": "f3ab5a794a2ffd0a70337310b86bdfd4001b756592411b0722d988ccd5423bab"
+      },
+      "ru": {
+        "path": "ru/yilbasi-dini-rituel-mi-ortak-zamanin-ekonomisi-mi.html",
+        "sha256": "ce37cbd1e5af7bf8ddeb92f8e5b622a72a288b6954604a769156ad255b44ac8d"
+      },
+      "id": {
+        "path": "id/yilbasi-dini-rituel-mi-ortak-zamanin-ekonomisi-mi.html",
+        "sha256": "04f6ed4ac32902da4fb2c3987eb54b53bbfcc5d9a1777566c982fcd1690160af"
+      },
+      "ar": {
+        "path": "ar/yilbasi-dini-rituel-mi-ortak-zamanin-ekonomisi-mi.html",
+        "sha256": "6d6b5b1a797bbe0c876d6a880a56150491c9aab8add6db79d6589d2dd2271528"
+      },
+      "hi": {
+        "path": "hi/yilbasi-dini-rituel-mi-ortak-zamanin-ekonomisi-mi.html",
+        "sha256": "8df18887d28a79cc1ee830f9785a643ed276ba535c4af308f6671c58c3b49475"
+      },
+      "bn": {
+        "path": "bn/yilbasi-dini-rituel-mi-ortak-zamanin-ekonomisi-mi.html",
+        "sha256": "20ed919d1b0ec16ba35116d7031120857c6372111f3a3595f523aff7ba0e8140"
+      },
+      "ur": {
+        "path": "ur/yilbasi-dini-rituel-mi-ortak-zamanin-ekonomisi-mi.html",
+        "sha256": "1cb7ad771f7ef01eb446b4eaab3ee0da3ca50bf4de3246fa30ee752e52f96b41"
       }
     }
   },
