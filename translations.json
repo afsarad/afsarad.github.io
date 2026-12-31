@@ -93,8 +93,8 @@
     },
     "index.html": {
       "english": "en/index.html",
-      "source_sha256": "7b3e9b252d20437e965443a5daed750c624db80172ba4332587b8a09c5d7e720",
-      "english_sha256": "c553358180455d8359e229f92500bf16099e9952a9870cd52f668f43064392e5"
+      "source_sha256": "b2ba1326dd4307582ace37889fe2ed883def27284b336e2c052df04b34f2c0c5",
+      "english_sha256": "0bd5bd6a265cb7f659764b83cb60db2a57758666f7efa5a848559b9f0949cb6c"
     },
     "insan-ozgurluk-sorumluluk.html": {
       "english": "en/insan-ozgurluk-sorumluluk.html",
@@ -263,8 +263,8 @@
     },
     "yazilar.html": {
       "english": "en/yazilar.html",
-      "source_sha256": "2b61965c20a610b6debe58b6bb7dd3e5385dd5a8a198ebffc8fb8338358a89aa",
-      "english_sha256": "5703d853ce28304c608a0a8507704ef14301e5b0d26e17d7415c2d09fad4c977"
+      "source_sha256": "7c3ea3f20ea14e3d5f6f0c7633a82cdad6c61c51dead70bab495f70dcb0a739c",
+      "english_sha256": "0c5bf0a384a8bf3839473df544a9893d904d3de7a928d2819ae85a40462458d2"
     },
     "yonetici-degisikligi-kamu-hizmetini-nasil-tazeler.html": {
       "english": "en/yonetici-degisikligi-kamu-hizmetini-nasil-tazeler.html",
@@ -318,8 +318,8 @@
     },
     "gundemin-sosyolojisi.html": {
       "english": "en/sociology-of-current-affairs.html",
-      "source_sha256": "c412708b14e3470c5ba41cb36b92b83b7f04dad2a5ae2555fc68698abf96c97f",
-      "english_sha256": "0cdb14f2330531a2e124eaef7503cb16ea5e5752fcdf93b41d66a1c24d1eb16f"
+      "source_sha256": "615932c86241e2ce4f27197364b552cdf8a73c48830ff33650e6ac22202a5f72",
+      "english_sha256": "a73c09375b1563a26d6f583b35b9ad0d4e68e4aef531d190d8026ffa57631d1b"
     },
     "arda-guler-sosyolojisi.html": {
       "english": "en/the-sociology-of-arda-guler.html",
@@ -460,60 +460,65 @@
       "english": "en/irrara/privacy/index.html",
       "source_sha256": "e00aadc53e12af72bcad15b8e61a86546d69c711fc6ba49d7252655c6461e7cd",
       "english_sha256": "ec50d7ebd57b707f6528a1e9827a1bba39f56fab67fc51b13288ee7a2b91a506"
+    },
+    "yilbasi-gecesi-bir-sehri-kim-ayakta-tutar.html": {
+      "english": "en/yilbasi-gecesi-bir-sehri-kim-ayakta-tutar.html",
+      "source_sha256": "d78fcf9db582e60f6841a79527dc6ade3af00278a6a0d880210c61c0a5f33d6a",
+      "english_sha256": "7e48fb513fd9d74e1216a5dfb140d9fb2c78654cbebff2ca7a838356bc2aa0ea"
     }
   },
   "localized_landings": {
     "es/index.html": {
       "language": "es",
-      "sha256": "47e60755d1861516880798daabedaea48296655c82ce2cdfa6d0d1ba34df469a"
+      "sha256": "942980478bfae5a39378910dd9b3b8ea9ba43911b49a0a7b1c6760f06a36a2d5"
     },
     "hi/index.html": {
       "language": "hi",
-      "sha256": "1018de120a252ae18943f40fb858e2801a731346f23a629a086c0b732f96ac2d"
+      "sha256": "fe675e945b131786b79f1424f50075131722ea17df53283fd432b1831dc6b8ab"
     },
     "zh/index.html": {
       "language": "zh",
-      "sha256": "938b08dfde7274d78ab59ff3b9ddc25e4fe11bfb340e94aa1f214b5951f650db"
+      "sha256": "90c926f050d312eb06371194a3f1988e119d181f82d1efb966fe0323d310bfdc"
     },
     "fr/index.html": {
       "language": "fr",
-      "sha256": "bd947dd79d2452ebc6dc0e0ccf32316bc4bd0a163866948df68c5ffedb1612b6"
+      "sha256": "9075ff3b8f36268000132d00beee1ccb64ea6a3b63aabd3c527015bb6dbeeba0"
     },
     "de/index.html": {
       "language": "de",
-      "sha256": "4e35c1c302d2562817dc7e65694a570120cc097e80a6727401eb78245cebebe1"
+      "sha256": "20915371023259d8ea739b0711d8b0da48b3fe4e7d13bd0a51747b354bd230cb"
     },
     "ar/index.html": {
       "language": "ar",
-      "sha256": "fc4ab965c8ccffd9736c7e5ac042c42a93a4c9d2474190c4de601a6e2ab3cf0d"
+      "sha256": "8be9943b8467f99e8fde35cbde4f73e673048cf3bd27c502382a48c99a7a1fc8"
     },
     "pt/index.html": {
       "language": "pt",
-      "sha256": "0d752e3617a61994febf62b841e1d9e52c0d97e209416ac9664a7e641396b6ee"
+      "sha256": "fa1fcd1a8ead43679599763f1eb0cf5e4054d28295a743332ff8128e5baa3a14"
     },
     "ru/index.html": {
       "language": "ru",
-      "sha256": "5d821fe8de21a92f6034ea02a1b368145eace6799cb194d66389c793ff6095cf"
+      "sha256": "2426683faf2259fb4d339a5d45e7155f0242c135516b78708a0c0fbbd0126da6"
     },
     "ja/index.html": {
       "language": "ja",
-      "sha256": "472a923a4499158bb1169691f3981cf2024d5b29c64df3aa915df4c5dab3907e"
+      "sha256": "42110335e100c2c418327eae1b7afb6f5c10a6adf534b5debf4f8e915a206a9a"
     },
     "it/index.html": {
       "language": "it",
-      "sha256": "c53f7fee63651d4c90dc7b8d915dc5b340b9c4fc32b0a9c4ab322866627bc844"
+      "sha256": "cf63c050e2e4a699d393bcbcd4d2333a1aeb1a1bd0da37be92a9cc6833bc64d8"
     },
     "bn/index.html": {
       "language": "bn",
-      "sha256": "ed831cb79efe252b435b434d76fdfba12dc14cc8788318206a997450cde795bb"
+      "sha256": "d4f57228d188b36bf82719792e3112379c6c9b6c2bf9044caeda0cf6d2130807"
     },
     "id/index.html": {
       "language": "id",
-      "sha256": "c1fccb8e7c1b1e035870bdbd226a519af5890708acb1fe2ae56d48f01c40021b"
+      "sha256": "d51f51d7c425678cc93cce93897cab7f31d97fde39ea83437a7251867c98bbb0"
     },
     "ur/index.html": {
       "language": "ur",
-      "sha256": "75b46a8e7d1ad5acfe364d3f8bb76d6d6e0be67bd291777073f86b4e9cd886f9"
+      "sha256": "6529defdccb4721c20d03885e5a0f60ca2a8314892e39577e7e992428bd6ccf3"
     }
   },
   "localized_articles": {
@@ -777,6 +782,60 @@
       "ur": {
         "path": "ur/kamuya-hizmet-etmek-mi-kamu-guvencesine-kavusmak-mi.html",
         "sha256": "4354a7f01c31b3acb892e78e1c8477e9a971cd197210288e9b2ae3a1fff0ad07"
+      }
+    },
+    "yilbasi-gecesi-bir-sehri-kim-ayakta-tutar.html": {
+      "es": {
+        "path": "es/yilbasi-gecesi-bir-sehri-kim-ayakta-tutar.html",
+        "sha256": "4cbee30e76300f176eb1232b15b94dcc14420dc42f05d0a5cc1e6195ba510c17"
+      },
+      "fr": {
+        "path": "fr/yilbasi-gecesi-bir-sehri-kim-ayakta-tutar.html",
+        "sha256": "78f6648dd385cbe9d9ffcf42cf8c818718cc0217bfdbefeaea4e84a5d8dd1c23"
+      },
+      "de": {
+        "path": "de/yilbasi-gecesi-bir-sehri-kim-ayakta-tutar.html",
+        "sha256": "6fcca3b804cc1a07a8ecb87c9b66c8d4ee27639956b819d91685447b357ff10b"
+      },
+      "pt": {
+        "path": "pt/yilbasi-gecesi-bir-sehri-kim-ayakta-tutar.html",
+        "sha256": "030c4a42ff37b6f96eaedde7cf52d4efebdf0ec46be6698e398801a2f65f8740"
+      },
+      "it": {
+        "path": "it/yilbasi-gecesi-bir-sehri-kim-ayakta-tutar.html",
+        "sha256": "1023ae51cf2ad82226a83d865d57f55ae15e2dd5af2af184ec41c6a42d4584f1"
+      },
+      "zh": {
+        "path": "zh/yilbasi-gecesi-bir-sehri-kim-ayakta-tutar.html",
+        "sha256": "226508b9e868af0418bc30bd1dfda37e2326434861460992f11b83d45d634b6f"
+      },
+      "ja": {
+        "path": "ja/yilbasi-gecesi-bir-sehri-kim-ayakta-tutar.html",
+        "sha256": "1e79ba9e10b0a12c23aa27f0b8b987675bad158173719374f32e2bd804f7fbe3"
+      },
+      "ru": {
+        "path": "ru/yilbasi-gecesi-bir-sehri-kim-ayakta-tutar.html",
+        "sha256": "65888540348c996c2221015e10f5b08bf0eee31601494d8c8e0513bf07704f4b"
+      },
+      "id": {
+        "path": "id/yilbasi-gecesi-bir-sehri-kim-ayakta-tutar.html",
+        "sha256": "64e5b71125ecb3f6d5512c1a507f0e60542f74ed4bba7b720f75f60e0845564f"
+      },
+      "ar": {
+        "path": "ar/yilbasi-gecesi-bir-sehri-kim-ayakta-tutar.html",
+        "sha256": "7c5ef56f1c0b94b598b09a370bf15fa261e9e6013549e6b8e1d8e492622d1749"
+      },
+      "hi": {
+        "path": "hi/yilbasi-gecesi-bir-sehri-kim-ayakta-tutar.html",
+        "sha256": "1ec25b1a774e1fbc935770278c7c50fc04ae91d9de4b7b751e125fb766c12f2b"
+      },
+      "bn": {
+        "path": "bn/yilbasi-gecesi-bir-sehri-kim-ayakta-tutar.html",
+        "sha256": "477d43f27c94856d81ade0b513dd65e522bcb3454ee853cf8845c4dd78caca49"
+      },
+      "ur": {
+        "path": "ur/yilbasi-gecesi-bir-sehri-kim-ayakta-tutar.html",
+        "sha256": "ebe0b38d76a84471cf90e0093c136410109555fb271927e64523757f333dfd30"
       }
     }
   },
