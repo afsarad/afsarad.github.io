@@ -468,8 +468,8 @@
     },
     "yilbasi-dini-rituel-mi-ortak-zamanin-ekonomisi-mi.html": {
       "english": "en/yilbasi-dini-rituel-mi-ortak-zamanin-ekonomisi-mi.html",
-      "source_sha256": "07ae788e06d036314b9d34b2c4128d7b68ec7d45688e946a0d78f9f39d0650fa",
-      "english_sha256": "8c76b7ed8004989fa5f2ed2b7163f9e71086113b1006531381d9c93ede80d223"
+      "source_sha256": "7a974d82e95a3d1ad112bc2172428b4a6be03a24be11400f1c4f78613e7f3da1",
+      "english_sha256": "58f8dd2113a27b4ee42b42a5243cb93d0f34cae16ae570fec74cfa183ca62873"
     }
   },
   "localized_landings": {
@@ -846,55 +846,55 @@
     "yilbasi-dini-rituel-mi-ortak-zamanin-ekonomisi-mi.html": {
       "es": {
         "path": "es/yilbasi-dini-rituel-mi-ortak-zamanin-ekonomisi-mi.html",
-        "sha256": "6b89881231b190e2525c4cfd754642db83af56cc4214ffe4aff63ffb2854a7a1"
+        "sha256": "3e978314b7335e476e09e6a50dc6efab7f859ff2509f0d4752f6ec96cb0b5f9b"
       },
       "fr": {
         "path": "fr/yilbasi-dini-rituel-mi-ortak-zamanin-ekonomisi-mi.html",
-        "sha256": "e8f248d19ace8eedd80ffbcfb39b03f8c11c542800e11a8c2310b45ce0db7cf4"
+        "sha256": "a0db9ac87aaa2a4cc888c201d68bc286b3acd2454ac22069da411d8f3d64d58c"
       },
       "de": {
         "path": "de/yilbasi-dini-rituel-mi-ortak-zamanin-ekonomisi-mi.html",
-        "sha256": "ba7e86f19c5180ffde820bb7b08bbc4194357042bb801f4acf6fc04a411b56b1"
+        "sha256": "919380a8e92d7f29608bbb0f068e57cf7902a06f82c7c01b142c3300e18cfcd8"
       },
       "pt": {
         "path": "pt/yilbasi-dini-rituel-mi-ortak-zamanin-ekonomisi-mi.html",
-        "sha256": "963479300e6619e1a65924c1613e272bb0b69245514eca3f22ae239c7e604db3"
+        "sha256": "05883aeede668a160cff8a939027390b609feef2f2951707b2ae7ddacf9e690b"
       },
       "it": {
         "path": "it/yilbasi-dini-rituel-mi-ortak-zamanin-ekonomisi-mi.html",
-        "sha256": "83950809370df8f07035f4634255d2f71872329c09fcb40e82dc77ccbd6b83fe"
+        "sha256": "eb7e068bd9f79ddab7c7857358515a3946dc79217bb18fa0702afb045f6b223d"
       },
       "zh": {
         "path": "zh/yilbasi-dini-rituel-mi-ortak-zamanin-ekonomisi-mi.html",
-        "sha256": "d25e2642ef82b7b5b8784ad8298228e6d68c34d934c0470b4ab4d39f5f324e7a"
+        "sha256": "5fd7aea371f0dff3b764cbe48b62c9f076536ec4b80fa2e88deb5a52a9c0b5ec"
       },
       "ja": {
         "path": "ja/yilbasi-dini-rituel-mi-ortak-zamanin-ekonomisi-mi.html",
-        "sha256": "43b54790a27ac69df91af5d413a766f87df4d3383ca3b21f2e1f419aae5ba116"
+        "sha256": "69c76a8fc5c561e02410eebc7748b83f9e9dfded789018c512e2f11056bab60a"
       },
       "ru": {
         "path": "ru/yilbasi-dini-rituel-mi-ortak-zamanin-ekonomisi-mi.html",
-        "sha256": "c3bfc88f928de0fb74b2b9585a001bf8ca455f6292bd89e213f2eacc8eb8e7dc"
+        "sha256": "90aa9f7dd0a9cae36633e6115f32e677ac3bc1263fad6775fd91a3747103fd65"
       },
       "id": {
         "path": "id/yilbasi-dini-rituel-mi-ortak-zamanin-ekonomisi-mi.html",
-        "sha256": "f44c4db785a10f0d2362d755ec8e6596a01dad883137cb3b60a2162beff4c748"
+        "sha256": "934fe406e2954bc783a68c4d987683fafa45009b32137482236b16f3573b6f90"
       },
       "ar": {
         "path": "ar/yilbasi-dini-rituel-mi-ortak-zamanin-ekonomisi-mi.html",
-        "sha256": "0505071f78f05d3bcd63544613c3f5afd2f98fcb61f61902f64b6adbb0eb6bfc"
+        "sha256": "ac6f18c6cabb6368214f74783e6c44c9939fbe716a8718bbd5687e320e055b56"
       },
       "hi": {
         "path": "hi/yilbasi-dini-rituel-mi-ortak-zamanin-ekonomisi-mi.html",
-        "sha256": "ea222aa71e73f7cafcba1549346219feb71f3c0f69d03d7eae65317ebb07b549"
+        "sha256": "d4ce269b468dc501fb5d8eef5c902e5574d49a76c0176f88bc83b3e539e8b43b"
       },
       "bn": {
         "path": "bn/yilbasi-dini-rituel-mi-ortak-zamanin-ekonomisi-mi.html",
-        "sha256": "858195e8874a0e210b7b6b357e8743efd78426b6a9d49bbda4126c07c5bd1b36"
+        "sha256": "6c9e28bc21cb5ab629a4b70c6faf6eed61db2e071de0e547d2af1a6cb278d25e"
       },
       "ur": {
         "path": "ur/yilbasi-dini-rituel-mi-ortak-zamanin-ekonomisi-mi.html",
-        "sha256": "515a36a3878380510ef459efde23f1484a7757e370523adf4f2b323271046151"
+        "sha256": "f21c7f876ed5e45d4ddc2f06f15e08f3e6547a975c713b111625babdc28b6152"
       }
     }
   },
