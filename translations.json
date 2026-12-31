@@ -418,8 +418,8 @@
     },
     "bir-ogrenci-kendini-ne-zaman-buraya-ait-hisseder.html": {
       "english": "en/when-does-a-student-feel-they-belong.html",
-      "source_sha256": "cd5e4d02e0e664df918ecd7b95e45990fc45d6e8b3fe1ef1b285ca6eece30d9b",
-      "english_sha256": "3549f9ddb3bf62a530d5fb0c08780c11b312004298b6983995d82de90624a2f6"
+      "source_sha256": "d955843fa122ea0189cba71b55ce7353645c5aeaac711b4f13bd350aa289e335",
+      "english_sha256": "076b42bdc444f6d7d758704a0ce6ebaf1ac34c7e92e50512ad579a6ee186eedd"
     },
     "felaket-yasanmadan-tedbirin-degeri.html": {
       "english": "en/can-we-value-precautions-before-disaster.html",
@@ -487,7 +487,7 @@
     },
     "fr/index.html": {
       "language": "fr",
-      "sha256": "60ae8812d6b354d6f35482e51e455e821898aeb9548edec34deb912dfbaa1b0d"
+      "sha256": "4d89986a30833e56f7938dec39adc92684ac611e686588adf283f5762fe699a4"
     },
     "de/index.html": {
       "language": "de",
@@ -499,7 +499,7 @@
     },
     "pt/index.html": {
       "language": "pt",
-      "sha256": "169a0ef3d0dab152c1d689784d59e0de8210c86a29a4d84c511775a55f00a1fc"
+      "sha256": "8685ee614caa6b0179bdb6b24277e2227c2f693a4fe697138ca0e1ec5694f2bd"
     },
     "ru/index.html": {
       "language": "ru",
@@ -511,7 +511,7 @@
     },
     "it/index.html": {
       "language": "it",
-      "sha256": "1d14c6d70940f412ba96c5868c63a8625d179c549d7e4d75ead41f4fc810f73f"
+      "sha256": "42dcf7c2f45b5010443699fe351d48ff192e65b8cca30aa3fc14ce535d98d621"
     },
     "bn/index.html": {
       "language": "bn",
@@ -530,15 +530,27 @@
     "bir-ogrenci-kendini-ne-zaman-buraya-ait-hisseder.html": {
       "es": {
         "path": "es/cuando-un-estudiante-se-siente-parte.html",
-        "sha256": "b4fef97ee0b905d0882214166aa340f66cc0f657e5d3a5abd2076b7473b487c4"
+        "sha256": "12b8c3ad1e7d1ec8a9790ad13f9a41dc15e12fd776b9ee94127b3928566c4e2b"
       },
       "zh": {
         "path": "zh/student-belonging.html",
-        "sha256": "d6e14cd20150610a5434f89d3335e1a45ce4ceba9c5f3bf3bd1465ab76e609c4"
+        "sha256": "2fc7263952e253940063c2eae5b3301a0c0a529b9a3281ab4d06f3fbb9707552"
       },
       "hi": {
         "path": "hi/student-belonging.html",
-        "sha256": "6e537b833e21632a96687b59caa8c8baf93ef0a21ab58f8f4746260285e3e1f5"
+        "sha256": "5fd14a9b547c812327c56b4241503f6e184f8a6511d30c4a68346b755c6c94da"
+      },
+      "fr": {
+        "path": "fr/student-belonging.html",
+        "sha256": "0c6b4a2994bc8451458cacb6c1f0e7977edaf7270ceb50c26f915f5c98e1d0a9"
+      },
+      "pt": {
+        "path": "pt/student-belonging.html",
+        "sha256": "251e92f4719fd8f8c2c83ff681e6ebd6c4c9de061917b697007610b4887c900c"
+      },
+      "it": {
+        "path": "it/student-belonging.html",
+        "sha256": "8dcaf023aaecefdb9bcf4ed5ccd220358fb05c8776b35d0c4af092da064725af"
       }
     },
     "felaket-yasanmadan-tedbirin-degeri.html": {
