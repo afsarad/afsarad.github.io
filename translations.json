@@ -133,8 +133,8 @@
     },
     "kitaplar.html": {
       "english": "en/kitaplar.html",
-      "source_sha256": "ec65c367e982cb9a66f0387b0ce6c6bc66b244472f0feabd419d3b22cb465f98",
-      "english_sha256": "3c0a075692623da9abd2cd688b409232e3cf558e5cfa1618e873bccba3f4821d"
+      "source_sha256": "72cc6c89a95d8af78befe92bbc110b2dd7a0e6cc874c42ed0989431232918e5c",
+      "english_sha256": "deb53d6d71817a51a4b42b2af776e52eb16c1f2b0f5410bd0dfe7df06242fce2"
     },
     "kitaplar/ibn-haldunla-devlet-refah-ve-cozulme.html": {
       "english": "en/kitaplar/ibn-haldunla-devlet-refah-ve-cozulme.html",
@@ -478,8 +478,8 @@
     },
     "irrara-buzun-otesindeki-ayak-izleri.html": {
       "english": "en/irrara-buzun-otesindeki-ayak-izleri.html",
-      "source_sha256": "8be2e827cf92ec0afe02207086527d3c1a866d1f0ac1b37e14adb5b07768b6c9",
-      "english_sha256": "2cde5d3e4fd2f53ffa4c561ce52b696fcb25eb19fdb6c038a50b069597329935"
+      "source_sha256": "3ff41464a9d43600df0a63a84656c9449f3af45aaafc5ee3d92f7ee82237a079",
+      "english_sha256": "33af6aca5edcd5d6a6751f2e78cdcd209f338e131e2b565046a18405867f525d"
     },
     "irrara-sogugun-uzun-yolu.html": {
       "english": "en/irrara-sogugun-uzun-yolu.html",
