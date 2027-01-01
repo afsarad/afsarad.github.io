@@ -133,8 +133,8 @@
     },
     "kitaplar.html": {
       "english": "en/kitaplar.html",
-      "source_sha256": "f93af5dd27af12316d53521c7032e2e54fed5b5d4ee54d807fb73a4e8a53efd3",
-      "english_sha256": "bbe962f3bd3379f10c8d69cae6cbb3758a1114cffef00ae294a3f8c71c1547a4"
+      "source_sha256": "ec65c367e982cb9a66f0387b0ce6c6bc66b244472f0feabd419d3b22cb465f98",
+      "english_sha256": "3c0a075692623da9abd2cd688b409232e3cf558e5cfa1618e873bccba3f4821d"
     },
     "kitaplar/ibn-haldunla-devlet-refah-ve-cozulme.html": {
       "english": "en/kitaplar/ibn-haldunla-devlet-refah-ve-cozulme.html",
@@ -408,8 +408,8 @@
     },
     "irrara-yagmurun-cekildigi-yer.html": {
       "english": "en/irrara-yagmurun-cekildigi-yer.html",
-      "source_sha256": "69b8780c2e47005b07e5a71625ae1c5036de8be4c1f896be8715ea4a94a7a07d",
-      "english_sha256": "74ec5048e04bfa3ff2053176668804efc8cdf85c347cb2559db6e1eb1321516d"
+      "source_sha256": "6e7142f971efc868e34e2ea2fceabaa01e05cbd7cbaa9f41bb96178efeac3bea",
+      "english_sha256": "4cea35f008ab6edfb6a0015fcf9c4093a7d0753d79afa18bb63bf60fc621c158"
     },
     "insan-yalnizken-ne-kadar-insansa-o-kadar-insandir.html": {
       "english": "en/insan-yalnizken-ne-kadar-insansa-o-kadar-insandir.html",
@@ -470,6 +470,21 @@
       "english": "en/yilbasi-dini-rituel-mi-ortak-zamanin-ekonomisi-mi.html",
       "source_sha256": "7a974d82e95a3d1ad112bc2172428b4a6be03a24be11400f1c4f78613e7f3da1",
       "english_sha256": "58f8dd2113a27b4ee42b42a5243cb93d0f34cae16ae570fec74cfa183ca62873"
+    },
+    "irrara-doguya-acilan-dunya.html": {
+      "english": "en/irrara-doguya-acilan-dunya.html",
+      "source_sha256": "ed3f675dd3ab7c5460b5a8d417a770f61dbc4f320c88bc1e96172951d45863c6",
+      "english_sha256": "d3636df2bc9c432f6d02876fb68f20a3a1e86e927b85146104b7bcdf3dc0325e"
+    },
+    "irrara-buzun-otesindeki-ayak-izleri.html": {
+      "english": "en/irrara-buzun-otesindeki-ayak-izleri.html",
+      "source_sha256": "8be2e827cf92ec0afe02207086527d3c1a866d1f0ac1b37e14adb5b07768b6c9",
+      "english_sha256": "2cde5d3e4fd2f53ffa4c561ce52b696fcb25eb19fdb6c038a50b069597329935"
+    },
+    "irrara-sogugun-uzun-yolu.html": {
+      "english": "en/irrara-sogugun-uzun-yolu.html",
+      "source_sha256": "dafa70eadca9bf770c644abfffab14b5ae37ca83a14318dab7b7379fa5e89da9",
+      "english_sha256": "d6911cc07bf84eb1194f851c221b57b26657d54bd3a831169d4d30e504a65153"
     }
   },
   "localized_landings": {
