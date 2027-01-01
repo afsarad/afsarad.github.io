@@ -93,8 +93,8 @@
     },
     "index.html": {
       "english": "en/index.html",
-      "source_sha256": "f1329f65c83c04a47ae4f3656e031a1cb32dbce9979a0f065ee349d15aadf3b7",
-      "english_sha256": "7fca4196f9d15f710a49801348f0b06d48d2aee823da7f18d1adcc133fea1a62"
+      "source_sha256": "d1f61605760bc6bae2a418485c5711909325acff22facfe0012fd3276b2ed17f",
+      "english_sha256": "6598dd06fc4affa46a374f13589713f7b17ed8d08a604798f02fc52561c7e65f"
     },
     "insan-ozgurluk-sorumluluk.html": {
       "english": "en/insan-ozgurluk-sorumluluk.html",
@@ -263,8 +263,8 @@
     },
     "yazilar.html": {
       "english": "en/yazilar.html",
-      "source_sha256": "b1ca360b6c13c8d1e1d7ce984a8b229a563728f6674158e1a83f25ccd7411a89",
-      "english_sha256": "5e62a1edf62d45cd9e289f74255c96f3f0b7b9e832b8812438bdd10f6dc79c12"
+      "source_sha256": "124c4f07db3ad92542544aa1ab35a3122d2db225771cc74d0938b48bbf674d76",
+      "english_sha256": "67ad78dbe570385d6cbe46c9dbddd90798933d7241a29a0c7470481d0e1f6a4c"
     },
     "yonetici-degisikligi-kamu-hizmetini-nasil-tazeler.html": {
       "english": "en/yonetici-degisikligi-kamu-hizmetini-nasil-tazeler.html",
@@ -490,55 +490,55 @@
   "localized_landings": {
     "es/index.html": {
       "language": "es",
-      "sha256": "855b0bc0c5ba9c356373a351835e51edb8d067ff7cc130710e5f4592fb47317f"
+      "sha256": "259d5e0471ac33fb0111001baf7a46fea94d303c1989fd44d5752684de0b81f3"
     },
     "hi/index.html": {
       "language": "hi",
-      "sha256": "a9fbe06ede0f718f9d0f77251c79e34d62006bc6cba921777553722873d2af8c"
+      "sha256": "39836e1b052158ad9513d312dfb35f34d799601784f3e75cc2a3bac49df839a8"
     },
     "zh/index.html": {
       "language": "zh",
-      "sha256": "2139e148985604fe62e12d080ba7114e1168c2224a79d40ad4c32fbc26600f11"
+      "sha256": "75890864950f51075cdaa4daf43f08cc723ab58d5221923314e379ef164199e3"
     },
     "fr/index.html": {
       "language": "fr",
-      "sha256": "4d89986a30833e56f7938dec39adc92684ac611e686588adf283f5762fe699a4"
+      "sha256": "3f75ad1a7c271336598cb52cca9c947d186c08b66e1c3afef45262966d307f1b"
     },
     "de/index.html": {
       "language": "de",
-      "sha256": "b06cc269eabcf24ba662339d4ddfe9450dbd9eb24902931ef034aad5e6c07fd5"
+      "sha256": "4fa80e352a3543d5a19262408375aaa230e3c1b506510aac2d6d59d4410f79d4"
     },
     "ar/index.html": {
       "language": "ar",
-      "sha256": "64914679af03d8afd3c194f680f2f248b6955b5794ece0de5bd6b8e93d9c2fcc"
+      "sha256": "1e7ae545b90449f1764248248c84805479395fc4867b6edcbcc5243200f42cea"
     },
     "pt/index.html": {
       "language": "pt",
-      "sha256": "8685ee614caa6b0179bdb6b24277e2227c2f693a4fe697138ca0e1ec5694f2bd"
+      "sha256": "3d6e0a46449d9068fa0f52079d6ab29099cd169ccaaacd6f49fddfffce60052d"
     },
     "ru/index.html": {
       "language": "ru",
-      "sha256": "d1abb3e95abc813bf46c69e2c8468b491b14eb8b6ff758906370f860b49dfc4c"
+      "sha256": "03c8e383a500baaa67992a578c6dcdac42876f0b1a034613b17683f693d5ff81"
     },
     "ja/index.html": {
       "language": "ja",
-      "sha256": "2e26144acb5858bd41fef6a45784e95d9a686dc9667abe13b50f5fdaa3519d0d"
+      "sha256": "12ca1d6ca46829be81649dbfe1a86e2eb871ed05e631dfb4eccdf393f43f42db"
     },
     "it/index.html": {
       "language": "it",
-      "sha256": "42dcf7c2f45b5010443699fe351d48ff192e65b8cca30aa3fc14ce535d98d621"
+      "sha256": "d9e88f71cd8067fcec541785231147f5550f938b64085ed80566e98b64bac82a"
     },
     "bn/index.html": {
       "language": "bn",
-      "sha256": "581b611ce8bc2803d6c566327c006efddff8017a6996b99b0cf665292ea62917"
+      "sha256": "0b6613ed878ef83eca25591ad0030ce8b41d30abf19aaa5caccc7714ec3092a1"
     },
     "id/index.html": {
       "language": "id",
-      "sha256": "5d66a422a81530e8b689b97f4c3528ac40a0afa88c24ff5318c5a99571118afc"
+      "sha256": "cbafab5a2ca576545bfd21b135b9a49bc2f0883a4d424902dfac58f3b16cb7eb"
     },
     "ur/index.html": {
       "language": "ur",
-      "sha256": "bdb97054d02e0d03263647d02dbdf5295b2115ad01f76d7aa640ba75cd98c599"
+      "sha256": "eb5e352babcb0d6b8423bed1fadbbe2ba75c90a48ec5e40af9f5d2d7f37eab6c"
     }
   },
   "localized_articles": {
