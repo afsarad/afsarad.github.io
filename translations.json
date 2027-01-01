@@ -93,8 +93,8 @@
     },
     "index.html": {
       "english": "en/index.html",
-      "source_sha256": "d1f61605760bc6bae2a418485c5711909325acff22facfe0012fd3276b2ed17f",
-      "english_sha256": "6598dd06fc4affa46a374f13589713f7b17ed8d08a604798f02fc52561c7e65f"
+      "source_sha256": "9fad4f9c11a512839c166cc35fda9460259f1c7d4deace898082cb5c0b64631f",
+      "english_sha256": "1cd82b2ad5b48a5e81db21b8abaabff46dc819e6ab417b3b66935a45fc66e2c5"
     },
     "insan-ozgurluk-sorumluluk.html": {
       "english": "en/insan-ozgurluk-sorumluluk.html",
@@ -263,8 +263,8 @@
     },
     "yazilar.html": {
       "english": "en/yazilar.html",
-      "source_sha256": "124c4f07db3ad92542544aa1ab35a3122d2db225771cc74d0938b48bbf674d76",
-      "english_sha256": "67ad78dbe570385d6cbe46c9dbddd90798933d7241a29a0c7470481d0e1f6a4c"
+      "source_sha256": "8880b3371ca1915732549b48198a180f52440d756e4b2d10377462c097a76b5f",
+      "english_sha256": "0f3aa379925848168179100a325b11cfbdc80a4c8e77da3572960c4ce6b744ed"
     },
     "yonetici-degisikligi-kamu-hizmetini-nasil-tazeler.html": {
       "english": "en/yonetici-degisikligi-kamu-hizmetini-nasil-tazeler.html",
@@ -318,8 +318,8 @@
     },
     "gundemin-sosyolojisi.html": {
       "english": "en/sociology-of-current-affairs.html",
-      "source_sha256": "39cceb3b8f1a68de6665ed46935a8b4e5ac10e2165e42251a0858689013b7960",
-      "english_sha256": "6c905eea73102117f6885ed873d6f59789fcf846b0332a5458def9634f195789"
+      "source_sha256": "f074b974b553cbb32efda1098c322248bbe0e9c3d2ec39b06b877833f464327f",
+      "english_sha256": "b00a80fc02153142bccc4127353887726fa4b5f3fa00a338996fe956248e6afb"
     },
     "arda-guler-sosyolojisi.html": {
       "english": "en/the-sociology-of-arda-guler.html",
@@ -485,60 +485,65 @@
       "english": "en/irrara-sogugun-uzun-yolu.html",
       "source_sha256": "dafa70eadca9bf770c644abfffab14b5ae37ca83a14318dab7b7379fa5e89da9",
       "english_sha256": "d6911cc07bf84eb1194f851c221b57b26657d54bd3a831169d4d30e504a65153"
+    },
+    "uretme-sorumlulugu-ile-uretmeme-hakki-arasinda-insan.html": {
+      "english": "en/uretme-sorumlulugu-ile-uretmeme-hakki-arasinda-insan.html",
+      "source_sha256": "3c7533d2accb1c38acae04001a166ef7e12062910e60c97a6fa2acc22f2f4361",
+      "english_sha256": "b3952d0b52ebff4bd176a7236bb6868724a96b824fb4f368941c54d3d6d0a115"
     }
   },
   "localized_landings": {
     "es/index.html": {
       "language": "es",
-      "sha256": "259d5e0471ac33fb0111001baf7a46fea94d303c1989fd44d5752684de0b81f3"
+      "sha256": "fb1b75c2989d8c9cdc29922fa06e21647e379511e3db1c531c9f4c5223a086d6"
     },
     "hi/index.html": {
       "language": "hi",
-      "sha256": "39836e1b052158ad9513d312dfb35f34d799601784f3e75cc2a3bac49df839a8"
+      "sha256": "7b8f387248ba584c06792efef1a9aba8f3685b78154e1a11fab8f76d9487f75f"
     },
     "zh/index.html": {
       "language": "zh",
-      "sha256": "75890864950f51075cdaa4daf43f08cc723ab58d5221923314e379ef164199e3"
+      "sha256": "17dc4d6f7df950f00c90093dbe9e5c4991d25d9bd728d9831fb28ba80486919d"
     },
     "fr/index.html": {
       "language": "fr",
-      "sha256": "3f75ad1a7c271336598cb52cca9c947d186c08b66e1c3afef45262966d307f1b"
+      "sha256": "38eea0e53d96067236ee9f42bec4d68199c1098cbbe7bcb798e56ef3197715c3"
     },
     "de/index.html": {
       "language": "de",
-      "sha256": "4fa80e352a3543d5a19262408375aaa230e3c1b506510aac2d6d59d4410f79d4"
+      "sha256": "0fdcafc1dcb65a2d8065300d02228fa83fee469c7b7330a47553eb9b8d55e284"
     },
     "ar/index.html": {
       "language": "ar",
-      "sha256": "1e7ae545b90449f1764248248c84805479395fc4867b6edcbcc5243200f42cea"
+      "sha256": "3869a1dff82ecb3dd5c022c30424ec642b5169b71d7df97aa3f8d0b778b60b0a"
     },
     "pt/index.html": {
       "language": "pt",
-      "sha256": "3d6e0a46449d9068fa0f52079d6ab29099cd169ccaaacd6f49fddfffce60052d"
+      "sha256": "8909afe2492d578ef8bc45e5f0eaf8a75d7cefb740067c51bad07177eb61a4bd"
     },
     "ru/index.html": {
       "language": "ru",
-      "sha256": "03c8e383a500baaa67992a578c6dcdac42876f0b1a034613b17683f693d5ff81"
+      "sha256": "47d28e5143c287484ac17c6f23cc9329f43f9cbfb434db403877d57fd44d4805"
     },
     "ja/index.html": {
       "language": "ja",
-      "sha256": "12ca1d6ca46829be81649dbfe1a86e2eb871ed05e631dfb4eccdf393f43f42db"
+      "sha256": "86b7be14de565919d6a64f0400980ec7a6d7ffdf258d87713217a5f07071e998"
     },
     "it/index.html": {
       "language": "it",
-      "sha256": "d9e88f71cd8067fcec541785231147f5550f938b64085ed80566e98b64bac82a"
+      "sha256": "2757247f0dddd56b3e52d21df5f799f96e4ec709a195e893a4613eb4bfcfdbd8"
     },
     "bn/index.html": {
       "language": "bn",
-      "sha256": "0b6613ed878ef83eca25591ad0030ce8b41d30abf19aaa5caccc7714ec3092a1"
+      "sha256": "885c4776e034ca1a6badbdd59a228496322738e08d3daa5c8535c3952f172cac"
     },
     "id/index.html": {
       "language": "id",
-      "sha256": "cbafab5a2ca576545bfd21b135b9a49bc2f0883a4d424902dfac58f3b16cb7eb"
+      "sha256": "d3cabaa5a3b29d51deca7ee23f13ca93609f9d1c74bcf857899c84d1d184fa55"
     },
     "ur/index.html": {
       "language": "ur",
-      "sha256": "eb5e352babcb0d6b8423bed1fadbbe2ba75c90a48ec5e40af9f5d2d7f37eab6c"
+      "sha256": "c9393e3e25ab751fee45928fed7128832704c104bba23b7aa20354a9bd04ec15"
     }
   },
   "localized_articles": {
@@ -922,6 +927,60 @@
       "ur": {
         "path": "ur/yilbasi-dini-rituel-mi-ortak-zamanin-ekonomisi-mi.html",
         "sha256": "f21c7f876ed5e45d4ddc2f06f15e08f3e6547a975c713b111625babdc28b6152"
+      }
+    },
+    "uretme-sorumlulugu-ile-uretmeme-hakki-arasinda-insan.html": {
+      "es": {
+        "path": "es/uretme-sorumlulugu-ile-uretmeme-hakki-arasinda-insan.html",
+        "sha256": "9e1644270fa3f59eea89a8e736a74ba8e5a4e41dfc5df656db428001a0b352cf"
+      },
+      "zh": {
+        "path": "zh/uretme-sorumlulugu-ile-uretmeme-hakki-arasinda-insan.html",
+        "sha256": "935a7b60f970c2ad735546fc7aa53ed447fecf933626a3447b9565e2da49a01e"
+      },
+      "hi": {
+        "path": "hi/uretme-sorumlulugu-ile-uretmeme-hakki-arasinda-insan.html",
+        "sha256": "e643b5775ccc1dcc8e1b66886ff3e26853779f88dfac45c02150bc7f2fe0efdb"
+      },
+      "ar": {
+        "path": "ar/uretme-sorumlulugu-ile-uretmeme-hakki-arasinda-insan.html",
+        "sha256": "5abf0fc9d7d1fe481de200a94aaf2c3575d409add6f98209a9fbc777607d902d"
+      },
+      "fr": {
+        "path": "fr/uretme-sorumlulugu-ile-uretmeme-hakki-arasinda-insan.html",
+        "sha256": "338278d26d0dca7c74bd0ef6490f382aea77d9cf146f17136cf3146cb69ff4e3"
+      },
+      "pt": {
+        "path": "pt/uretme-sorumlulugu-ile-uretmeme-hakki-arasinda-insan.html",
+        "sha256": "dc54a50748d0b1e1469aa5d9bf72994b706b4e6cb6d8d1765c04405a36adb85f"
+      },
+      "de": {
+        "path": "de/uretme-sorumlulugu-ile-uretmeme-hakki-arasinda-insan.html",
+        "sha256": "5edbf0154b654a809e63faeabf2136a550bc2350fa9521cb6481a08a358ca149"
+      },
+      "ru": {
+        "path": "ru/uretme-sorumlulugu-ile-uretmeme-hakki-arasinda-insan.html",
+        "sha256": "d9237e18a471e61b0848b95f36ff377a676bbaa06f9e7990f6aa5ab1d1c016ae"
+      },
+      "ja": {
+        "path": "ja/uretme-sorumlulugu-ile-uretmeme-hakki-arasinda-insan.html",
+        "sha256": "c0891700262b577ef40977321f17630e785794034531aa18b864c446be0805b9"
+      },
+      "it": {
+        "path": "it/uretme-sorumlulugu-ile-uretmeme-hakki-arasinda-insan.html",
+        "sha256": "c23c29492efd9e49b9f0b729ceccf0542809356c639d2a90675f963f40509444"
+      },
+      "bn": {
+        "path": "bn/uretme-sorumlulugu-ile-uretmeme-hakki-arasinda-insan.html",
+        "sha256": "85643ad003e68d92e63eb9052d4ca1496a36ec541cc0f10abc38cd0096f22733"
+      },
+      "id": {
+        "path": "id/uretme-sorumlulugu-ile-uretmeme-hakki-arasinda-insan.html",
+        "sha256": "dfeed63bac01af1e85819a495d2b7cf03c61e5c8c3bd33179dfd20c0c1cb2b8b"
+      },
+      "ur": {
+        "path": "ur/uretme-sorumlulugu-ile-uretmeme-hakki-arasinda-insan.html",
+        "sha256": "8c2247939187cb7386711fa8eb58c72e82fbf51921bd81670b30967b934382d2"
       }
     }
   },
