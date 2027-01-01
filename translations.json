@@ -78,8 +78,8 @@
     },
     "ibni-haldunu-anlamak.html": {
       "english": "en/ibni-haldunu-anlamak.html",
-      "source_sha256": "97b6d51feab620b9c03bb0745beaf66f43c4daa63c84bb9a33a2811f87047531",
-      "english_sha256": "c2087e4dfe56193c7d8ca5606d8d5a50a7c83ce5b3f0742b85a46c8b901e1e9e"
+      "source_sha256": "78cd18a5232e3094bce0213cdf0c274de3b826e141daf29eabb80abfe5521a59",
+      "english_sha256": "940621b1612d633cc2b570f277892b6179c78a17de983b2118f138719250d86a"
     },
     "iktidar-siyasal-gercekcilik.html": {
       "english": "en/iktidar-siyasal-gercekcilik.html",
@@ -93,8 +93,8 @@
     },
     "index.html": {
       "english": "en/index.html",
-      "source_sha256": "55fac1b411773bd3f11690eaad259830d9b2abe1f6f2630aeb409a42f56920a2",
-      "english_sha256": "101040c27c0c04616936e62080fbc007e96910822574e788967fcb46a170f961"
+      "source_sha256": "f1329f65c83c04a47ae4f3656e031a1cb32dbce9979a0f065ee349d15aadf3b7",
+      "english_sha256": "7fca4196f9d15f710a49801348f0b06d48d2aee823da7f18d1adcc133fea1a62"
     },
     "insan-ozgurluk-sorumluluk.html": {
       "english": "en/insan-ozgurluk-sorumluluk.html",
@@ -133,8 +133,8 @@
     },
     "kitaplar.html": {
       "english": "en/kitaplar.html",
-      "source_sha256": "49aa189de2fec6dedf02f416ff5b65e7ac675845b8537132c5694674a5d98ad9",
-      "english_sha256": "34af3f392437974306e250d2ccc71b29b39209ed1ec4aeb4bc8ca5c1b1d3a787"
+      "source_sha256": "f93af5dd27af12316d53521c7032e2e54fed5b5d4ee54d807fb73a4e8a53efd3",
+      "english_sha256": "bbe962f3bd3379f10c8d69cae6cbb3758a1114cffef00ae294a3f8c71c1547a4"
     },
     "kitaplar/ibn-haldunla-devlet-refah-ve-cozulme.html": {
       "english": "en/kitaplar/ibn-haldunla-devlet-refah-ve-cozulme.html",
